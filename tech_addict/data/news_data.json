@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T12:10:39.076942+00:00",
+  "last_updated": "2026-11-29T06:30:04.558517+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -216,14 +216,6 @@
       "summary": "Anthropic has unveiled significant advancements in AI safety and alignment, showcasing their commitment to developing robust and responsible AI systems that prioritize ethical considerations, which is crucial as the technology becomes increasingly integrated into everyday life and decision-making processes. This breakthrough not only enhances the reliability of AI applications but also sets a new standard for the industry, emphasizing the importance of aligning AI behavior with human values.",
       "source": "Anthropic",
       "category": "AI"
-    },
-    {
-      "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3376082/chinas-tencent-makes-ai-drug-discovery-breakthrough-nature-paper",
-      "published_date": "2026-11-27T12:30:08+00:00",
-      "summary": "Tencent Holdings has achieved a significant breakthrough in AI-driven drug discovery, as detailed in a recent publication in Nature, showcasing its potential to revolutionize treatments for obesity, diabetes, and cancer. This advancement not only underscores Tencent's commitment to integrating AI in scientific research but also positions the company at the forefront of a transformative era in healthcare innovation.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
     }
   ]
 }
