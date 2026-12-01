@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T14:14:20.713593+00:00",
+  "last_updated": "2026-12-01T15:07:43.450868+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -218,52 +218,140 @@
       "category": "AI"
     },
     {
-      "title": "China imposes new robot export controls as tech rivalry with US intensifies",
-      "link": "https://www.scmp.com/tech/tech-war/article/3376332/china-imposes-new-robot-export-controls-tech-rivalry-us-intensifies",
-      "published_date": "2026-11-30T14:12:57+00:00",
-      "summary": "China's new export controls on advanced robotics and related technologies mark a significant escalation in the tech rivalry with the US, reflecting heightened national security concerns and potentially reshaping global supply chains in the robotics sector. This move underscores the strategic importance of robotics in maintaining technological supremacy and could lead to increased tensions in international trade relations.",
+      "title": "China’s new robotics export controls will harm US innovation, analysts warn",
+      "link": "https://www.scmp.com/tech/tech-war/article/3376470/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn",
+      "published_date": "2026-12-01T14:00:18+00:00",
+      "summary": "China's recent export controls on high-performance robotics threaten to stifle Western innovation by restricting access to critical hardware and software, a move that could significantly hinder research and development in a sector where reliance on Chinese technology remains substantial. This development follows China's display of its robotics advancements at the Apec summit, highlighting its growing dominance in the field and raising concerns among US analysts about the long-term implications for American competitiveness.",
       "source": "SCMP Tech",
       "category": "SCMP"
     },
     {
-      "title": "Apple partnerships expand access to news content in Siri AI responses",
-      "link": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
-      "published_date": "2026-11-30T13:59:02+00:00",
-      "summary": "Apple's new partnerships with various news publishers will significantly enhance Siri's AI capabilities by integrating real-time news content into its responses, marking a pivotal shift in how users access information through voice technology and potentially redefining the landscape of digital news consumption.",
-      "source": "Apple",
-      "category": "AI"
-    },
-    {
-      "title": "Apple unveils all-new (RED) collection of products",
-      "link": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
-      "published_date": "2026-11-30T12:59:11+00:00",
-      "summary": "Apple's launch of an all-new (RED) collection of products not only commemorates World AIDS Day but also celebrates two decades of impactful collaboration with (RED) in the global fight against AIDS, reinforcing the tech giant's commitment to social responsibility and health initiatives. This initiative highlights the potential of consumer technology to drive significant change in public health awareness and funding.",
-      "source": "Apple",
-      "category": "AI"
-    },
-    {
-      "title": "Are US AI chip curbs backfiring? Banks expect China’s self-reliance push to speed up",
-      "link": "https://www.scmp.com/tech/tech-war/article/3376282/are-us-ai-chip-curbs-backfiring-banks-expect-chinas-self-reliance-push-speed",
-      "published_date": "2026-11-30T11:30:09+00:00",
-      "summary": "As U.S. restrictions on AI chip exports inadvertently accelerate China's drive for semiconductor self-sufficiency, investors are increasingly optimistic about domestic Chinese chip stocks, with projections indicating that local production could satisfy up to 80% of the nation's demand. This shift not only underscores the resilience of China's tech ambitions but also signals a potential reconfiguration of the global semiconductor landscape.",
+      "title": "Anthropic CEO backs AI hotline, draws China critics for urging tighter chip controls",
+      "link": "https://www.scmp.com/tech/big-tech/article/3376448/anthropic-ceo-backs-ai-hotline-draws-china-critics-urging-tighter-chip-controls",
+      "published_date": "2026-12-01T12:30:12+00:00",
+      "summary": "Anthropic CEO Dario Amodei's endorsement of a US-China AI incident notification mechanism signifies a pivotal shift towards international collaboration in managing AI risks, highlighting the urgent need for cohesive governance amidst rising tensions between the two tech superpowers. This breakthrough could pave the way for more effective oversight and safety protocols in the rapidly evolving AI landscape.",
       "source": "SCMP Tech",
       "category": "SCMP"
     },
     {
-      "title": "Cricket, grasshopper and beetle jumps",
-      "link": "https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty",
-      "published_date": "2026-11-30T11:01:00+00:00",
-      "summary": "• The intricate movements of grasshoppers and crickets reveal nature's artistry in survival.  \n• Observing their jumps challenges our perception of speed and agility in the animal kingdom.  \n• The biomechanics of these insects illustrate the elegance of evolutionary adaptation.  \n• Each leap embodies a dance of purpose, merging beauty with the instinct to escape.",
+      "title": "What was coding?",
+      "link": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "published_date": "2026-12-01T11:00:00+00:00",
+      "summary": "• The evolution of coding reflects a broader narrative of technological progress, where each phase reshapes our relationship with machines.  \n• As AI takes over software development, the emotional responses range from nostalgia to optimism, highlighting our complex attachment to creativity and control.  \n• The transition from manual coding to AI-driven programming prompts a reevaluation of what it means to be a creator in the digital age.  \n• This shift challenges us to reconsider the essence of programming, moving beyond mere syntax to the philosophical implications of automation and intelligence.",
       "source": "Aeon Essays",
       "category": "Aeon"
     },
     {
-      "title": "Striving blind and raw",
-      "link": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
-      "published_date": "2026-11-30T11:00:00+00:00",
-      "summary": "• Schopenhauer posited that an insatiable will drives all existence, revealing the underlying chaos of life.  \n• His philosophy suggests that human suffering stems from our relentless desires and the pursuit of unattainable goals.  \n• The struggle against this blind will leads to a profound understanding of the human condition and our place in the universe.  \n• Embracing the futility of desire can lead to a form of liberation, allowing individuals to find peace amidst chaos.  \n• Ultimately, Schopenhauer's insights challenge us to confront the nature of our existence and the meaning we derive from it.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
+      "title": "Despite potential US curbs, China pours billions into optical chips for AI data centres",
+      "link": "https://www.scmp.com/tech/tech-war/article/3376429/despite-potential-us-curbs-china-pours-billions-optical-chips-ai-data-centres",
+      "published_date": "2026-12-01T10:00:54+00:00",
+      "summary": "China is making a significant investment in optical chip manufacturing, allocating billions to establish new factories in a bid to dominate a global data-centre optics market expected to reach $88 billion by 2030, even as the U.S. considers import restrictions on Chinese technology. This aggressive expansion underscores the strategic importance of optical chips in powering AI data centers, highlighting a critical technological race amid geopolitical tensions.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "published_date": "2026-12-01T10:00:52+00:00",
+      "summary": "NVIDIA's groundbreaking Aerial Sense leverages 5G and future 6G signals to enable devices to perceive and interact with their physical environment, eliminating the need for specialized radar hardware and transforming wireless networks into powerful platforms for physical AI. This innovation not only enhances connectivity but also opens new avenues for smart applications across various industries.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "published_date": "2026-12-01T10:00:47+00:00",
+      "summary": "NVIDIA GeoNeMo is a groundbreaking open toolkit that empowers developers to create geospatial foundation models and agents, significantly accelerating the analysis of satellite data and transforming it into actionable insights in real-time, which is crucial for timely disaster response and resource management. This innovation not only enhances the efficiency of geospatial intelligence but also has the potential to save lives by reducing the delay in critical decision-making processes.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "published_date": "2026-12-01T10:00:31+00:00",
+      "summary": "NVIDIA's introduction of cuPlasma, a groundbreaking CUDA-X library, aims to revolutionize fusion research by enabling scientists to simulate plasma behavior under extreme conditions, potentially unlocking a new era of abundant energy sources. This advancement not only accelerates the understanding of fusion but also positions NVIDIA at the forefront of energy innovation.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "published_date": "2026-12-01T10:00:26+00:00",
+      "summary": "NVIDIA and U.S. life sciences leaders are revolutionizing biomedical research by leveraging AI to accelerate the development of targeted treatments and enhance patient care, marking a significant leap toward personalized medicine and improved health outcomes. This collaboration showcases the integration of biological data and medical robotics, promising to bring specialized care, such as stroke treatment, closer to patients than ever before.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "link": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "published_date": "2026-12-01T10:00:08+00:00",
+      "summary": "NVIDIA's groundbreaking advancements in physical AI are revolutionizing the role of robots in various industries by enabling them to safely handle demanding tasks and alleviate the burden on human workers, exemplified by the launch of NVIDIA Halos, the first comprehensive safety platform for physical AI. This innovation not only enhances productivity on factory floors and farm fields but also significantly improves workplace safety by offloading hazardous responsibilities from people to machines.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "link": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+      "published_date": "2026-12-01T10:00:05+00:00",
+      "summary": "NVIDIA and its partners are revolutionizing American manufacturing by significantly expanding chip production capabilities and collaborating on advanced industrial software, ultimately driving job creation and enhancing the efficiency, quality, and safety of production processes. This breakthrough not only addresses the surging demand for accelerated computing but also strengthens local supply chains and revitalizes the U.S. industrial landscape.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "link": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "published_date": "2026-12-01T10:00:04+00:00",
+      "summary": "NVIDIA's launch of Model Risk Bench represents a significant advancement in AI safety, enabling developers and enterprises to systematically identify and mitigate risks associated with AI models through collaborative efforts with Microsoft and the Open Secure AI Alliance. This breakthrough is crucial as it enhances trust and reliability in AI applications, addressing growing concerns over safety in increasingly complex AI systems.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+      "link": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+      "published_date": "2026-12-01T10:00:02+00:00",
+      "summary": "NVIDIA's Groq 3 LPX system has achieved a groundbreaking advancement in quantum error correction, offering up to five times greater accuracy and nearly fourteen times faster performance, a pivotal development that significantly enhances the viability of quantum supercomputers. This innovation not only solidifies NVIDIA's leadership in the U.S. quantum landscape but also propels the field closer to practical quantum computing applications.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "link": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "published_date": "2026-12-01T10:00:02+00:00",
+      "summary": "NVIDIA's new local AI systems empower users with private and secure access to open source models and agents directly on their devices, revolutionizing control over technology and enhancing accessibility, affordability, and security in AI advancements. This breakthrough not only democratizes AI usage but also ensures that sensitive data remains protected within local environments.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "After Nvidia’s crisis, how high will the US chip wall against China go?",
+      "link": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
+      "published_date": "2026-11-30T22:00:17+00:00",
+      "summary": "Nvidia's recent turmoil highlights the precarious balance of power in the global semiconductor industry, as the company's pivotal role in AI development faces increasing scrutiny amid rising tensions between the US and China, potentially reshaping the future of technology and international relations. This crisis not only threatens Nvidia's dominance but also underscores the broader implications of national security and economic competition in the tech sector.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "published_date": "2026-11-30T17:00:00+00:00",
+      "summary": "Google AI's latest breakthrough in software engineering, led by Varun Mohan, showcases how intelligent agents are revolutionizing the development process, enabling unprecedented efficiency and innovation in coding practices that could redefine the future of technology. This advancement not only streamlines workflows but also empowers engineers to focus on creative problem-solving, marking a significant shift in the industry.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
+      "link": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+      "published_date": "2026-11-30T15:59:04+00:00",
+      "summary": "Apple Podcasts has unveiled its top shows of 2026 alongside the launch of Replay, a feature that enhances user engagement by allowing listeners to revisit their favorite moments, marking a significant evolution in how audiences interact with audio content. This breakthrough not only highlights the growing influence of podcasts in media consumption but also positions Apple as a leader in personalized listening experiences.",
+      "source": "Apple",
+      "category": "AI"
+    },
+    {
+      "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
+      "link": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+      "published_date": "2026-11-30T15:29:05+00:00",
+      "summary": "Apple Music has unveiled a revamped Replay feature for 2026, including an innovative Replay All Time option that allows users to access their all-time favorite tracks, marking a significant enhancement in personalized music experiences and engagement. This breakthrough not only enriches user interaction but also positions Apple Music as a leader in delivering tailored content in an increasingly competitive streaming landscape.",
+      "source": "Apple",
+      "category": "AI"
     }
   ]
 }
