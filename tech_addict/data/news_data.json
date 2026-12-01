@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T15:07:43.450868+00:00",
+  "last_updated": "2026-12-01T21:50:09.788399+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -218,6 +218,22 @@
       "category": "AI"
     },
     {
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "published_date": "2026-12-01T18:00:22+00:00",
+      "summary": "NVIDIA and AWS have launched the Vera Rubin platform on Amazon EC2, enabling customers to leverage cutting-edge accelerated computing for advanced model training and inference, significantly enhancing capabilities in agentic and physical AI. This breakthrough not only democratizes access to powerful AI infrastructure but also positions AWS as a leader in the rapidly evolving landscape of artificial intelligence.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published_date": "2026-12-01T16:30:00+00:00",
+      "summary": "OpenAI and AWS are deepening their collaboration to enhance cybersecurity measures and facilitate the deployment of AI technologies in enterprise environments, marking a significant step towards integrating advanced AI solutions into critical business operations. This partnership not only underscores the growing importance of AI in safeguarding digital infrastructures but also positions both companies at the forefront of the AI revolution in enterprise settings.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
       "title": "China’s new robotics export controls will harm US innovation, analysts warn",
       "link": "https://www.scmp.com/tech/tech-war/article/3376470/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn",
       "published_date": "2026-12-01T14:00:18+00:00",
@@ -328,30 +344,6 @@
       "summary": "Nvidia's recent turmoil highlights the precarious balance of power in the global semiconductor industry, as the company's pivotal role in AI development faces increasing scrutiny amid rising tensions between the US and China, potentially reshaping the future of technology and international relations. This crisis not only threatens Nvidia's dominance but also underscores the broader implications of national security and economic competition in the tech sector.",
       "source": "SCMP Tech",
       "category": "SCMP"
-    },
-    {
-      "title": "How agents are reshaping software engineering",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "published_date": "2026-11-30T17:00:00+00:00",
-      "summary": "Google AI's latest breakthrough in software engineering, led by Varun Mohan, showcases how intelligent agents are revolutionizing the development process, enabling unprecedented efficiency and innovation in coding practices that could redefine the future of technology. This advancement not only streamlines workflows but also empowers engineers to focus on creative problem-solving, marking a significant shift in the industry.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
-      "link": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
-      "published_date": "2026-11-30T15:59:04+00:00",
-      "summary": "Apple Podcasts has unveiled its top shows of 2026 alongside the launch of Replay, a feature that enhances user engagement by allowing listeners to revisit their favorite moments, marking a significant evolution in how audiences interact with audio content. This breakthrough not only highlights the growing influence of podcasts in media consumption but also positions Apple as a leader in personalized listening experiences.",
-      "source": "Apple",
-      "category": "AI"
-    },
-    {
-      "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
-      "link": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
-      "published_date": "2026-11-30T15:29:05+00:00",
-      "summary": "Apple Music has unveiled a revamped Replay feature for 2026, including an innovative Replay All Time option that allows users to access their all-time favorite tracks, marking a significant enhancement in personalized music experiences and engagement. This breakthrough not only enriches user interaction but also positions Apple Music as a leader in delivering tailored content in an increasingly competitive streaming landscape.",
-      "source": "Apple",
-      "category": "AI"
     }
   ]
 }
