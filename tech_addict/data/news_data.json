@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T21:50:09.788399+00:00",
+  "last_updated": "2026-12-02T20:50:29.019874+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -218,132 +218,100 @@
       "category": "AI"
     },
     {
-      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-      "published_date": "2026-12-01T18:00:22+00:00",
-      "summary": "NVIDIA and AWS have launched the Vera Rubin platform on Amazon EC2, enabling customers to leverage cutting-edge accelerated computing for advanced model training and inference, significantly enhancing capabilities in agentic and physical AI. This breakthrough not only democratizes access to powerful AI infrastructure but also positions AWS as a leader in the rapidly evolving landscape of artificial intelligence.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "link": "https://openai.com/index/openai-aws-reinvent-2026",
-      "published_date": "2026-12-01T16:30:00+00:00",
-      "summary": "OpenAI and AWS are deepening their collaboration to enhance cybersecurity measures and facilitate the deployment of AI technologies in enterprise environments, marking a significant step towards integrating advanced AI solutions into critical business operations. This partnership not only underscores the growing importance of AI in safeguarding digital infrastructures but also positions both companies at the forefront of the AI revolution in enterprise settings.",
+      "title": "The demand for frontier intelligence",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published_date": "2026-12-02T20:00:00+00:00",
+      "summary": "OpenAI's latest research reveals a significant surge in the adoption of frontier reasoning models across various business roles, highlighting their transformative potential to enhance decision-making and operational efficiency in an increasingly competitive landscape. This breakthrough underscores the critical importance of advanced AI capabilities in driving innovation and economic growth.",
       "source": "OpenAI",
       "category": "AI"
     },
     {
-      "title": "China’s new robotics export controls will harm US innovation, analysts warn",
-      "link": "https://www.scmp.com/tech/tech-war/article/3376470/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn",
-      "published_date": "2026-12-01T14:00:18+00:00",
-      "summary": "China's recent export controls on high-performance robotics threaten to stifle Western innovation by restricting access to critical hardware and software, a move that could significantly hinder research and development in a sector where reliance on Chinese technology remains substantial. This development follows China's display of its robotics advancements at the Apec summit, highlighting its growing dominance in the field and raising concerns among US analysts about the long-term implications for American competitiveness.",
+      "title": "Nvidia servers hit US$3m in China’s grey market as US closes loopholes",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3376587/nvidia-servers-hit-us3m-chinas-grey-market-us-closes-loopholes",
+      "published_date": "2026-12-02T13:00:12+00:00",
+      "summary": "Nvidia's B300 AI processors are now commanding prices of up to $3 million in China's grey market, reflecting a staggering 50% increase as domestic developers scramble to adapt amid tightening US export controls, highlighting the critical dependency on American technology in the rapidly evolving AI landscape. This surge not only underscores the escalating demand for advanced AI capabilities but also raises concerns over the geopolitical implications of technology access and innovation.",
       "source": "SCMP Tech",
       "category": "SCMP"
     },
     {
-      "title": "Anthropic CEO backs AI hotline, draws China critics for urging tighter chip controls",
-      "link": "https://www.scmp.com/tech/big-tech/article/3376448/anthropic-ceo-backs-ai-hotline-draws-china-critics-urging-tighter-chip-controls",
-      "published_date": "2026-12-01T12:30:12+00:00",
-      "summary": "Anthropic CEO Dario Amodei's endorsement of a US-China AI incident notification mechanism signifies a pivotal shift towards international collaboration in managing AI risks, highlighting the urgent need for cohesive governance amidst rising tensions between the two tech superpowers. This breakthrough could pave the way for more effective oversight and safety protocols in the rapidly evolving AI landscape.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "What was coding?",
-      "link": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-      "published_date": "2026-12-01T11:00:00+00:00",
-      "summary": "• The evolution of coding reflects a broader narrative of technological progress, where each phase reshapes our relationship with machines.  \n• As AI takes over software development, the emotional responses range from nostalgia to optimism, highlighting our complex attachment to creativity and control.  \n• The transition from manual coding to AI-driven programming prompts a reevaluation of what it means to be a creator in the digital age.  \n• This shift challenges us to reconsider the essence of programming, moving beyond mere syntax to the philosophical implications of automation and intelligence.",
+      "title": "Gold man",
+      "link": "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india",
+      "published_date": "2026-12-02T11:01:00+00:00",
+      "summary": "• The 'Gold Man of Bihar' serves as a mirror reflecting society's obsession with wealth and the superficial allure of materialism.  \n• Through satire, the essay critiques the lengths individuals will go to in order to attain and display status.  \n• The narrative invites readers to question the true value of opulence in a world increasingly defined by consumerism.  \n• It highlights the absurdity of equating self-worth with the quantity of gold one possesses, prompting deeper introspection on identity.",
       "source": "Aeon Essays",
       "category": "Aeon"
     },
     {
-      "title": "Despite potential US curbs, China pours billions into optical chips for AI data centres",
-      "link": "https://www.scmp.com/tech/tech-war/article/3376429/despite-potential-us-curbs-china-pours-billions-optical-chips-ai-data-centres",
-      "published_date": "2026-12-01T10:00:54+00:00",
-      "summary": "China is making a significant investment in optical chip manufacturing, allocating billions to establish new factories in a bid to dominate a global data-centre optics market expected to reach $88 billion by 2030, even as the U.S. considers import restrictions on Chinese technology. This aggressive expansion underscores the strategic importance of optical chips in powering AI data centers, highlighting a critical technological race amid geopolitical tensions.",
+      "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips after US curbs: sources",
+      "link": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
+      "published_date": "2026-12-02T08:50:06+00:00",
+      "summary": "Tencent, Alibaba, and ByteDance are reallocating their 2027 budgets from Nvidia to domestic chip alternatives in response to new US restrictions, signaling a significant shift in the competitive landscape of AI technology and a push for self-sufficiency in China’s tech industry. This move not only underscores the growing tensions between the US and China but also highlights the urgency for Chinese firms to secure their AI capabilities amid geopolitical pressures.",
       "source": "SCMP Tech",
       "category": "SCMP"
     },
     {
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-      "published_date": "2026-12-01T10:00:52+00:00",
-      "summary": "NVIDIA's groundbreaking Aerial Sense leverages 5G and future 6G signals to enable devices to perceive and interact with their physical environment, eliminating the need for specialized radar hardware and transforming wireless networks into powerful platforms for physical AI. This innovation not only enhances connectivity but also opens new avenues for smart applications across various industries.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-      "published_date": "2026-12-01T10:00:47+00:00",
-      "summary": "NVIDIA GeoNeMo is a groundbreaking open toolkit that empowers developers to create geospatial foundation models and agents, significantly accelerating the analysis of satellite data and transforming it into actionable insights in real-time, which is crucial for timely disaster response and resource management. This innovation not only enhances the efficiency of geospatial intelligence but also has the potential to save lives by reducing the delay in critical decision-making processes.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-      "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-      "published_date": "2026-12-01T10:00:31+00:00",
-      "summary": "NVIDIA's introduction of cuPlasma, a groundbreaking CUDA-X library, aims to revolutionize fusion research by enabling scientists to simulate plasma behavior under extreme conditions, potentially unlocking a new era of abundant energy sources. This advancement not only accelerates the understanding of fusion but also positions NVIDIA at the forefront of energy innovation.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-      "published_date": "2026-12-01T10:00:26+00:00",
-      "summary": "NVIDIA and U.S. life sciences leaders are revolutionizing biomedical research by leveraging AI to accelerate the development of targeted treatments and enhance patient care, marking a significant leap toward personalized medicine and improved health outcomes. This collaboration showcases the integration of biological data and medical robotics, promising to bring specialized care, such as stroke treatment, closer to patients than ever before.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "link": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-      "published_date": "2026-12-01T10:00:08+00:00",
-      "summary": "NVIDIA's groundbreaking advancements in physical AI are revolutionizing the role of robots in various industries by enabling them to safely handle demanding tasks and alleviate the burden on human workers, exemplified by the launch of NVIDIA Halos, the first comprehensive safety platform for physical AI. This innovation not only enhances productivity on factory floors and farm fields but also significantly improves workplace safety by offloading hazardous responsibilities from people to machines.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-      "link": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
-      "published_date": "2026-12-01T10:00:05+00:00",
-      "summary": "NVIDIA and its partners are revolutionizing American manufacturing by significantly expanding chip production capabilities and collaborating on advanced industrial software, ultimately driving job creation and enhancing the efficiency, quality, and safety of production processes. This breakthrough not only addresses the surging demand for accelerated computing but also strengthens local supply chains and revitalizes the U.S. industrial landscape.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-      "link": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
-      "published_date": "2026-12-01T10:00:04+00:00",
-      "summary": "NVIDIA's launch of Model Risk Bench represents a significant advancement in AI safety, enabling developers and enterprises to systematically identify and mitigate risks associated with AI models through collaborative efforts with Microsoft and the Open Secure AI Alliance. This breakthrough is crucial as it enhances trust and reliability in AI applications, addressing growing concerns over safety in increasingly complex AI systems.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-      "link": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
-      "published_date": "2026-12-01T10:00:02+00:00",
-      "summary": "NVIDIA's Groq 3 LPX system has achieved a groundbreaking advancement in quantum error correction, offering up to five times greater accuracy and nearly fourteen times faster performance, a pivotal development that significantly enhances the viability of quantum supercomputers. This innovation not only solidifies NVIDIA's leadership in the U.S. quantum landscape but also propels the field closer to practical quantum computing applications.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-      "link": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-      "published_date": "2026-12-01T10:00:02+00:00",
-      "summary": "NVIDIA's new local AI systems empower users with private and secure access to open source models and agents directly on their devices, revolutionizing control over technology and enhancing accessibility, affordability, and security in AI advancements. This breakthrough not only democratizes AI usage but also ensures that sensitive data remains protected within local environments.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "After Nvidia’s crisis, how high will the US chip wall against China go?",
-      "link": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
-      "published_date": "2026-11-30T22:00:17+00:00",
-      "summary": "Nvidia's recent turmoil highlights the precarious balance of power in the global semiconductor industry, as the company's pivotal role in AI development faces increasing scrutiny amid rising tensions between the US and China, potentially reshaping the future of technology and international relations. This crisis not only threatens Nvidia's dominance but also underscores the broader implications of national security and economic competition in the tech sector.",
+      "title": "DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny",
+      "published_date": "2026-12-02T08:30:12+00:00",
+      "summary": "DeepSeek's groundbreaking move to open-source its optimized inference code for running AI models on Huawei chips marks a significant shift in China's AI landscape, enabling the country to leverage home-grown semiconductors amidst increasing US export restrictions on technology. This development not only enhances the capabilities of domestic AI services but also positions Huawei as a key player in the global semiconductor race.",
       "source": "SCMP Tech",
       "category": "SCMP"
+    },
+    {
+      "title": "US chip curbs could help China’s Huawei, Nvidia’s Jensen Huang warns in 12-hour hearing",
+      "link": "https://www.scmp.com/tech/tech-war/article/3376502/nvidias-jensen-huang-warns-us-chip-curbs-could-strengthen-chinese-firm-huawei",
+      "published_date": "2026-12-02T02:11:04+00:00",
+      "summary": "Nvidia CEO Jensen Huang cautioned that U.S. restrictions on technology suppliers could inadvertently bolster Chinese competitors like Huawei, emphasizing the need for a strategic approach to avoid repeating past mistakes in the critical 5G race. This insight highlights the potential geopolitical ramifications of tech policy decisions, underscoring the delicate balance between national security and global market dynamics.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "published_date": "2026-12-02T01:19:00+00:00",
+      "summary": "NVIDIA's Rev Lebaredian unveiled groundbreaking advancements in physical AI, including open models for humanoid robots and a safety-certified robot chip, signaling a transformative shift towards integrating human capabilities with machines in America's manufacturing resurgence. This innovation not only enhances automation but also redefines the future of labor, emphasizing collaboration between humans and robots in industrial settings.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published_date": "2026-12-02T00:00:00+00:00",
+      "summary": "OpenAI's introduction of Dots to ChatGPT Plus users globally marks a significant leap in AI assistance, enabling a proactive tool that seamlessly integrates into daily life by managing tasks across various applications, enhancing productivity both at home and in the workplace. This breakthrough not only democratizes access to advanced AI capabilities but also transforms how users interact with technology in their everyday routines.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "published_date": "2026-12-01T23:13:57+00:00",
+      "summary": "NVIDIA's Kari Briski highlights a transformative shift in software development, moving from traditional programming to leveraging open models that enable software to reason and learn, fundamentally changing how applications are built and enhancing their capabilities. This evolution not only streamlines development processes but also unlocks unprecedented potential for innovation across industries.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "published_date": "2026-12-01T22:23:50+00:00",
+      "summary": "NVIDIA is pioneering a secure and trusted infrastructure for deploying intelligent agents across various industries, as emphasized by VP Justin Boitano at GTC Washington, highlighting the critical need for robust systems to ensure the safe operation of these transformative technologies. This breakthrough is essential for fostering trust and enabling the next generation of applications that leverage tokenization.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "How AI weather forecasting is helping China’s data centres cut electricity costs",
+      "link": "https://www.scmp.com/news/china/science/article/3376493/how-ai-weather-forecasting-helping-chinas-data-centres-cut-electricity-costs",
+      "published_date": "2026-12-01T22:22:05+00:00",
+      "summary": "AI-driven weather forecasting is revolutionizing China's data centres by enabling them to significantly reduce electricity costs, highlighting a pivotal shift in how energy efficiency and operational costs are managed in the tech industry. This breakthrough not only enhances the sustainability of data operations but also sets a precedent for the integration of AI in optimizing resource consumption across various sectors.",
+      "source": "China News",
+      "category": "SCMP"
+    },
+    {
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "published_date": "2026-12-01T22:12:59+00:00",
+      "summary": "NVIDIA is set to revolutionize space computing by launching its Vera Rubin supercomputer into orbit in 2027, a groundbreaking initiative that marks a significant leap in America's strategic infrastructure capabilities and paves the way for advanced data processing beyond Earth. This move not only highlights NVIDIA's leadership in high-performance computing but also underscores the growing importance of orbital technology in addressing complex global challenges.",
+      "source": "NVIDIA",
+      "category": "AI"
     }
   ]
 }
