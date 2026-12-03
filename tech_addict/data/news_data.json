@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T20:50:29.019874+00:00",
+  "last_updated": "2026-12-03T02:56:05.529884+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -218,10 +218,34 @@
       "category": "AI"
     },
     {
+      "title": "Chinese AI experts reject Anthropic and OpenAI calls to ‘pace’ frontier research",
+      "link": "https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research",
+      "published_date": "2026-12-03T01:30:15+00:00",
+      "summary": "Chinese AI leaders have firmly rejected calls from OpenAI and Anthropic to slow down frontier AI research, emphasizing the importance of maintaining momentum in the industry despite global concerns about potential risks, highlighting a significant divergence in the approach to AI governance and innovation. This stance not only underscores China's commitment to leading in AI technology but also raises critical questions about the balance between rapid advancement and ethical oversight in the field.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "published_date": "2026-12-02T21:58:18+00:00",
+      "summary": "The Genesis Mission, launched by the U.S. Department of Energy, has rapidly transformed from an executive order into a groundbreaking initiative encompassing hundreds of projects in fusion energy and critical materials, showcasing a significant leap in the nation's scientific and technological capabilities. This collaboration between government and industry leaders like Darío Gil and Ian Buck highlights the urgent drive towards innovative solutions for energy and resource challenges.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
       "title": "The demand for frontier intelligence",
       "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "published_date": "2026-12-02T20:00:00+00:00",
       "summary": "OpenAI's latest research reveals a significant surge in the adoption of frontier reasoning models across various business roles, highlighting their transformative potential to enhance decision-making and operational efficiency in an increasingly competitive landscape. This breakthrough underscores the critical importance of advanced AI capabilities in driving innovation and economic growth.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "link": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published_date": "2026-12-02T20:00:00+00:00",
+      "summary": "Leave a Nest's CIO, George Yoshida, revolutionized IT management by utilizing a simple dot system that not only identified outdated presentation materials but also streamlined IT requests through Slack, showcasing a transformative approach to operational efficiency. This breakthrough highlights the potential of innovative, low-tech solutions in enhancing workplace productivity and communication.",
       "source": "OpenAI",
       "category": "AI"
     },
@@ -248,70 +272,6 @@
       "summary": "Tencent, Alibaba, and ByteDance are reallocating their 2027 budgets from Nvidia to domestic chip alternatives in response to new US restrictions, signaling a significant shift in the competitive landscape of AI technology and a push for self-sufficiency in China’s tech industry. This move not only underscores the growing tensions between the US and China but also highlights the urgency for Chinese firms to secure their AI capabilities amid geopolitical pressures.",
       "source": "SCMP Tech",
       "category": "SCMP"
-    },
-    {
-      "title": "DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny",
-      "published_date": "2026-12-02T08:30:12+00:00",
-      "summary": "DeepSeek's groundbreaking move to open-source its optimized inference code for running AI models on Huawei chips marks a significant shift in China's AI landscape, enabling the country to leverage home-grown semiconductors amidst increasing US export restrictions on technology. This development not only enhances the capabilities of domestic AI services but also positions Huawei as a key player in the global semiconductor race.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "US chip curbs could help China’s Huawei, Nvidia’s Jensen Huang warns in 12-hour hearing",
-      "link": "https://www.scmp.com/tech/tech-war/article/3376502/nvidias-jensen-huang-warns-us-chip-curbs-could-strengthen-chinese-firm-huawei",
-      "published_date": "2026-12-02T02:11:04+00:00",
-      "summary": "Nvidia CEO Jensen Huang cautioned that U.S. restrictions on technology suppliers could inadvertently bolster Chinese competitors like Huawei, emphasizing the need for a strategic approach to avoid repeating past mistakes in the critical 5G race. This insight highlights the potential geopolitical ramifications of tech policy decisions, underscoring the delicate balance between national security and global market dynamics.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-      "published_date": "2026-12-02T01:19:00+00:00",
-      "summary": "NVIDIA's Rev Lebaredian unveiled groundbreaking advancements in physical AI, including open models for humanoid robots and a safety-certified robot chip, signaling a transformative shift towards integrating human capabilities with machines in America's manufacturing resurgence. This innovation not only enhances automation but also redefines the future of labor, emphasizing collaboration between humans and robots in industrial settings.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "published_date": "2026-12-02T00:00:00+00:00",
-      "summary": "OpenAI's introduction of Dots to ChatGPT Plus users globally marks a significant leap in AI assistance, enabling a proactive tool that seamlessly integrates into daily life by managing tasks across various applications, enhancing productivity both at home and in the workplace. This breakthrough not only democratizes access to advanced AI capabilities but also transforms how users interact with technology in their everyday routines.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-      "published_date": "2026-12-01T23:13:57+00:00",
-      "summary": "NVIDIA's Kari Briski highlights a transformative shift in software development, moving from traditional programming to leveraging open models that enable software to reason and learn, fundamentally changing how applications are built and enhancing their capabilities. This evolution not only streamlines development processes but also unlocks unprecedented potential for innovation across industries.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-      "published_date": "2026-12-01T22:23:50+00:00",
-      "summary": "NVIDIA is pioneering a secure and trusted infrastructure for deploying intelligent agents across various industries, as emphasized by VP Justin Boitano at GTC Washington, highlighting the critical need for robust systems to ensure the safe operation of these transformative technologies. This breakthrough is essential for fostering trust and enabling the next generation of applications that leverage tokenization.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "How AI weather forecasting is helping China’s data centres cut electricity costs",
-      "link": "https://www.scmp.com/news/china/science/article/3376493/how-ai-weather-forecasting-helping-chinas-data-centres-cut-electricity-costs",
-      "published_date": "2026-12-01T22:22:05+00:00",
-      "summary": "AI-driven weather forecasting is revolutionizing China's data centres by enabling them to significantly reduce electricity costs, highlighting a pivotal shift in how energy efficiency and operational costs are managed in the tech industry. This breakthrough not only enhances the sustainability of data operations but also sets a precedent for the integration of AI in optimizing resource consumption across various sectors.",
-      "source": "China News",
-      "category": "SCMP"
-    },
-    {
-      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-      "link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-      "published_date": "2026-12-01T22:12:59+00:00",
-      "summary": "NVIDIA is set to revolutionize space computing by launching its Vera Rubin supercomputer into orbit in 2027, a groundbreaking initiative that marks a significant leap in America's strategic infrastructure capabilities and paves the way for advanced data processing beyond Earth. This move not only highlights NVIDIA's leadership in high-performance computing but also underscores the growing importance of orbital technology in addressing complex global challenges.",
-      "source": "NVIDIA",
-      "category": "AI"
     }
   ]
 }
