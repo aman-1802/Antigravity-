@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T00:29:45.180326+00:00",
+  "last_updated": "2026-12-04T04:42:36.895414+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -226,6 +226,14 @@
       "category": "AI"
     },
     {
+      "title": "MiniMax shares soar after debut of AI model built for Huawei, Alibaba, other Chinese chips",
+      "link": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
+      "published_date": "2026-12-04T04:00:54+00:00",
+      "summary": "MiniMax's shares skyrocketed 42% following the launch of its M4 AI model, designed for optimal performance on domestic chips like Huawei's Ascend 950DT, highlighting a significant shift in Chinese AI development as it adapts to U.S. semiconductor export restrictions. This breakthrough not only enhances China's technological self-sufficiency but also positions MiniMax as a key player in the evolving landscape of AI infrastructure.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
       "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
       "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
       "published_date": "2026-12-03T23:53:06+00:00",
@@ -304,14 +312,6 @@
       "summary": "Apple's 2026 App Store Awards spotlight 17 groundbreaking apps and games that have significantly enhanced user experience, underscoring the company's commitment to innovation and excellence in the digital landscape. This recognition not only celebrates creativity but also sets a new benchmark for app development in an increasingly competitive market.",
       "source": "Apple",
       "category": "AI"
-    },
-    {
-      "title": "Why US bet on proprietary AI against Chinese open-source models is doomed",
-      "link": "https://www.scmp.com/opinion/world-opinion/article/3376484/why-us-bet-proprietary-ai-against-chinese-open-source-models-doomed",
-      "published_date": "2026-12-03T12:30:12+00:00",
-      "summary": "The United States' aggressive strategy to restrict China's access to semiconductor technology in a bid to maintain dominance in artificial intelligence may only temporarily delay the advancement of Chinese open-source models, as global demand for these technologies remains robust and unyielding. This approach risks deepening the divide in AI capabilities while failing to address the underlying market dynamics that drive innovation and adoption.",
-      "source": "SCMP China Tech",
-      "category": "SCMP"
     },
     {
       "title": "China unveils life-size humanoid combat support robot",
