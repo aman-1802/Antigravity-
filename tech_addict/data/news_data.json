@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T02:56:05.529884+00:00",
+  "last_updated": "2026-12-04T00:29:45.180326+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -38,14 +38,6 @@
       "link": "https://www.anthropic.com/news/2026-usage-policy-update",
       "published_date": "2026-10-21T03:57:47.714775+00:00",
       "summary": "Anthropic's 2026 Usage Policy update introduces groundbreaking guidelines aimed at ensuring the responsible deployment of AI technologies, significantly enhancing safety measures and ethical standards in the rapidly evolving landscape of artificial intelligence. This pivotal shift not only sets a precedent for industry accountability but also addresses growing concerns over AI's societal impact, positioning Anthropic as a leader in fostering trust and innovation in AI development.",
-      "source": "Anthropic",
-      "category": "AI"
-    },
-    {
-      "title": "Security",
-      "link": "https://www.anthropic.com/news/security",
-      "published_date": "2026-10-21T03:57:47.714738+00:00",
-      "summary": "Anthropic has unveiled a groundbreaking security framework designed to enhance AI safety, significantly reducing the risks associated with deploying advanced machine learning systems. This innovation is crucial as it addresses growing concerns over AI misuse and aligns with global efforts to establish robust ethical standards in technology.",
       "source": "Anthropic",
       "category": "AI"
     },
@@ -186,6 +178,22 @@
       "category": "AI"
     },
     {
+      "title": "Security",
+      "link": "https://www.anthropic.com/news/security",
+      "published_date": "2026-10-21T03:57:47.714738+00:00",
+      "summary": "Anthropic has unveiled a groundbreaking security framework designed to enhance AI safety, significantly reducing the risks associated with deploying advanced machine learning systems. This innovation is crucial as it addresses growing concerns over AI misuse and aligns with global efforts to establish robust ethical standards in technology.",
+      "source": "Anthropic",
+      "category": "AI"
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "published_date": "2026-12-04T00:29:32.784695+00:00",
+      "summary": "Anthropic has announced a pivotal transition to post-quantum cryptography, marking a significant step in securing digital communications against the impending threats posed by quantum computing, which could potentially compromise current encryption methods. This breakthrough is crucial for safeguarding sensitive data and maintaining trust in digital systems as technology evolves.",
+      "source": "Anthropic",
+      "category": "AI"
+    },
+    {
       "title": "Features",
       "link": "https://www.anthropic.com/news/features",
       "published_date": "2026-10-21T03:57:47.714401+00:00",
@@ -218,58 +226,146 @@
       "category": "AI"
     },
     {
-      "title": "Chinese AI experts reject Anthropic and OpenAI calls to ‘pace’ frontier research",
-      "link": "https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research",
-      "published_date": "2026-12-03T01:30:15+00:00",
-      "summary": "Chinese AI leaders have firmly rejected calls from OpenAI and Anthropic to slow down frontier AI research, emphasizing the importance of maintaining momentum in the industry despite global concerns about potential risks, highlighting a significant divergence in the approach to AI governance and innovation. This stance not only underscores China's commitment to leading in AI technology but also raises critical questions about the balance between rapid advancement and ethical oversight in the field.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-      "published_date": "2026-12-02T21:58:18+00:00",
-      "summary": "The Genesis Mission, launched by the U.S. Department of Energy, has rapidly transformed from an executive order into a groundbreaking initiative encompassing hundreds of projects in fusion energy and critical materials, showcasing a significant leap in the nation's scientific and technological capabilities. This collaboration between government and industry leaders like Darío Gil and Ian Buck highlights the urgent drive towards innovative solutions for energy and resource challenges.",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "published_date": "2026-12-03T23:53:06+00:00",
+      "summary": "NVIDIA's Gilad Shainer reveals a groundbreaking vision of super intelligence factories, where diverse computing components are seamlessly integrated into a single, cohesive unit, revolutionizing the way we think about data processing and efficiency in AI development. This paradigm shift could redefine the architecture of computing, enabling unprecedented performance and scalability in the era of advanced AI.",
       "source": "NVIDIA",
       "category": "AI"
     },
     {
-      "title": "The demand for frontier intelligence",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "published_date": "2026-12-02T20:00:00+00:00",
-      "summary": "OpenAI's latest research reveals a significant surge in the adoption of frontier reasoning models across various business roles, highlighting their transformative potential to enhance decision-making and operational efficiency in an increasingly competitive landscape. This breakthrough underscores the critical importance of advanced AI capabilities in driving innovation and economic growth.",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "link": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "published_date": "2026-12-03T23:41:53+00:00",
+      "summary": "NVIDIA is pioneering a transformative approach to data centers that allows them to function like a dimmer switch, dynamically adjusting power usage in response to grid demand, which could significantly enhance energy efficiency and reliability in an era of increasing energy strain. This breakthrough not only optimizes resource consumption but also positions data centers as proactive participants in the energy ecosystem, potentially reshaping the future of computing infrastructure.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "China develops light stealth fighter for both crewed and uncrewed missions",
+      "link": "https://www.scmp.com/news/china/military/article/3376784/china-develops-light-stealth-fighter-both-crewed-and-uncrewed-missions",
+      "published_date": "2026-12-03T19:15:33+00:00",
+      "summary": "China's development of the Light Dual Mode Fighter (LDMF), capable of operating in both crewed and uncrewed configurations, represents a significant leap in military aviation technology, potentially enhancing operational flexibility and strategic capabilities in modern warfare. This innovation not only showcases China's growing aerospace prowess but also underscores the increasing importance of adaptable combat systems in global defense strategies.",
+      "source": "China News",
+      "category": "SCMP"
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "published_date": "2026-12-03T18:00:00+00:00",
+      "summary": "Google AI's introduction of mid-conversation instructions in the Gemini API revolutionizes real-time interaction by allowing users to seamlessly modify dialogue and tools during conversations, significantly enhancing the adaptability and responsiveness of AI systems in dynamic environments. This breakthrough not only improves user experience but also opens new avenues for applications in customer service, virtual assistants, and beyond.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "published_date": "2026-12-03T17:43:50+00:00",
+      "summary": "NVIDIA's advancements in accelerated computing are significantly narrowing the gap between current quantum processors and the capability to tackle complex scientific challenges, as highlighted by Sam Stanwyck at GTC Washington, D.C., emphasizing breakthroughs in quantum hardware development and resource efficiency for applications in chemistry. This progress not only propels the timeline for practical quantum computing but also holds transformative potential for various scientific fields.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "published_date": "2026-12-03T17:00:00+00:00",
+      "summary": "In November 2026, Google AI unveiled groundbreaking advancements that promise to revolutionize the landscape of artificial intelligence, enhancing capabilities across various sectors and setting new standards for innovation and efficiency. This leap forward not only showcases Google's commitment to leading AI development but also underscores the transformative potential of these technologies in everyday applications.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "published_date": "2026-12-03T16:00:33+00:00",
+      "summary": "NVIDIA's Rory Kelleher highlights a groundbreaking shift in healthcare as AI agents are poised to alleviate the impending shortage of 11 million healthcare workers by 2030, enhancing patient care and driving significant medical breakthroughs. This innovation not only addresses a critical workforce gap but also promises to revolutionize the delivery of healthcare services.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "published_date": "2026-12-03T14:00:00+00:00",
+      "summary": "Intuit and OpenAI have unveiled NightFalcon, a groundbreaking solution that merges Intuit's business insights with OpenAI's advanced cybersecurity technology to automate complex investigations and streamline remediation processes, significantly enhancing security in intricate workflows. This innovation not only bolsters organizational defenses but also transforms how businesses manage and respond to cyber threats.",
       "source": "OpenAI",
       "category": "AI"
     },
     {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "link": "https://openai.com/business/customer-stories/leave-a-nest",
-      "published_date": "2026-12-02T20:00:00+00:00",
-      "summary": "Leave a Nest's CIO, George Yoshida, revolutionized IT management by utilizing a simple dot system that not only identified outdated presentation materials but also streamlined IT requests through Slack, showcasing a transformative approach to operational efficiency. This breakthrough highlights the potential of innovative, low-tech solutions in enhancing workplace productivity and communication.",
-      "source": "OpenAI",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "published_date": "2026-12-03T14:00:00+00:00",
+      "summary": "Google AI's latest Gemini initiative reveals three innovative holiday trends that leverage AI-driven prompts, transforming how users engage with seasonal activities—from capturing festive moments to enhancing culinary experiences—significantly elevating the intersection of technology and tradition. This breakthrough not only enriches user creativity but also sets a new standard for personalized, interactive holiday planning.",
+      "source": "Google AI",
       "category": "AI"
     },
     {
-      "title": "Nvidia servers hit US$3m in China’s grey market as US closes loopholes",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3376587/nvidia-servers-hit-us3m-chinas-grey-market-us-closes-loopholes",
-      "published_date": "2026-12-02T13:00:12+00:00",
-      "summary": "Nvidia's B300 AI processors are now commanding prices of up to $3 million in China's grey market, reflecting a staggering 50% increase as domestic developers scramble to adapt amid tightening US export controls, highlighting the critical dependency on American technology in the rapidly evolving AI landscape. This surge not only underscores the escalating demand for advanced AI capabilities but also raises concerns over the geopolitical implications of technology access and innovation.",
+      "title": "Apple reveals the winners of the 2026 App Store Awards",
+      "link": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+      "published_date": "2026-12-03T13:59:23+00:00",
+      "summary": "Apple's 2026 App Store Awards spotlight 17 groundbreaking apps and games that have significantly enhanced user experience, underscoring the company's commitment to innovation and excellence in the digital landscape. This recognition not only celebrates creativity but also sets a new benchmark for app development in an increasingly competitive market.",
+      "source": "Apple",
+      "category": "AI"
+    },
+    {
+      "title": "Why US bet on proprietary AI against Chinese open-source models is doomed",
+      "link": "https://www.scmp.com/opinion/world-opinion/article/3376484/why-us-bet-proprietary-ai-against-chinese-open-source-models-doomed",
+      "published_date": "2026-12-03T12:30:12+00:00",
+      "summary": "The United States' aggressive strategy to restrict China's access to semiconductor technology in a bid to maintain dominance in artificial intelligence may only temporarily delay the advancement of Chinese open-source models, as global demand for these technologies remains robust and unyielding. This approach risks deepening the divide in AI capabilities while failing to address the underlying market dynamics that drive innovation and adoption.",
+      "source": "SCMP China Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "China unveils life-size humanoid combat support robot",
+      "link": "https://www.scmp.com/news/china/military/article/3376760/chinese-military-unveils-life-size-humanoid-combat-support-robot",
+      "published_date": "2026-12-03T12:28:50+00:00",
+      "summary": "China has introduced a groundbreaking life-size humanoid combat support robot capable of assisting frontline military units, showcasing advanced capabilities such as low crawling and handling explosive devices, which could significantly enhance operational efficiency and safety in combat scenarios. This innovation not only underscores China's commitment to advancing military technology but also raises the stakes in global defense capabilities.",
+      "source": "China News",
+      "category": "SCMP"
+    },
+    {
+      "title": "US export curbs could push US$20 billion of China AI chip spending to local firms: Nomura",
+      "link": "https://www.scmp.com/tech/tech-war/article/3376733/us-export-curbs-could-push-us20-billion-china-ai-chip-spending-local-firms-nomura",
+      "published_date": "2026-12-03T12:00:21+00:00",
+      "summary": "US export restrictions are poised to redirect up to $20 billion in annual AI chip spending from Chinese internet companies to local suppliers, significantly reshaping the landscape of the semiconductor market and enhancing China's self-sufficiency in advanced technology. This shift underscores the growing impact of geopolitical tensions on global supply chains and the competitive dynamics of the tech industry.",
       "source": "SCMP Tech",
       "category": "SCMP"
     },
     {
-      "title": "Gold man",
-      "link": "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india",
-      "published_date": "2026-12-02T11:01:00+00:00",
-      "summary": "• The 'Gold Man of Bihar' serves as a mirror reflecting society's obsession with wealth and the superficial allure of materialism.  \n• Through satire, the essay critiques the lengths individuals will go to in order to attain and display status.  \n• The narrative invites readers to question the true value of opulence in a world increasingly defined by consumerism.  \n• It highlights the absurdity of equating self-worth with the quantity of gold one possesses, prompting deeper introspection on identity.",
+      "title": "How we measure alignment",
+      "link": "https://openai.com/index/how-we-measure-alignment",
+      "published_date": "2026-12-03T12:00:00+00:00",
+      "summary": "OpenAI has unveiled a comprehensive framework for measuring AI alignment that combines static evaluations, real-time monitoring during training and deployment, and adversarial auditing, highlighting both the insights gained and the limitations of each method. This breakthrough is crucial as it addresses the pressing need for ensuring that AI systems operate in harmony with human values and intentions, paving the way for safer and more reliable AI technologies.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
+      "title": "A people’s history of cement",
+      "link": "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown",
+      "published_date": "2026-12-03T11:01:00+00:00",
+      "summary": "• The narrative intertwines the industrial rise of Davenport, CA, with the mystical allure of cement as both a material and a metaphor for human ambition.  \n• Local legends and archival footage reveal the complex relationship between community identity and the cement industry’s transformative power.  \n• The essay explores how the physical landscape of Davenport is shaped by the very substance that built it, raising questions about progress and environmental impact.  \n• Cement serves as a symbol of both creation and destruction, reflecting humanity's dual capacity for innovation and ecological disregard.  \n• Ultimately, the history of cement in Davenport invites contemplation on the legacies we leave behind and the stories we choose to tell.",
       "source": "Aeon Essays",
       "category": "Aeon"
     },
     {
-      "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips after US curbs: sources",
-      "link": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
-      "published_date": "2026-12-02T08:50:06+00:00",
-      "summary": "Tencent, Alibaba, and ByteDance are reallocating their 2027 budgets from Nvidia to domestic chip alternatives in response to new US restrictions, signaling a significant shift in the competitive landscape of AI technology and a push for self-sufficiency in China’s tech industry. This move not only underscores the growing tensions between the US and China but also highlights the urgency for Chinese firms to secure their AI capabilities amid geopolitical pressures.",
+      "title": "Should women be kings?",
+      "link": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+      "published_date": "2026-12-03T11:00:00+00:00",
+      "summary": "• Traditional notions of kingship are rooted in male dominance, yet history reveals that women have often wielded power through collaboration and empathy.  \n• The current global crises demand a shift from authoritarian leadership to inclusive governance, where women's perspectives can drive meaningful change.  \n• Women leaders challenge the outdated paradigms of power, offering alternative models that prioritize community and sustainability over conquest.  \n• Embracing women in positions of authority can redefine leadership, fostering resilience and adaptability in the face of contemporary challenges.  \n• The question of whether women should be kings invites us to reconsider the very nature of power and its potential for transformation in society.",
+      "source": "Aeon Essays",
+      "category": "Aeon"
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "link": "https://openai.com/business/customer-stories/pillsbury",
+      "published_date": "2026-12-03T08:00:00+00:00",
+      "summary": "Pillsbury is revolutionizing legal practice by leveraging AI to enhance access to its extensive collective knowledge, empowering lawyers to utilize past insights while maintaining their critical decision-making authority. This breakthrough not only streamlines legal processes but also preserves the essential human element in legal judgment, setting a new standard for the industry.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
+      "title": "China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs",
+      "link": "https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs",
+      "published_date": "2026-12-03T04:48:06+00:00",
+      "summary": "ChangXin Memory Technologies (CXMT) is making a significant move into the domestic AI chip market with a $135 million investment in ASR Microelectronics, positioning itself to capitalize on the growing demand for home-grown semiconductors amid increasing US export restrictions. This strategic shift not only diversifies CXMT's portfolio but also underscores China's push for self-sufficiency in critical technology sectors.",
       "source": "SCMP Tech",
       "category": "SCMP"
     }
