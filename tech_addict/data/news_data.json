@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T04:42:36.895414+00:00",
+  "last_updated": "2026-12-05T06:51:33.547084+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -226,148 +226,36 @@
       "category": "AI"
     },
     {
-      "title": "MiniMax shares soar after debut of AI model built for Huawei, Alibaba, other Chinese chips",
-      "link": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
-      "published_date": "2026-12-04T04:00:54+00:00",
-      "summary": "MiniMax's shares skyrocketed 42% following the launch of its M4 AI model, designed for optimal performance on domestic chips like Huawei's Ascend 950DT, highlighting a significant shift in Chinese AI development as it adapts to U.S. semiconductor export restrictions. This breakthrough not only enhances China's technological self-sufficiency but also positions MiniMax as a key player in the evolving landscape of AI infrastructure.",
-      "source": "SCMP Tech",
+      "title": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+      "link": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+      "published_date": "2026-12-04T21:52:05+00:00",
+      "summary": "TSMC's commitment of an additional US$100 billion to expand its US operations underscores a pivotal moment in the AI race, as the US aims to solidify its dominance in semiconductor manufacturing, a critical technology for achieving superintelligence ahead of China. This strategic investment not only enhances national security but also positions the US at the forefront of the global AI landscape.",
+      "source": "Diplomacy & Defence",
       "category": "SCMP"
     },
     {
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-      "published_date": "2026-12-03T23:53:06+00:00",
-      "summary": "NVIDIA's Gilad Shainer reveals a groundbreaking vision of super intelligence factories, where diverse computing components are seamlessly integrated into a single, cohesive unit, revolutionizing the way we think about data processing and efficiency in AI development. This paradigm shift could redefine the architecture of computing, enabling unprecedented performance and scalability in the era of advanced AI.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "link": "https://blogs.nvidia.com/blog/grid-data-centers/",
-      "published_date": "2026-12-03T23:41:53+00:00",
-      "summary": "NVIDIA is pioneering a transformative approach to data centers that allows them to function like a dimmer switch, dynamically adjusting power usage in response to grid demand, which could significantly enhance energy efficiency and reliability in an era of increasing energy strain. This breakthrough not only optimizes resource consumption but also positions data centers as proactive participants in the energy ecosystem, potentially reshaping the future of computing infrastructure.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "China develops light stealth fighter for both crewed and uncrewed missions",
-      "link": "https://www.scmp.com/news/china/military/article/3376784/china-develops-light-stealth-fighter-both-crewed-and-uncrewed-missions",
-      "published_date": "2026-12-03T19:15:33+00:00",
-      "summary": "China's development of the Light Dual Mode Fighter (LDMF), capable of operating in both crewed and uncrewed configurations, represents a significant leap in military aviation technology, potentially enhancing operational flexibility and strategic capabilities in modern warfare. This innovation not only showcases China's growing aerospace prowess but also underscores the increasing importance of adaptable combat systems in global defense strategies.",
-      "source": "China News",
-      "category": "SCMP"
-    },
-    {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "published_date": "2026-12-03T18:00:00+00:00",
-      "summary": "Google AI's introduction of mid-conversation instructions in the Gemini API revolutionizes real-time interaction by allowing users to seamlessly modify dialogue and tools during conversations, significantly enhancing the adaptability and responsiveness of AI systems in dynamic environments. This breakthrough not only improves user experience but also opens new avenues for applications in customer service, virtual assistants, and beyond.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-      "published_date": "2026-12-03T17:43:50+00:00",
-      "summary": "NVIDIA's advancements in accelerated computing are significantly narrowing the gap between current quantum processors and the capability to tackle complex scientific challenges, as highlighted by Sam Stanwyck at GTC Washington, D.C., emphasizing breakthroughs in quantum hardware development and resource efficiency for applications in chemistry. This progress not only propels the timeline for practical quantum computing but also holds transformative potential for various scientific fields.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "The latest AI news we announced in November 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "published_date": "2026-12-03T17:00:00+00:00",
-      "summary": "In November 2026, Google AI unveiled groundbreaking advancements that promise to revolutionize the landscape of artificial intelligence, enhancing capabilities across various sectors and setting new standards for innovation and efficiency. This leap forward not only showcases Google's commitment to leading AI development but also underscores the transformative potential of these technologies in everyday applications.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "published_date": "2026-12-03T16:00:33+00:00",
-      "summary": "NVIDIA's Rory Kelleher highlights a groundbreaking shift in healthcare as AI agents are poised to alleviate the impending shortage of 11 million healthcare workers by 2030, enhancing patient care and driving significant medical breakthroughs. This innovation not only addresses a critical workforce gap but also promises to revolutionize the delivery of healthcare services.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "link": "https://openai.com/business/customer-stories/intuit",
-      "published_date": "2026-12-03T14:00:00+00:00",
-      "summary": "Intuit and OpenAI have unveiled NightFalcon, a groundbreaking solution that merges Intuit's business insights with OpenAI's advanced cybersecurity technology to automate complex investigations and streamline remediation processes, significantly enhancing security in intricate workflows. This innovation not only bolsters organizational defenses but also transforms how businesses manage and respond to cyber threats.",
+      "title": "Expanding AI access for California’s public servants",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "published_date": "2026-12-04T16:00:00+00:00",
+      "summary": "California is revolutionizing public service by providing eligible state and local agencies access to ChatGPT Enterprise at no monthly fee and a 50% discount on usage, significantly enhancing AI capabilities for government operations. This initiative not only democratizes advanced technology for public servants but also promises to improve efficiency and innovation in delivering services to citizens.",
       "source": "OpenAI",
       "category": "AI"
     },
     {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "published_date": "2026-12-03T14:00:00+00:00",
-      "summary": "Google AI's latest Gemini initiative reveals three innovative holiday trends that leverage AI-driven prompts, transforming how users engage with seasonal activities—from capturing festive moments to enhancing culinary experiences—significantly elevating the intersection of technology and tradition. This breakthrough not only enriches user creativity but also sets a new standard for personalized, interactive holiday planning.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "Apple reveals the winners of the 2026 App Store Awards",
-      "link": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
-      "published_date": "2026-12-03T13:59:23+00:00",
-      "summary": "Apple's 2026 App Store Awards spotlight 17 groundbreaking apps and games that have significantly enhanced user experience, underscoring the company's commitment to innovation and excellence in the digital landscape. This recognition not only celebrates creativity but also sets a new benchmark for app development in an increasingly competitive market.",
-      "source": "Apple",
-      "category": "AI"
-    },
-    {
-      "title": "China unveils life-size humanoid combat support robot",
-      "link": "https://www.scmp.com/news/china/military/article/3376760/chinese-military-unveils-life-size-humanoid-combat-support-robot",
-      "published_date": "2026-12-03T12:28:50+00:00",
-      "summary": "China has introduced a groundbreaking life-size humanoid combat support robot capable of assisting frontline military units, showcasing advanced capabilities such as low crawling and handling explosive devices, which could significantly enhance operational efficiency and safety in combat scenarios. This innovation not only underscores China's commitment to advancing military technology but also raises the stakes in global defense capabilities.",
-      "source": "China News",
-      "category": "SCMP"
-    },
-    {
-      "title": "US export curbs could push US$20 billion of China AI chip spending to local firms: Nomura",
-      "link": "https://www.scmp.com/tech/tech-war/article/3376733/us-export-curbs-could-push-us20-billion-china-ai-chip-spending-local-firms-nomura",
-      "published_date": "2026-12-03T12:00:21+00:00",
-      "summary": "US export restrictions are poised to redirect up to $20 billion in annual AI chip spending from Chinese internet companies to local suppliers, significantly reshaping the landscape of the semiconductor market and enhancing China's self-sufficiency in advanced technology. This shift underscores the growing impact of geopolitical tensions on global supply chains and the competitive dynamics of the tech industry.",
+      "title": "Alibaba opens Qwen-powered AI research system to global scientists in academic push",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push",
+      "published_date": "2026-12-04T13:30:16+00:00",
+      "summary": "Alibaba's launch of the Qwen-powered AI research system, BermudaScope, marks a significant shift towards transparency in AI by allowing global scientists to access and control the reasoning processes behind AI models, potentially revolutionizing research methodologies and fostering greater collaboration in the scientific community. This initiative not only enhances the credibility of AI applications but also positions Alibaba as a leader in ethical AI development.",
       "source": "SCMP Tech",
       "category": "SCMP"
     },
     {
-      "title": "How we measure alignment",
-      "link": "https://openai.com/index/how-we-measure-alignment",
-      "published_date": "2026-12-03T12:00:00+00:00",
-      "summary": "OpenAI has unveiled a comprehensive framework for measuring AI alignment that combines static evaluations, real-time monitoring during training and deployment, and adversarial auditing, highlighting both the insights gained and the limitations of each method. This breakthrough is crucial as it addresses the pressing need for ensuring that AI systems operate in harmony with human values and intentions, paving the way for safer and more reliable AI technologies.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "A people’s history of cement",
-      "link": "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown",
-      "published_date": "2026-12-03T11:01:00+00:00",
-      "summary": "• The narrative intertwines the industrial rise of Davenport, CA, with the mystical allure of cement as both a material and a metaphor for human ambition.  \n• Local legends and archival footage reveal the complex relationship between community identity and the cement industry’s transformative power.  \n• The essay explores how the physical landscape of Davenport is shaped by the very substance that built it, raising questions about progress and environmental impact.  \n• Cement serves as a symbol of both creation and destruction, reflecting humanity's dual capacity for innovation and ecological disregard.  \n• Ultimately, the history of cement in Davenport invites contemplation on the legacies we leave behind and the stories we choose to tell.",
+      "title": "When I vanished",
+      "link": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+      "published_date": "2026-12-04T11:00:00+00:00",
+      "summary": "• A profound seizure can strip away one's identity while leaving the essence of awareness intact.  \n• The experience of losing selfhood invites a deeper exploration of consciousness and existence.  \n• Philosophical insights can illuminate the complexities of identity and the nature of being.  \n• The interplay between self and awareness challenges conventional understandings of personal identity.  \n• Ultimately, the journey through loss of self reveals the resilience and continuity of consciousness.",
       "source": "Aeon Essays",
       "category": "Aeon"
-    },
-    {
-      "title": "Should women be kings?",
-      "link": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
-      "published_date": "2026-12-03T11:00:00+00:00",
-      "summary": "• Traditional notions of kingship are rooted in male dominance, yet history reveals that women have often wielded power through collaboration and empathy.  \n• The current global crises demand a shift from authoritarian leadership to inclusive governance, where women's perspectives can drive meaningful change.  \n• Women leaders challenge the outdated paradigms of power, offering alternative models that prioritize community and sustainability over conquest.  \n• Embracing women in positions of authority can redefine leadership, fostering resilience and adaptability in the face of contemporary challenges.  \n• The question of whether women should be kings invites us to reconsider the very nature of power and its potential for transformation in society.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
-    },
-    {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "link": "https://openai.com/business/customer-stories/pillsbury",
-      "published_date": "2026-12-03T08:00:00+00:00",
-      "summary": "Pillsbury is revolutionizing legal practice by leveraging AI to enhance access to its extensive collective knowledge, empowering lawyers to utilize past insights while maintaining their critical decision-making authority. This breakthrough not only streamlines legal processes but also preserves the essential human element in legal judgment, setting a new standard for the industry.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs",
-      "link": "https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs",
-      "published_date": "2026-12-03T04:48:06+00:00",
-      "summary": "ChangXin Memory Technologies (CXMT) is making a significant move into the domestic AI chip market with a $135 million investment in ASR Microelectronics, positioning itself to capitalize on the growing demand for home-grown semiconductors amid increasing US export restrictions. This strategic shift not only diversifies CXMT's portfolio but also underscores China's push for self-sufficiency in critical technology sectors.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
     }
   ]
 }
