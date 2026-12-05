@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T06:51:33.547084+00:00",
+  "last_updated": "2026-12-05T12:27:53.577828+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -226,6 +226,14 @@
       "category": "AI"
     },
     {
+      "title": "‘Harvest now, decrypt later’: understanding the hacking threat from AI, quantum computing",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3376917/harvest-now-decrypt-later-understanding-hacking-threat-ai-quantum-computing",
+      "published_date": "2026-12-05T08:00:13+00:00",
+      "summary": "The convergence of AI and quantum computing poses a significant threat as hackers may be stockpiling encrypted data, anticipating that advancements in AI will enable them to decrypt it far sooner than previously thought, potentially unleashing a wave of cyberattacks. This alarming strategy, known as \"harvest now, decrypt later,\" underscores the urgent need for enhanced cybersecurity measures to safeguard sensitive information against future breaches.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
       "title": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
       "link": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
       "published_date": "2026-12-04T21:52:05+00:00",
@@ -248,14 +256,6 @@
       "summary": "Alibaba's launch of the Qwen-powered AI research system, BermudaScope, marks a significant shift towards transparency in AI by allowing global scientists to access and control the reasoning processes behind AI models, potentially revolutionizing research methodologies and fostering greater collaboration in the scientific community. This initiative not only enhances the credibility of AI applications but also positions Alibaba as a leader in ethical AI development.",
       "source": "SCMP Tech",
       "category": "SCMP"
-    },
-    {
-      "title": "When I vanished",
-      "link": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
-      "published_date": "2026-12-04T11:00:00+00:00",
-      "summary": "• A profound seizure can strip away one's identity while leaving the essence of awareness intact.  \n• The experience of losing selfhood invites a deeper exploration of consciousness and existence.  \n• Philosophical insights can illuminate the complexities of identity and the nature of being.  \n• The interplay between self and awareness challenges conventional understandings of personal identity.  \n• Ultimately, the journey through loss of self reveals the resilience and continuity of consciousness.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
     }
   ]
 }
