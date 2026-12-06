@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T06:39:36.058228+00:00",
+  "last_updated": "2026-12-06T12:24:43.354570+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -234,18 +234,10 @@
       "category": "AI"
     },
     {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "published_date": "2026-12-05T09:00:00+00:00",
-      "summary": "OpenAI and Anthropic have identified vulnerabilities in existing online cryptographic methods, underscoring the urgent need for the swift implementation of NIST's post-quantum standards, which promise to enhance security against emerging quantum threats. This breakthrough is crucial as it addresses potential risks to data integrity and privacy in an increasingly digital world.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "‘Harvest now, decrypt later’: understanding the hacking threat from AI, quantum computing",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3376917/harvest-now-decrypt-later-understanding-hacking-threat-ai-quantum-computing",
-      "published_date": "2026-12-05T08:00:13+00:00",
-      "summary": "The convergence of AI and quantum computing poses a significant threat as hackers may be stockpiling encrypted data, anticipating that advancements in AI will enable them to decrypt it far sooner than previously thought, potentially unleashing a wave of cyberattacks. This alarming strategy, known as \"harvest now, decrypt later,\" underscores the urgent need for enhanced cybersecurity measures to safeguard sensitive information against future breaches.",
+      "title": "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3376911/kgi-dismisses-ai-bubble-fears-sees-24-fold-surge-computing-demand-2030",
+      "published_date": "2026-12-06T09:00:10+00:00",
+      "summary": "KGI's latest report predicts a staggering 24-fold increase in global AI computing demand by 2030, asserting that the current technology stock sell-offs are an overreaction and signaling a robust shift towards commercial monetization in the AI sector. This breakthrough underscores the enduring potential of AI, positioning it as a cornerstone of future technological advancement and economic growth.",
       "source": "SCMP Tech",
       "category": "SCMP"
     }
