@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T12:27:53.577828+00:00",
+  "last_updated": "2026-12-06T06:39:36.058228+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -194,6 +194,14 @@
       "category": "AI"
     },
     {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "published_date": "2026-12-06T06:39:24.211320+00:00",
+      "summary": "Anthropic and OpenAI have announced groundbreaking advancements in cryptography that promise to enhance data security and privacy, potentially revolutionizing how sensitive information is protected across industries. This collaboration signifies a pivotal moment in the tech landscape, as it addresses escalating concerns over data breaches and establishes a new standard for secure communications.",
+      "source": "Anthropic",
+      "category": "AI"
+    },
+    {
       "title": "Features",
       "link": "https://www.anthropic.com/news/features",
       "published_date": "2026-10-21T03:57:47.714401+00:00",
@@ -226,34 +234,18 @@
       "category": "AI"
     },
     {
-      "title": "‘Harvest now, decrypt later’: understanding the hacking threat from AI, quantum computing",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3376917/harvest-now-decrypt-later-understanding-hacking-threat-ai-quantum-computing",
-      "published_date": "2026-12-05T08:00:13+00:00",
-      "summary": "The convergence of AI and quantum computing poses a significant threat as hackers may be stockpiling encrypted data, anticipating that advancements in AI will enable them to decrypt it far sooner than previously thought, potentially unleashing a wave of cyberattacks. This alarming strategy, known as \"harvest now, decrypt later,\" underscores the urgent need for enhanced cybersecurity measures to safeguard sensitive information against future breaches.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
-      "link": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
-      "published_date": "2026-12-04T21:52:05+00:00",
-      "summary": "TSMC's commitment of an additional US$100 billion to expand its US operations underscores a pivotal moment in the AI race, as the US aims to solidify its dominance in semiconductor manufacturing, a critical technology for achieving superintelligence ahead of China. This strategic investment not only enhances national security but also positions the US at the forefront of the global AI landscape.",
-      "source": "Diplomacy & Defence",
-      "category": "SCMP"
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "published_date": "2026-12-04T16:00:00+00:00",
-      "summary": "California is revolutionizing public service by providing eligible state and local agencies access to ChatGPT Enterprise at no monthly fee and a 50% discount on usage, significantly enhancing AI capabilities for government operations. This initiative not only democratizes advanced technology for public servants but also promises to improve efficiency and innovation in delivering services to citizens.",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published_date": "2026-12-05T09:00:00+00:00",
+      "summary": "OpenAI and Anthropic have identified vulnerabilities in existing online cryptographic methods, underscoring the urgent need for the swift implementation of NIST's post-quantum standards, which promise to enhance security against emerging quantum threats. This breakthrough is crucial as it addresses potential risks to data integrity and privacy in an increasingly digital world.",
       "source": "OpenAI",
       "category": "AI"
     },
     {
-      "title": "Alibaba opens Qwen-powered AI research system to global scientists in academic push",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push",
-      "published_date": "2026-12-04T13:30:16+00:00",
-      "summary": "Alibaba's launch of the Qwen-powered AI research system, BermudaScope, marks a significant shift towards transparency in AI by allowing global scientists to access and control the reasoning processes behind AI models, potentially revolutionizing research methodologies and fostering greater collaboration in the scientific community. This initiative not only enhances the credibility of AI applications but also positions Alibaba as a leader in ethical AI development.",
+      "title": "‘Harvest now, decrypt later’: understanding the hacking threat from AI, quantum computing",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3376917/harvest-now-decrypt-later-understanding-hacking-threat-ai-quantum-computing",
+      "published_date": "2026-12-05T08:00:13+00:00",
+      "summary": "The convergence of AI and quantum computing poses a significant threat as hackers may be stockpiling encrypted data, anticipating that advancements in AI will enable them to decrypt it far sooner than previously thought, potentially unleashing a wave of cyberattacks. This alarming strategy, known as \"harvest now, decrypt later,\" underscores the urgent need for enhanced cybersecurity measures to safeguard sensitive information against future breaches.",
       "source": "SCMP Tech",
       "category": "SCMP"
     }
