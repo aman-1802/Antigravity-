@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T12:24:43.354570+00:00",
+  "last_updated": "2026-12-07T07:09:29.250698+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -98,6 +98,14 @@
       "category": "AI"
     },
     {
+      "title": "Investing in the public benefit",
+      "link": "https://www.anthropic.com/news/public-benefit-fund",
+      "published_date": "2026-10-21T03:57:47.714286+00:00",
+      "summary": "Anthropic is pioneering a new model for corporate responsibility by allocating a portion of its shares to the Anthropic Public Benefit Fund, ensuring that as the company expands, its commitment to public welfare and ethical AI development will grow alongside it. This innovative approach not only enhances accountability but also sets a precedent for how tech companies can align profit with societal benefit.",
+      "source": "Anthropic",
+      "category": "AI"
+    },
+    {
       "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
       "link": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
       "published_date": "2026-10-22T03:58:19.556551+00:00",
@@ -126,6 +134,14 @@
       "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "published_date": "2026-10-23T04:01:32.403511+00:00",
       "summary": "Anthropic has announced a groundbreaking initiative to donate advanced agent skills to the Agentic AI Foundation, a move that could significantly accelerate the development of safe and ethical AI systems. This collaboration not only enhances the foundation's capabilities but also sets a precedent for responsible AI stewardship in the industry.",
+      "source": "Anthropic",
+      "category": "AI"
+    },
+    {
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "link": "https://www.anthropic.com/news/s1-sec",
+      "published_date": "2026-10-27T04:20:30.876568+00:00",
+      "summary": "Anthropic has filed an S-1 with the SEC, signaling its intent to go public in a move that could reshape the competitive landscape of AI technology and attract significant investment to fuel its innovative advancements. This IPO marks a pivotal moment for the company, highlighting the growing demand for AI solutions and the potential for substantial returns in a rapidly evolving market.",
       "source": "Anthropic",
       "category": "AI"
     },
@@ -194,14 +210,6 @@
       "category": "AI"
     },
     {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "published_date": "2026-12-06T06:39:24.211320+00:00",
-      "summary": "Anthropic and OpenAI have announced groundbreaking advancements in cryptography that promise to enhance data security and privacy, potentially revolutionizing how sensitive information is protected across industries. This collaboration signifies a pivotal moment in the tech landscape, as it addresses escalating concerns over data breaches and establishes a new standard for secure communications.",
-      "source": "Anthropic",
-      "category": "AI"
-    },
-    {
       "title": "Features",
       "link": "https://www.anthropic.com/news/features",
       "published_date": "2026-10-21T03:57:47.714401+00:00",
@@ -210,18 +218,10 @@
       "category": "AI"
     },
     {
-      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
-      "link": "https://www.anthropic.com/news/s1-sec",
-      "published_date": "2026-10-27T04:20:30.876568+00:00",
-      "summary": "Anthropic has filed an S-1 with the SEC, signaling its intent to go public in a move that could reshape the competitive landscape of AI technology and attract significant investment to fuel its innovative advancements. This IPO marks a pivotal moment for the company, highlighting the growing demand for AI solutions and the potential for substantial returns in a rapidly evolving market.",
-      "source": "Anthropic",
-      "category": "AI"
-    },
-    {
-      "title": "Investing in the public benefit",
-      "link": "https://www.anthropic.com/news/public-benefit-fund",
-      "published_date": "2026-10-21T03:57:47.714286+00:00",
-      "summary": "Anthropic is pioneering a new model for corporate responsibility by allocating a portion of its shares to the Anthropic Public Benefit Fund, ensuring that as the company expands, its commitment to public welfare and ethical AI development will grow alongside it. This innovative approach not only enhances accountability but also sets a precedent for how tech companies can align profit with societal benefit.",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "published_date": "2026-12-06T06:39:24.211320+00:00",
+      "summary": "Anthropic and OpenAI have announced groundbreaking advancements in cryptography that promise to enhance data security and privacy, potentially revolutionizing how sensitive information is protected across industries. This collaboration signifies a pivotal moment in the tech landscape, as it addresses escalating concerns over data breaches and establishes a new standard for secure communications.",
       "source": "Anthropic",
       "category": "AI"
     },
@@ -232,6 +232,38 @@
       "summary": "Anthropic has unveiled significant advancements in AI safety and alignment, showcasing their commitment to developing robust and responsible AI systems that prioritize ethical considerations, which is crucial as the technology becomes increasingly integrated into everyday life and decision-making processes. This breakthrough not only enhances the reliability of AI applications but also sets a new standard for the industry, emphasizing the importance of aligning AI behavior with human values.",
       "source": "Anthropic",
       "category": "AI"
+    },
+    {
+      "title": "China sets its first reusable rocket standards in race to catch up with SpaceX",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3377069/china-sets-its-first-reusable-rocket-standards-race-catch-spacex",
+      "published_date": "2026-12-07T04:00:24+00:00",
+      "summary": "China has established its first comprehensive standards for reusable rockets, marking a significant step in its ambition to enhance commercial space capabilities and compete with SpaceX, which has revolutionized launch economics. This initiative by the China National Space Administration aims to streamline the entire lifecycle of reusable launch vehicles, signaling a pivotal moment in China's space industry evolution.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Can ‘space diplomacy’ hold as the US and China race back to the moon?",
+      "link": "https://www.scmp.com/tech/article/3376916/can-space-diplomacy-hold-us-and-china-race-back-moon",
+      "published_date": "2026-12-07T02:00:13+00:00",
+      "summary": "As the US and China intensify their competition for lunar dominance, industry leaders emphasize the critical need for \"space diplomacy\" to ensure ongoing dialogue and collaboration, highlighting that even in a fiercely competitive arena, cooperation can pave the way for peaceful coexistence and shared advancements in space exploration.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Huge new tungsten belt could double China’s reserves vital to AI chips and weapons",
+      "link": "https://www.scmp.com/news/china/science/article/3376838/huge-new-tungsten-belt-could-double-chinas-reserves-vital-ai-chips-and-weapons",
+      "published_date": "2026-12-06T12:00:11+00:00",
+      "summary": "Researchers in China have discovered a massive new tungsten belt that could potentially double the nation's reserves of this critical metal, essential for AI chips and advanced weaponry, thereby solidifying China's dominance in the global tungsten market. This breakthrough not only enhances China's strategic resource base but also underscores the geopolitical significance of tungsten in emerging technologies and defense systems.",
+      "source": "China News",
+      "category": "SCMP"
+    },
+    {
+      "title": "China’s ‘brazen’ satellite weapon test poses a challenge: US Pacific commander Paparo",
+      "link": "https://www.scmp.com/news/china/military/article/3377024/chinas-brazen-satellite-weapon-test-poses-challenge-us-pacific-commander-paparo",
+      "published_date": "2026-12-06T11:00:15+00:00",
+      "summary": "China's recent test of a satellite-based weapon capable of intercepting missiles marks a significant escalation in space warfare capabilities, presenting a formidable challenge to U.S. military strategy in the Indo-Pacific region. This unprecedented development underscores the urgent need for Washington to reassess its defense posture in response to China's advancing technological prowess in space.",
+      "source": "China News",
+      "category": "SCMP"
     },
     {
       "title": "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030",
