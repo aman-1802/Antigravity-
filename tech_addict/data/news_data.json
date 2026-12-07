@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T07:09:29.250698+00:00",
+  "last_updated": "2026-12-07T14:00:30.690849+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -234,6 +234,46 @@
       "category": "AI"
     },
     {
+      "title": "Agile and stealthy: China displays confidence and strength at Zhuhai air show",
+      "link": "https://www.scmp.com/news/china/military/article/3377170/agile-and-stealthy-china-displays-confidence-and-strength-zhuhai-air-show",
+      "published_date": "2026-12-07T13:30:05+00:00",
+      "summary": "China's display of advanced military technology at the Zhuhai air show, featuring new missiles and uncrewed systems, underscores its growing confidence and capability in defense innovation, positioning the country among the world's elite military powers. This showcase not only highlights China's technological advancements but also signals a strategic shift in global military dynamics.",
+      "source": "China News",
+      "category": "SCMP"
+    },
+    {
+      "title": "China unveils dual versions of GJ-12 stealth drone at Zhuhai air show",
+      "link": "https://www.scmp.com/news/china/military/article/3377173/china-unveils-dual-versions-gj-12-stealth-drone-zhuhai-air-show",
+      "published_date": "2026-12-07T12:38:19+00:00",
+      "summary": "China has introduced the GJ-12 stealth drone at the Zhuhai air show, featuring two distinct versions designed to function as \"loyal wingmen\" alongside manned fighter jets, marking a significant advancement in collaborative combat capabilities that could reshape aerial warfare strategies.",
+      "source": "China News",
+      "category": "SCMP"
+    },
+    {
+      "title": "The roots weaver",
+      "link": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving",
+      "published_date": "2026-12-07T11:01:00+00:00",
+      "summary": "• The artist elevates the mundane to the extraordinary, revealing the hidden beauty in nature's simplest elements.  \n• Through meticulous craftsmanship, the artist weaves cultural narratives into each creation, bridging tradition and contemporary expression.  \n• The transformation of grass into art serves as a metaphor for resilience and the interconnectedness of life and creativity.  \n• This artistic practice invites reflection on the relationship between humanity and the natural world, urging a deeper appreciation for both.",
+      "source": "Aeon Essays",
+      "category": "Aeon"
+    },
+    {
+      "title": "Permission to belong",
+      "link": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+      "published_date": "2026-12-07T11:00:00+00:00",
+      "summary": "• The dichotomy of welcome and detention highlights the complex nature of belonging in a globalized world.  \n• The question of who decides who belongs reflects deeper societal values and the politics of identity.  \n• Refugees embody the struggle for acceptance, challenging the boundaries of nationhood and community.  \n• The act of welcoming can be both a personal and political statement, redefining the meaning of home.  \n• Ultimately, the journey of refugees invites us to reconsider our own notions of belonging and humanity.",
+      "source": "Aeon Essays",
+      "category": "Aeon"
+    },
+    {
+      "title": "US-China AI race won’t be won by whoever creates more dependence",
+      "link": "https://www.scmp.com/opinion/world-opinion/article/3376520/us-china-ai-race-wont-be-won-whoever-creates-more-dependence",
+      "published_date": "2026-12-07T08:30:09+00:00",
+      "summary": "The ongoing US-China AI race highlights that true leadership in artificial intelligence will not stem from creating dependency, but from fostering stability and innovation amidst global economic turbulence, as demonstrated by President Xi Jinping's positioning of China at the forefront of this critical technological frontier. This shift underscores the importance of ethical AI development and the potential repercussions for international relations and economic power dynamics.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
       "title": "China sets its first reusable rocket standards in race to catch up with SpaceX",
       "link": "https://www.scmp.com/tech/tech-trends/article/3377069/china-sets-its-first-reusable-rocket-standards-race-catch-spacex",
       "published_date": "2026-12-07T04:00:24+00:00",
@@ -246,30 +286,6 @@
       "link": "https://www.scmp.com/tech/article/3376916/can-space-diplomacy-hold-us-and-china-race-back-moon",
       "published_date": "2026-12-07T02:00:13+00:00",
       "summary": "As the US and China intensify their competition for lunar dominance, industry leaders emphasize the critical need for \"space diplomacy\" to ensure ongoing dialogue and collaboration, highlighting that even in a fiercely competitive arena, cooperation can pave the way for peaceful coexistence and shared advancements in space exploration.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Huge new tungsten belt could double China’s reserves vital to AI chips and weapons",
-      "link": "https://www.scmp.com/news/china/science/article/3376838/huge-new-tungsten-belt-could-double-chinas-reserves-vital-ai-chips-and-weapons",
-      "published_date": "2026-12-06T12:00:11+00:00",
-      "summary": "Researchers in China have discovered a massive new tungsten belt that could potentially double the nation's reserves of this critical metal, essential for AI chips and advanced weaponry, thereby solidifying China's dominance in the global tungsten market. This breakthrough not only enhances China's strategic resource base but also underscores the geopolitical significance of tungsten in emerging technologies and defense systems.",
-      "source": "China News",
-      "category": "SCMP"
-    },
-    {
-      "title": "China’s ‘brazen’ satellite weapon test poses a challenge: US Pacific commander Paparo",
-      "link": "https://www.scmp.com/news/china/military/article/3377024/chinas-brazen-satellite-weapon-test-poses-challenge-us-pacific-commander-paparo",
-      "published_date": "2026-12-06T11:00:15+00:00",
-      "summary": "China's recent test of a satellite-based weapon capable of intercepting missiles marks a significant escalation in space warfare capabilities, presenting a formidable challenge to U.S. military strategy in the Indo-Pacific region. This unprecedented development underscores the urgent need for Washington to reassess its defense posture in response to China's advancing technological prowess in space.",
-      "source": "China News",
-      "category": "SCMP"
-    },
-    {
-      "title": "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3376911/kgi-dismisses-ai-bubble-fears-sees-24-fold-surge-computing-demand-2030",
-      "published_date": "2026-12-06T09:00:10+00:00",
-      "summary": "KGI's latest report predicts a staggering 24-fold increase in global AI computing demand by 2030, asserting that the current technology stock sell-offs are an overreaction and signaling a robust shift towards commercial monetization in the AI sector. This breakthrough underscores the enduring potential of AI, positioning it as a cornerstone of future technological advancement and economic growth.",
       "source": "SCMP Tech",
       "category": "SCMP"
     }
