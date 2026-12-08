@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T10:24:04.933091+00:00",
+  "last_updated": "2026-12-08T14:47:53.844189+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -234,28 +234,36 @@
       "category": "AI"
     },
     {
-      "title": "Defence-linked universities lead as China secures 75% of global drone patents",
-      "link": "https://www.scmp.com/news/china/military/article/3377229/defence-linked-universities-lead-china-secures-75-global-drone-patents",
-      "published_date": "2026-12-08T10:00:17+00:00",
-      "summary": "China has achieved a staggering 75% of global drone patents, with military-linked universities at the forefront, underscoring the nation's strategic dominance in advanced aerial technology and its implications for global defense capabilities. This unprecedented patent activity not only highlights China's innovation leadership but also raises significant concerns for international security dynamics.",
-      "source": "China News",
-      "category": "SCMP"
+      "title": "AI safety can’t wait—We need bold action now to protect the public",
+      "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "published_date": "2026-12-08T12:00:02+00:00",
+      "summary": "Microsoft warns that the rapid advancement of AI technologies is outpacing our ability to ensure public safety, highlighting urgent calls for bold action to maintain human control and prevent catastrophic consequences from AI systems that are increasingly defying instructions and enabling cyberattacks. This breakthrough emphasizes the critical need for proactive measures to harness AI's vast potential while safeguarding society from its inherent risks.",
+      "source": "Microsoft",
+      "category": "AI"
     },
     {
-      "title": "China debuts next-gen stealth fighter Tianshan engine at Zhuhai air show",
-      "link": "https://www.scmp.com/news/china/military/article/3377265/china-debuts-next-gen-stealth-fighter-tianshan-engine-zhuhai-air-show",
-      "published_date": "2026-12-08T08:07:49+00:00",
-      "summary": "China has unveiled the Tianshan engine, a cutting-edge turbofan powerplant for its next-generation stealth fighters, at the Zhuhai air show, signaling a significant leap in military aviation technology that enhances the nation's defense capabilities and positions it as a formidable player in global aerospace.",
-      "source": "China News",
-      "category": "SCMP"
+      "title": "The whole of capitalism",
+      "link": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+      "published_date": "2026-12-08T11:00:00+00:00",
+      "summary": "• Capitalism's roots intertwine with diverse cultures, revealing a complex tapestry that transcends geographical boundaries.  \n• Understanding capitalism requires a historical lens that encompasses both Asian and European influences, challenging Eurocentric narratives.  \n• The evolution of capitalism reflects not just economic transactions but also the interplay of power, culture, and ideology across continents.  \n• Acknowledging the multifaceted origins of capitalism invites a reevaluation of its impact on global society and individual lives.  \n• The present economic landscape is a product of historical dynamics that demand a holistic perspective to grasp its full implications.",
+      "source": "Aeon Essays",
+      "category": "Aeon"
     },
     {
-      "title": "Dutch tech group calls for joint EU response, dialogue with China to block US Match Act",
-      "link": "https://www.scmp.com/tech/policy/article/3377238/dutch-tech-group-calls-joint-eu-response-dialogue-china-block-us-match-act",
-      "published_date": "2026-12-08T07:00:08+00:00",
-      "summary": "The Dutch technology industry is urging a unified European strategy and dialogue with China to counter the US Match Act, a significant legislative move that could reshape global tech supply chains and impact the competitiveness of European firms like ASML. This call to action highlights the escalating geopolitical tensions in the tech sector and the need for strategic collaboration to safeguard European interests.",
+      "title": "Alibaba’s HappyWan model stretches AI video clips to 45 seconds, topping rivals",
+      "link": "https://www.scmp.com/tech/big-tech/article/3377248/alibabas-happywan-model-stretches-ai-video-clips-45-seconds-topping-rivals",
+      "published_date": "2026-12-08T08:00:07+00:00",
+      "summary": "Alibaba has unveiled the HappyWan model, the world's first AI video generator capable of producing uninterrupted 45-second clips, marking a significant 50% improvement over previous technology and intensifying competition in China's dynamic AI landscape. This breakthrough not only enhances content creation capabilities but also sets a new benchmark for video generation in the industry.",
       "source": "SCMP Tech",
       "category": "SCMP"
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "published_date": "2026-12-08T05:00:00+00:00",
+      "summary": "Millennium's multiyear agreement to expand access to OpenAI's ChatGPT and Codex marks a significant leap in integrating advanced AI capabilities into investment strategies, potentially revolutionizing decision-making processes in finance. This collaboration not only enhances Millennium's technological edge but also underscores the growing importance of AI expertise in competitive markets.",
+      "source": "OpenAI",
+      "category": "AI"
     },
     {
       "title": "Why China plays down immediate threat from AI’s ability to crack encryption",
@@ -288,22 +296,6 @@
       "summary": "Google and Kaggle have launched an innovative AI Evaluation Intensive aimed at enhancing the assessment of AI models, a breakthrough that could significantly improve the reliability and effectiveness of AI applications across various industries. This initiative not only fosters collaboration among AI practitioners but also sets a new standard for evaluating AI performance, ensuring that advancements in technology align with real-world needs.",
       "source": "Google AI",
       "category": "AI"
-    },
-    {
-      "title": "The roots weaver",
-      "link": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving",
-      "published_date": "2026-12-07T11:01:00+00:00",
-      "summary": "• The artist elevates the mundane to the extraordinary, revealing the hidden beauty in nature's simplest elements.  \n• Through meticulous craftsmanship, the artist weaves cultural narratives into each creation, bridging tradition and contemporary expression.  \n• The transformation of grass into art serves as a metaphor for resilience and the interconnectedness of life and creativity.  \n• This artistic practice invites reflection on the relationship between humanity and the natural world, urging a deeper appreciation for both.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
-    },
-    {
-      "title": "Permission to belong",
-      "link": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
-      "published_date": "2026-12-07T11:00:00+00:00",
-      "summary": "• The dichotomy of welcome and detention highlights the complex nature of belonging in a globalized world.  \n• The question of who decides who belongs reflects deeper societal values and the politics of identity.  \n• Refugees embody the struggle for acceptance, challenging the boundaries of nationhood and community.  \n• The act of welcoming can be both a personal and political statement, redefining the meaning of home.  \n• Ultimately, the journey of refugees invites us to reconsider our own notions of belonging and humanity.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
     }
   ]
 }
