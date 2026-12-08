@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T14:00:30.690849+00:00",
+  "last_updated": "2026-12-08T10:24:04.933091+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -234,20 +234,60 @@
       "category": "AI"
     },
     {
-      "title": "Agile and stealthy: China displays confidence and strength at Zhuhai air show",
-      "link": "https://www.scmp.com/news/china/military/article/3377170/agile-and-stealthy-china-displays-confidence-and-strength-zhuhai-air-show",
-      "published_date": "2026-12-07T13:30:05+00:00",
-      "summary": "China's display of advanced military technology at the Zhuhai air show, featuring new missiles and uncrewed systems, underscores its growing confidence and capability in defense innovation, positioning the country among the world's elite military powers. This showcase not only highlights China's technological advancements but also signals a strategic shift in global military dynamics.",
+      "title": "Defence-linked universities lead as China secures 75% of global drone patents",
+      "link": "https://www.scmp.com/news/china/military/article/3377229/defence-linked-universities-lead-china-secures-75-global-drone-patents",
+      "published_date": "2026-12-08T10:00:17+00:00",
+      "summary": "China has achieved a staggering 75% of global drone patents, with military-linked universities at the forefront, underscoring the nation's strategic dominance in advanced aerial technology and its implications for global defense capabilities. This unprecedented patent activity not only highlights China's innovation leadership but also raises significant concerns for international security dynamics.",
       "source": "China News",
       "category": "SCMP"
     },
     {
-      "title": "China unveils dual versions of GJ-12 stealth drone at Zhuhai air show",
-      "link": "https://www.scmp.com/news/china/military/article/3377173/china-unveils-dual-versions-gj-12-stealth-drone-zhuhai-air-show",
-      "published_date": "2026-12-07T12:38:19+00:00",
-      "summary": "China has introduced the GJ-12 stealth drone at the Zhuhai air show, featuring two distinct versions designed to function as \"loyal wingmen\" alongside manned fighter jets, marking a significant advancement in collaborative combat capabilities that could reshape aerial warfare strategies.",
+      "title": "China debuts next-gen stealth fighter Tianshan engine at Zhuhai air show",
+      "link": "https://www.scmp.com/news/china/military/article/3377265/china-debuts-next-gen-stealth-fighter-tianshan-engine-zhuhai-air-show",
+      "published_date": "2026-12-08T08:07:49+00:00",
+      "summary": "China has unveiled the Tianshan engine, a cutting-edge turbofan powerplant for its next-generation stealth fighters, at the Zhuhai air show, signaling a significant leap in military aviation technology that enhances the nation's defense capabilities and positions it as a formidable player in global aerospace.",
       "source": "China News",
       "category": "SCMP"
+    },
+    {
+      "title": "Dutch tech group calls for joint EU response, dialogue with China to block US Match Act",
+      "link": "https://www.scmp.com/tech/policy/article/3377238/dutch-tech-group-calls-joint-eu-response-dialogue-china-block-us-match-act",
+      "published_date": "2026-12-08T07:00:08+00:00",
+      "summary": "The Dutch technology industry is urging a unified European strategy and dialogue with China to counter the US Match Act, a significant legislative move that could reshape global tech supply chains and impact the competitiveness of European firms like ASML. This call to action highlights the escalating geopolitical tensions in the tech sector and the need for strategic collaboration to safeguard European interests.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Why China plays down immediate threat from AI’s ability to crack encryption",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3377149/why-china-plays-down-immediate-threat-ais-ability-crack-encryption",
+      "published_date": "2026-12-08T02:00:08+00:00",
+      "summary": "China's dismissal of the immediate threat posed by AI's advancements in breaking next-generation encryption contrasts sharply with growing concerns in the US, highlighting a critical geopolitical tension as AI technologies evolve to challenge the very foundations of digital security. This breakthrough not only raises alarms about the future of cryptography but also underscores the urgent need for nations to reassess their cybersecurity strategies in an increasingly AI-driven landscape.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "published_date": "2026-12-07T23:05:46+00:00",
+      "summary": "NVIDIA's suppliers highlight a transformative shift in American manufacturing, leveraging advanced simulations and collaborative robotics to revolutionize factory operations, enhancing safety and efficiency in producing everything from automobiles to supercomputers. This breakthrough not only signifies a new industrial era but also underscores the critical role of technology in reshaping the future of manufacturing.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "published_date": "2026-12-07T22:09:17+00:00",
+      "summary": "NVIDIA's introduction of open models at NeurIPS empowers researchers to customize and leverage advanced machine learning tools, potentially revolutionizing problem-solving across various disciplines. This initiative not only democratizes access to cutting-edge technology but also accelerates innovation by enabling tailored solutions to longstanding challenges.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "published_date": "2026-12-07T18:00:00+00:00",
+      "summary": "Google and Kaggle have launched an innovative AI Evaluation Intensive aimed at enhancing the assessment of AI models, a breakthrough that could significantly improve the reliability and effectiveness of AI applications across various industries. This initiative not only fosters collaboration among AI practitioners but also sets a new standard for evaluating AI performance, ensuring that advancements in technology align with real-world needs.",
+      "source": "Google AI",
+      "category": "AI"
     },
     {
       "title": "The roots weaver",
@@ -264,30 +304,6 @@
       "summary": "• The dichotomy of welcome and detention highlights the complex nature of belonging in a globalized world.  \n• The question of who decides who belongs reflects deeper societal values and the politics of identity.  \n• Refugees embody the struggle for acceptance, challenging the boundaries of nationhood and community.  \n• The act of welcoming can be both a personal and political statement, redefining the meaning of home.  \n• Ultimately, the journey of refugees invites us to reconsider our own notions of belonging and humanity.",
       "source": "Aeon Essays",
       "category": "Aeon"
-    },
-    {
-      "title": "US-China AI race won’t be won by whoever creates more dependence",
-      "link": "https://www.scmp.com/opinion/world-opinion/article/3376520/us-china-ai-race-wont-be-won-whoever-creates-more-dependence",
-      "published_date": "2026-12-07T08:30:09+00:00",
-      "summary": "The ongoing US-China AI race highlights that true leadership in artificial intelligence will not stem from creating dependency, but from fostering stability and innovation amidst global economic turbulence, as demonstrated by President Xi Jinping's positioning of China at the forefront of this critical technological frontier. This shift underscores the importance of ethical AI development and the potential repercussions for international relations and economic power dynamics.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "China sets its first reusable rocket standards in race to catch up with SpaceX",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3377069/china-sets-its-first-reusable-rocket-standards-race-catch-spacex",
-      "published_date": "2026-12-07T04:00:24+00:00",
-      "summary": "China has established its first comprehensive standards for reusable rockets, marking a significant step in its ambition to enhance commercial space capabilities and compete with SpaceX, which has revolutionized launch economics. This initiative by the China National Space Administration aims to streamline the entire lifecycle of reusable launch vehicles, signaling a pivotal moment in China's space industry evolution.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Can ‘space diplomacy’ hold as the US and China race back to the moon?",
-      "link": "https://www.scmp.com/tech/article/3376916/can-space-diplomacy-hold-us-and-china-race-back-moon",
-      "published_date": "2026-12-07T02:00:13+00:00",
-      "summary": "As the US and China intensify their competition for lunar dominance, industry leaders emphasize the critical need for \"space diplomacy\" to ensure ongoing dialogue and collaboration, highlighting that even in a fiercely competitive arena, cooperation can pave the way for peaceful coexistence and shared advancements in space exploration.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
     }
   ]
 }
