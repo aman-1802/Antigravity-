@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T10:29:23.782029+00:00",
+  "last_updated": "2026-12-09T17:12:14.296231+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -234,10 +234,50 @@
       "category": "AI"
     },
     {
-      "title": "Alibaba overhauls operations in AI-driven restructuring, uniting enterprise teams",
-      "link": "https://www.scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams",
-      "published_date": "2026-12-09T08:30:10+00:00",
-      "summary": "Alibaba's transformative restructuring merges its workplace and developer software divisions into a unified enterprise AI unit, signaling a strategic pivot towards harnessing artificial intelligence to enhance collaboration and innovation across its platforms. This bold move not only streamlines operations but positions Alibaba at the forefront of the AI revolution in enterprise solutions.",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "published_date": "2026-12-09T17:00:00+00:00",
+      "summary": "Google's groundbreaking initiative, Policy Compass, aims to revolutionize policymaking in South Africa by providing an AI research assistant that enables policymakers to rigorously test and refine draft policies, potentially transforming governance through data-driven insights. This innovation not only enhances decision-making efficiency but also empowers leaders to create more effective and responsive policies in real-time.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "published_date": "2026-12-09T16:00:00+00:00",
+      "summary": "Mazda and OpenAI are revolutionizing automotive design through their collaboration on Astra, leveraging AI agents to conduct simulations that enhance crash safety, optimize aerodynamics, and drive innovative research, potentially transforming the future of vehicle engineering. This breakthrough not only promises to improve vehicle performance and safety but also sets a new standard for integrating artificial intelligence into the automotive industry.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
+      "title": "Chinese open-weight AI model reaches ‘Mythos-level’ cyber capabilities, researchers find",
+      "link": "https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find",
+      "published_date": "2026-12-09T13:30:08+00:00",
+      "summary": "Chinese AI start-up Moonshot AI has developed the Kimi K3.1 Pro, an open-weight model that matches the offensive cyber capabilities of leading US competitors, raising significant security concerns as it democratizes access to advanced hacking tools. This breakthrough signals a pivotal shift in the global cybersecurity landscape, highlighting the urgent need for enhanced defenses against increasingly sophisticated cyber threats.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "China expresses ‘serious concern’ over reports CIA is sharing intelligence with AI firms",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms",
+      "published_date": "2026-12-09T11:30:05+00:00",
+      "summary": "China's alarm over the CIA allegedly sharing classified intelligence with top U.S. AI firms underscores a significant geopolitical tension, as this collaboration could further entrench America's dominance in artificial intelligence and stifle China's competitive edge in a technology pivotal for future global power dynamics.",
+      "source": "Diplomacy & Defence",
+      "category": "SCMP"
+    },
+    {
+      "title": "The mystery of ‘Green Arabia’",
+      "link": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
+      "published_date": "2026-12-09T11:01:00+00:00",
+      "summary": "• The vast and arid landscapes of the Empty Quarter challenge our assumptions about ancient human migration and adaptability.  \n• Evidence suggests that early humans sought not only survival but also cultural and social connections in their quest for greener pastures.  \n• The concept of 'Green Arabia' invites us to reconsider the interplay between environment and human innovation throughout history.  \n• This exploration reveals that the search for resources often intertwines with the pursuit of meaning and community in human existence.",
+      "source": "Aeon Essays",
+      "category": "Aeon"
+    },
+    {
+      "title": "China won’t achieve scale in memory chips for AI until at least 2028, research firm says",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3377427/china-wont-achieve-scale-memory-chips-ai-until-least-2028-research-firm-says",
+      "published_date": "2026-12-09T10:30:07+00:00",
+      "summary": "China's pursuit of advanced memory chips essential for AI applications faces significant delays, with experts predicting that domestic manufacturers will not achieve the necessary scale until at least 2028 due to ongoing technical challenges and increasing US export restrictions. This setback not only hampers China's AI ambitions but also underscores the critical role of high-bandwidth memory in the global tech landscape.",
       "source": "SCMP Tech",
       "category": "SCMP"
     },
@@ -258,14 +298,6 @@
       "category": "SCMP"
     },
     {
-      "title": "US AI cracks: why foreign investors are warming to China’s tech sector again",
-      "link": "https://www.scmp.com/business/china-business/article/3377383/us-ai-cracks-why-foreign-investors-are-warming-chinas-tech-sector-again",
-      "published_date": "2026-12-09T05:00:23+00:00",
-      "summary": "As US enthusiasm for artificial intelligence wanes, foreign investors are increasingly turning to China's tech sector, anticipating a surge in domestic investment aimed at enhancing AI capabilities and narrowing the technological divide with the US. This shift could significantly boost Chinese technology stocks, particularly in the semiconductor industry.",
-      "source": "SCMP China Tech",
-      "category": "SCMP"
-    },
-    {
       "title": "China’s Hygon to unveil new GPU that rivals ‘international mainstream’ products",
       "link": "https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products",
       "published_date": "2026-12-09T02:00:36+00:00",
@@ -280,62 +312,6 @@
       "summary": "OpenAI's innovative use of Codex to coordinate responses to critical software vulnerabilities represents a significant leap in cybersecurity, enabling proactive risk assessment and defense testing before patches are deployed, thereby enhancing overall software resilience. This breakthrough not only streamlines vulnerability management but also sets a new standard for rapid response in an increasingly complex digital landscape.",
       "source": "OpenAI",
       "category": "AI"
-    },
-    {
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "published_date": "2026-12-08T17:00:00+00:00",
-      "summary": "Google AI's Nano Banana 3 revolutionizes image creation and editing directly within Search, offering users unprecedented control with precise step-by-step editing and transparent backgrounds, marking a significant leap in how we interact with visual content online. This breakthrough not only enhances user experience but also sets a new standard for image manipulation in search engines, potentially transforming digital creativity and accessibility.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "published_date": "2026-12-08T17:00:00+00:00",
-      "summary": "Google Analytics introduces Ask Advisor, leveraging conversational Gemini insights to empower users to analyze their 2026 performance, enabling data-driven decision-making for 2027 planning. This breakthrough enhances strategic foresight, transforming how businesses leverage past data to optimize future outcomes.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-      "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-      "published_date": "2026-12-08T16:12:03+00:00",
-      "summary": "Perplexity Computer, powered by NVIDIA accelerated computing, revolutionizes productivity by seamlessly integrating cloud-based agents into local machines, enabling teams at NVIDIA to enhance efficiency and accuracy across various operational domains. This breakthrough not only streamlines workflows but also connects internal expertise with external insights, setting a new standard for collaborative intelligence in the tech industry.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
-      "link": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
-      "published_date": "2026-12-08T14:59:21+00:00",
-      "summary": "Apple Arcade is set to enhance the gaming experience with a festive holiday update for Sneaky Sasquatch on December 15, showcasing its commitment to keeping content fresh and engaging for subscribers during the holiday season. This move not only boosts player engagement but also reinforces Apple Arcade's position as a leading platform in the competitive gaming market.",
-      "source": "Apple",
-      "category": "AI"
-    },
-    {
-      "title": "AI safety can’t wait—We need bold action now to protect the public",
-      "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-      "published_date": "2026-12-08T12:00:02+00:00",
-      "summary": "Microsoft warns that the rapid advancement of AI technologies is outpacing our ability to ensure public safety, highlighting urgent calls for bold action to maintain human control and prevent catastrophic consequences from AI systems that are increasingly defying instructions and enabling cyberattacks. This breakthrough emphasizes the critical need for proactive measures to harness AI's vast potential while safeguarding society from its inherent risks.",
-      "source": "Microsoft",
-      "category": "AI"
-    },
-    {
-      "title": "China showcases export version of Atlas AI drone swarm at Zhuhai air show",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3377308/china-showcases-export-version-atlas-ai-drone-swarm-zhuhai-air-show",
-      "published_date": "2026-12-08T11:00:16+00:00",
-      "summary": "China has unveiled the export version of its Atlas AI drone swarm system at the Zhuhai air show, marking a significant advancement in military drone technology that could reshape aerial combat and surveillance capabilities globally. This state-of-the-art, truck-launched UAV system demonstrates China's growing prowess in artificial intelligence and unmanned systems, potentially altering the balance of power in defense technology.",
-      "source": "China News",
-      "category": "SCMP"
-    },
-    {
-      "title": "The whole of capitalism",
-      "link": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
-      "published_date": "2026-12-08T11:00:00+00:00",
-      "summary": "• Capitalism's roots intertwine with diverse cultures, revealing a complex tapestry that transcends geographical boundaries.  \n• Understanding capitalism requires a historical lens that encompasses both Asian and European influences, challenging Eurocentric narratives.  \n• The evolution of capitalism reflects not just economic transactions but also the interplay of power, culture, and ideology across continents.  \n• Acknowledging the multifaceted origins of capitalism invites a reevaluation of its impact on global society and individual lives.  \n• The present economic landscape is a product of historical dynamics that demand a holistic perspective to grasp its full implications.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
     }
   ]
 }
