@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T14:47:53.844189+00:00",
+  "last_updated": "2026-12-09T10:29:23.782029+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -234,6 +234,86 @@
       "category": "AI"
     },
     {
+      "title": "Alibaba overhauls operations in AI-driven restructuring, uniting enterprise teams",
+      "link": "https://www.scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams",
+      "published_date": "2026-12-09T08:30:10+00:00",
+      "summary": "Alibaba's transformative restructuring merges its workplace and developer software divisions into a unified enterprise AI unit, signaling a strategic pivot towards harnessing artificial intelligence to enhance collaboration and innovation across its platforms. This bold move not only streamlines operations but positions Alibaba at the forefront of the AI revolution in enterprise solutions.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Tech over stimulus: why China may delay pro-business pivot until after 2027 party congress",
+      "link": "https://www.scmp.com/economy/policy/article/3377312/tech-over-stimulus-why-china-may-delay-pro-business-pivot-until-after-2027-party-congress",
+      "published_date": "2026-12-09T06:19:01+00:00",
+      "summary": "China is poised to prioritize technological self-sufficiency over extensive pro-business policies until after the 2027 party congress, focusing resources on overcoming critical technological challenges amid escalating geopolitical tensions. This strategic shift underscores the nation's commitment to enhancing its competitive edge on the global stage while navigating complex international dynamics.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes",
+      "link": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
+      "published_date": "2026-12-09T05:12:35+00:00",
+      "summary": "The US Congress is poised to enact a transformative defense bill aimed at closing loopholes in chip export regulations, specifically targeting high-performance Nvidia AI processors to prevent their access to China, which could significantly hinder China's technological advancements and reshape global semiconductor dynamics. This legislative move underscores the escalating tech rivalry between the US and China, emphasizing national security concerns in the realm of artificial intelligence and semiconductor manufacturing.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "US AI cracks: why foreign investors are warming to China’s tech sector again",
+      "link": "https://www.scmp.com/business/china-business/article/3377383/us-ai-cracks-why-foreign-investors-are-warming-chinas-tech-sector-again",
+      "published_date": "2026-12-09T05:00:23+00:00",
+      "summary": "As US enthusiasm for artificial intelligence wanes, foreign investors are increasingly turning to China's tech sector, anticipating a surge in domestic investment aimed at enhancing AI capabilities and narrowing the technological divide with the US. This shift could significantly boost Chinese technology stocks, particularly in the semiconductor industry.",
+      "source": "SCMP China Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "China’s Hygon to unveil new GPU that rivals ‘international mainstream’ products",
+      "link": "https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products",
+      "published_date": "2026-12-09T02:00:36+00:00",
+      "summary": "Hygon Information Technology is poised to launch its next-generation DCU-4G GPU, which promises to compete with leading international products in computing cluster performance, marking a significant advancement for China's tech industry amid increasing US chip restrictions. This breakthrough not only highlights China's growing capabilities in high-performance computing but also signals a potential shift in the global semiconductor landscape.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "published_date": "2026-12-08T18:00:00+00:00",
+      "summary": "OpenAI's innovative use of Codex to coordinate responses to critical software vulnerabilities represents a significant leap in cybersecurity, enabling proactive risk assessment and defense testing before patches are deployed, thereby enhancing overall software resilience. This breakthrough not only streamlines vulnerability management but also sets a new standard for rapid response in an increasingly complex digital landscape.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "published_date": "2026-12-08T17:00:00+00:00",
+      "summary": "Google AI's Nano Banana 3 revolutionizes image creation and editing directly within Search, offering users unprecedented control with precise step-by-step editing and transparent backgrounds, marking a significant leap in how we interact with visual content online. This breakthrough not only enhances user experience but also sets a new standard for image manipulation in search engines, potentially transforming digital creativity and accessibility.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "published_date": "2026-12-08T17:00:00+00:00",
+      "summary": "Google Analytics introduces Ask Advisor, leveraging conversational Gemini insights to empower users to analyze their 2026 performance, enabling data-driven decision-making for 2027 planning. This breakthrough enhances strategic foresight, transforming how businesses leverage past data to optimize future outcomes.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "published_date": "2026-12-08T16:12:03+00:00",
+      "summary": "Perplexity Computer, powered by NVIDIA accelerated computing, revolutionizes productivity by seamlessly integrating cloud-based agents into local machines, enabling teams at NVIDIA to enhance efficiency and accuracy across various operational domains. This breakthrough not only streamlines workflows but also connects internal expertise with external insights, setting a new standard for collaborative intelligence in the tech industry.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
+      "link": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
+      "published_date": "2026-12-08T14:59:21+00:00",
+      "summary": "Apple Arcade is set to enhance the gaming experience with a festive holiday update for Sneaky Sasquatch on December 15, showcasing its commitment to keeping content fresh and engaging for subscribers during the holiday season. This move not only boosts player engagement but also reinforces Apple Arcade's position as a leading platform in the competitive gaming market.",
+      "source": "Apple",
+      "category": "AI"
+    },
+    {
       "title": "AI safety can’t wait—We need bold action now to protect the public",
       "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
       "published_date": "2026-12-08T12:00:02+00:00",
@@ -242,60 +322,20 @@
       "category": "AI"
     },
     {
+      "title": "China showcases export version of Atlas AI drone swarm at Zhuhai air show",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3377308/china-showcases-export-version-atlas-ai-drone-swarm-zhuhai-air-show",
+      "published_date": "2026-12-08T11:00:16+00:00",
+      "summary": "China has unveiled the export version of its Atlas AI drone swarm system at the Zhuhai air show, marking a significant advancement in military drone technology that could reshape aerial combat and surveillance capabilities globally. This state-of-the-art, truck-launched UAV system demonstrates China's growing prowess in artificial intelligence and unmanned systems, potentially altering the balance of power in defense technology.",
+      "source": "China News",
+      "category": "SCMP"
+    },
+    {
       "title": "The whole of capitalism",
       "link": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
       "published_date": "2026-12-08T11:00:00+00:00",
       "summary": "• Capitalism's roots intertwine with diverse cultures, revealing a complex tapestry that transcends geographical boundaries.  \n• Understanding capitalism requires a historical lens that encompasses both Asian and European influences, challenging Eurocentric narratives.  \n• The evolution of capitalism reflects not just economic transactions but also the interplay of power, culture, and ideology across continents.  \n• Acknowledging the multifaceted origins of capitalism invites a reevaluation of its impact on global society and individual lives.  \n• The present economic landscape is a product of historical dynamics that demand a holistic perspective to grasp its full implications.",
       "source": "Aeon Essays",
       "category": "Aeon"
-    },
-    {
-      "title": "Alibaba’s HappyWan model stretches AI video clips to 45 seconds, topping rivals",
-      "link": "https://www.scmp.com/tech/big-tech/article/3377248/alibabas-happywan-model-stretches-ai-video-clips-45-seconds-topping-rivals",
-      "published_date": "2026-12-08T08:00:07+00:00",
-      "summary": "Alibaba has unveiled the HappyWan model, the world's first AI video generator capable of producing uninterrupted 45-second clips, marking a significant 50% improvement over previous technology and intensifying competition in China's dynamic AI landscape. This breakthrough not only enhances content creation capabilities but also sets a new benchmark for video generation in the industry.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "published_date": "2026-12-08T05:00:00+00:00",
-      "summary": "Millennium's multiyear agreement to expand access to OpenAI's ChatGPT and Codex marks a significant leap in integrating advanced AI capabilities into investment strategies, potentially revolutionizing decision-making processes in finance. This collaboration not only enhances Millennium's technological edge but also underscores the growing importance of AI expertise in competitive markets.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "Why China plays down immediate threat from AI’s ability to crack encryption",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3377149/why-china-plays-down-immediate-threat-ais-ability-crack-encryption",
-      "published_date": "2026-12-08T02:00:08+00:00",
-      "summary": "China's dismissal of the immediate threat posed by AI's advancements in breaking next-generation encryption contrasts sharply with growing concerns in the US, highlighting a critical geopolitical tension as AI technologies evolve to challenge the very foundations of digital security. This breakthrough not only raises alarms about the future of cryptography but also underscores the urgent need for nations to reassess their cybersecurity strategies in an increasingly AI-driven landscape.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-      "published_date": "2026-12-07T23:05:46+00:00",
-      "summary": "NVIDIA's suppliers highlight a transformative shift in American manufacturing, leveraging advanced simulations and collaborative robotics to revolutionize factory operations, enhancing safety and efficiency in producing everything from automobiles to supercomputers. This breakthrough not only signifies a new industrial era but also underscores the critical role of technology in reshaping the future of manufacturing.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-      "published_date": "2026-12-07T22:09:17+00:00",
-      "summary": "NVIDIA's introduction of open models at NeurIPS empowers researchers to customize and leverage advanced machine learning tools, potentially revolutionizing problem-solving across various disciplines. This initiative not only democratizes access to cutting-edge technology but also accelerates innovation by enabling tailored solutions to longstanding challenges.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "published_date": "2026-12-07T18:00:00+00:00",
-      "summary": "Google and Kaggle have launched an innovative AI Evaluation Intensive aimed at enhancing the assessment of AI models, a breakthrough that could significantly improve the reliability and effectiveness of AI applications across various industries. This initiative not only fosters collaboration among AI practitioners but also sets a new standard for evaluating AI performance, ensuring that advancements in technology align with real-world needs.",
-      "source": "Google AI",
-      "category": "AI"
     }
   ]
 }
