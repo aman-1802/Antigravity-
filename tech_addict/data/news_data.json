@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T17:12:14.296231+00:00",
+  "last_updated": "2026-12-10T13:47:57.802164+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -234,6 +234,70 @@
       "category": "AI"
     },
     {
+      "title": "Huawei chip unit HiSilicon doubles smartphone market share, defying dip",
+      "link": "https://www.scmp.com/tech/big-tech/article/3377558/huawei-chip-unit-hisilicon-doubles-smartphone-market-share-defying-dip",
+      "published_date": "2026-12-10T11:30:08+00:00",
+      "summary": "Huawei's chip unit HiSilicon has achieved a remarkable feat by doubling its global smartphone chipset market share to 6% in the third quarter, a significant achievement amid an industry downturn, underscoring the resilience of its Kirin processors and the increasing demand for its flagship devices like the Mate 90 series. This breakthrough not only highlights HiSilicon's competitive resurgence but also signals a potential shift in the smartphone market dynamics.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Ani",
+      "link": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
+      "published_date": "2026-12-10T11:01:00+00:00",
+      "summary": "• Tibetan nuns embody a profound commitment to aiding the deceased in their transition to the next life through continuous prayer and ritual.  \n• The act of keeping a light burning symbolizes hope and guidance, reflecting the belief in the interconnectedness of life and death.  \n• Their spiritual labor challenges the notion of finality in death, suggesting that existence is a cyclical journey rather than a definitive end.  \n• This practice invites contemplation on the nature of compassion, as it extends beyond the living to encompass the souls of the departed.  \n• Ultimately, the nuns' dedication serves as a reminder of the enduring bonds that transcend mortality, urging us to reflect on our own legacies.",
+      "source": "Aeon Essays",
+      "category": "Aeon"
+    },
+    {
+      "title": "Our vital systems",
+      "link": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+      "published_date": "2026-12-10T11:00:00+00:00",
+      "summary": "• Ecosystems are the backbone of our planet, yet their intricate networks remain largely uncharted and misunderstood.  \n• The disconnect between human activity and ecological health poses a critical risk to our survival and well-being.  \n• Nations often lack the necessary data to assess the status of their ecosystems, leading to uninformed policy decisions.  \n• Understanding and preserving these vital systems is not just an environmental concern, but a moral imperative for future generations.  \n• The urgency of ecological awareness calls for a collective responsibility to safeguard the delicate balance of life on Earth.",
+      "source": "Aeon Essays",
+      "category": "Aeon"
+    },
+    {
+      "title": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
+      "link": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+      "published_date": "2026-12-10T10:42:05+00:00",
+      "summary": "Chinese AI start-up DeepSeek is poised to revolutionize the market with a targeted valuation of $250 billion in its upcoming Shanghai IPO, marking a staggering threefold increase in just months and challenging prevailing doubts about the AI sector's stability amid global economic pressures.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "SpaceX rival GalaxySpace advances towards IPO lift-off amid Beijing’s commercial push",
+      "link": "https://www.scmp.com/tech/article/3377539/spacex-rival-galaxyspace-advances-towards-ipo-lift-amid-beijings-commercial-push",
+      "published_date": "2026-12-10T06:30:09+00:00",
+      "summary": "Chinese commercial space unicorn GalaxySpace is on the verge of an IPO as it completes its pre-IPO tutoring process, a significant milestone that underscores Beijing's commitment to advancing its space industry in the face of growing competition from the U.S. This development not only highlights the rapid evolution of China's commercial space sector but also positions GalaxySpace as a formidable player in the global satellite internet market.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms race",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3377499/us-lawmakers-experts-warn-china-holds-lead-physical-ai-robotics-arms-race",
+      "published_date": "2026-12-10T00:16:51+00:00",
+      "summary": "US lawmakers and experts are sounding alarms that China is outpacing the US in the critical domain of \"physical AI\" robotics, emphasizing the need for an urgent strategy to bolster domestic innovation and maintain national security in this pivotal technological arms race. This shift could redefine global power dynamics, as the integration of AI into physical systems has profound implications for both military capabilities and industrial competitiveness.",
+      "source": "China News",
+      "category": "SCMP"
+    },
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "published_date": "2026-12-09T22:30:00+00:00",
+      "summary": "Google AI has launched its Ultra plan, enabling eligible coding agents to directly utilize the advanced capabilities of Gemini 4, which promises to revolutionize coding efficiency and innovation across platforms like Vercel and Hermes Agent. This breakthrough not only enhances developer productivity but also positions Google at the forefront of AI-driven software development.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published_date": "2026-12-09T18:00:00+00:00",
+      "summary": "OpenAI and Moonshot are revolutionizing online safety by enhancing ChatGPT with proactive measures like in-chat warnings and temporary account pauses, aiming to significantly reduce the risk of violence-related harm. This groundbreaking collaboration underscores the urgent need for responsible AI deployment in safeguarding users and fostering a safer digital environment.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
       "title": "We’re co-designing an AI research assistant for policymakers.",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
       "published_date": "2026-12-09T17:00:00+00:00",
@@ -246,70 +310,6 @@
       "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "published_date": "2026-12-09T16:00:00+00:00",
       "summary": "Mazda and OpenAI are revolutionizing automotive design through their collaboration on Astra, leveraging AI agents to conduct simulations that enhance crash safety, optimize aerodynamics, and drive innovative research, potentially transforming the future of vehicle engineering. This breakthrough not only promises to improve vehicle performance and safety but also sets a new standard for integrating artificial intelligence into the automotive industry.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "Chinese open-weight AI model reaches ‘Mythos-level’ cyber capabilities, researchers find",
-      "link": "https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find",
-      "published_date": "2026-12-09T13:30:08+00:00",
-      "summary": "Chinese AI start-up Moonshot AI has developed the Kimi K3.1 Pro, an open-weight model that matches the offensive cyber capabilities of leading US competitors, raising significant security concerns as it democratizes access to advanced hacking tools. This breakthrough signals a pivotal shift in the global cybersecurity landscape, highlighting the urgent need for enhanced defenses against increasingly sophisticated cyber threats.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "China expresses ‘serious concern’ over reports CIA is sharing intelligence with AI firms",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms",
-      "published_date": "2026-12-09T11:30:05+00:00",
-      "summary": "China's alarm over the CIA allegedly sharing classified intelligence with top U.S. AI firms underscores a significant geopolitical tension, as this collaboration could further entrench America's dominance in artificial intelligence and stifle China's competitive edge in a technology pivotal for future global power dynamics.",
-      "source": "Diplomacy & Defence",
-      "category": "SCMP"
-    },
-    {
-      "title": "The mystery of ‘Green Arabia’",
-      "link": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
-      "published_date": "2026-12-09T11:01:00+00:00",
-      "summary": "• The vast and arid landscapes of the Empty Quarter challenge our assumptions about ancient human migration and adaptability.  \n• Evidence suggests that early humans sought not only survival but also cultural and social connections in their quest for greener pastures.  \n• The concept of 'Green Arabia' invites us to reconsider the interplay between environment and human innovation throughout history.  \n• This exploration reveals that the search for resources often intertwines with the pursuit of meaning and community in human existence.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
-    },
-    {
-      "title": "China won’t achieve scale in memory chips for AI until at least 2028, research firm says",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3377427/china-wont-achieve-scale-memory-chips-ai-until-least-2028-research-firm-says",
-      "published_date": "2026-12-09T10:30:07+00:00",
-      "summary": "China's pursuit of advanced memory chips essential for AI applications faces significant delays, with experts predicting that domestic manufacturers will not achieve the necessary scale until at least 2028 due to ongoing technical challenges and increasing US export restrictions. This setback not only hampers China's AI ambitions but also underscores the critical role of high-bandwidth memory in the global tech landscape.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Tech over stimulus: why China may delay pro-business pivot until after 2027 party congress",
-      "link": "https://www.scmp.com/economy/policy/article/3377312/tech-over-stimulus-why-china-may-delay-pro-business-pivot-until-after-2027-party-congress",
-      "published_date": "2026-12-09T06:19:01+00:00",
-      "summary": "China is poised to prioritize technological self-sufficiency over extensive pro-business policies until after the 2027 party congress, focusing resources on overcoming critical technological challenges amid escalating geopolitical tensions. This strategic shift underscores the nation's commitment to enhancing its competitive edge on the global stage while navigating complex international dynamics.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes",
-      "link": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
-      "published_date": "2026-12-09T05:12:35+00:00",
-      "summary": "The US Congress is poised to enact a transformative defense bill aimed at closing loopholes in chip export regulations, specifically targeting high-performance Nvidia AI processors to prevent their access to China, which could significantly hinder China's technological advancements and reshape global semiconductor dynamics. This legislative move underscores the escalating tech rivalry between the US and China, emphasizing national security concerns in the realm of artificial intelligence and semiconductor manufacturing.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "China’s Hygon to unveil new GPU that rivals ‘international mainstream’ products",
-      "link": "https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products",
-      "published_date": "2026-12-09T02:00:36+00:00",
-      "summary": "Hygon Information Technology is poised to launch its next-generation DCU-4G GPU, which promises to compete with leading international products in computing cluster performance, marking a significant advancement for China's tech industry amid increasing US chip restrictions. This breakthrough not only highlights China's growing capabilities in high-performance computing but also signals a potential shift in the global semiconductor landscape.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "published_date": "2026-12-08T18:00:00+00:00",
-      "summary": "OpenAI's innovative use of Codex to coordinate responses to critical software vulnerabilities represents a significant leap in cybersecurity, enabling proactive risk assessment and defense testing before patches are deployed, thereby enhancing overall software resilience. This breakthrough not only streamlines vulnerability management but also sets a new standard for rapid response in an increasingly complex digital landscape.",
       "source": "OpenAI",
       "category": "AI"
     }
