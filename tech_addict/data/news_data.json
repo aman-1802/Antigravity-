@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T13:47:57.802164+00:00",
+  "last_updated": "2026-12-10T18:45:38.228600+00:00",
   "articles": [
     {
       "title": "Barclays scales Claude to upgrade operations and improve client experience",
@@ -234,12 +234,68 @@
       "category": "AI"
     },
     {
-      "title": "Huawei chip unit HiSilicon doubles smartphone market share, defying dip",
-      "link": "https://www.scmp.com/tech/big-tech/article/3377558/huawei-chip-unit-hisilicon-doubles-smartphone-market-share-defying-dip",
-      "published_date": "2026-12-10T11:30:08+00:00",
-      "summary": "Huawei's chip unit HiSilicon has achieved a remarkable feat by doubling its global smartphone chipset market share to 6% in the third quarter, a significant achievement amid an industry downturn, underscoring the resilience of its Kirin processors and the increasing demand for its flagship devices like the Mate 90 series. This breakthrough not only highlights HiSilicon's competitive resurgence but also signals a potential shift in the smartphone market dynamics.",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "published_date": "2026-12-10T17:00:35+00:00",
+      "summary": "NVIDIA's latest innovation harnesses frontier AI models within the Omniverse platform, enabling developers to seamlessly transform conceptual simulations into functional applications, which revolutionizes design processes and enhances scenario exploration and failure analysis. This breakthrough not only accelerates development timelines but also significantly improves the accuracy and efficiency of simulations across various industries.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "published_date": "2026-12-10T17:00:00+00:00",
+      "summary": "Google's latest updates to the SynthID Detector, which now includes support for C2PA Content Credentials and the new Verify AI API, represent a significant leap forward in digital content verification, enhancing trust and authenticity in an era increasingly plagued by misinformation. This breakthrough not only empowers creators to safeguard their work but also equips consumers with the tools to discern genuine content from manipulated media.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "published_date": "2026-12-10T17:00:00+00:00",
+      "summary": "Google Playground's expansion to over 30 new countries and 40 languages revolutionizes game development by enabling users worldwide to create and share browser games effortlessly, without any coding skills, significantly democratizing access to game design and fostering global creativity. This breakthrough not only enhances user engagement but also positions Google as a leader in accessible technology solutions.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "published_date": "2026-12-10T17:00:00+00:00",
+      "summary": "Google's Search Live has achieved a significant breakthrough by integrating visual responses into voice conversations, enhancing user interaction and information retrieval in real-time, which could revolutionize how we engage with search technology. This advancement not only enriches the user experience but also sets a new standard for conversational AI applications.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "Nvidia’s Jensen Huang faces classified US Congress interview over China AI chip sales",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+      "published_date": "2026-12-10T16:42:26+00:00",
+      "summary": "Nvidia CEO Jensen Huang's upcoming classified interview with US lawmakers highlights growing concerns over the national security implications of AI chip sales to China, marking a critical moment in the ongoing scrutiny of tech companies amid geopolitical tensions. This investigation not only underscores the potential risks associated with advanced technology exports but also reflects the broader implications for US-China relations and national security policy.",
       "source": "SCMP Tech",
       "category": "SCMP"
+    },
+    {
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "published_date": "2026-12-10T16:00:00+00:00",
+      "summary": "Google AI's collaboration with the Farm Bureau introduces groundbreaking technology aimed at revolutionizing agricultural practices, enhancing productivity, and ensuring sustainability for U.S. farmers, which could significantly transform the future of food production. This initiative not only addresses pressing agricultural challenges but also positions technology as a pivotal ally in securing the nation's food supply.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "published_date": "2026-12-10T15:00:00+00:00",
+      "summary": "OpenAI's groundbreaking investment of up to $100 million in loans to the Housing Accelerator Fund aims to revitalize stalled housing projects in San Francisco, addressing the critical housing crisis and potentially transforming the city's real estate landscape. This strategic move not only underscores OpenAI's commitment to social impact but also highlights the urgent need for innovative solutions in urban development.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "published_date": "2026-12-10T14:00:00+00:00",
+      "summary": "OpenAI is empowering human rights defenders by providing essential resources on AI security and data management, highlighting the critical intersection of technology and human rights advocacy. This initiative not only enhances the safety of activists but also underscores the vital role of AI in supporting global human rights efforts.",
+      "source": "OpenAI",
+      "category": "AI"
     },
     {
       "title": "Ani",
@@ -274,14 +330,6 @@
       "category": "SCMP"
     },
     {
-      "title": "US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms race",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3377499/us-lawmakers-experts-warn-china-holds-lead-physical-ai-robotics-arms-race",
-      "published_date": "2026-12-10T00:16:51+00:00",
-      "summary": "US lawmakers and experts are sounding alarms that China is outpacing the US in the critical domain of \"physical AI\" robotics, emphasizing the need for an urgent strategy to bolster domestic innovation and maintain national security in this pivotal technological arms race. This shift could redefine global power dynamics, as the integration of AI into physical systems has profound implications for both military capabilities and industrial competitiveness.",
-      "source": "China News",
-      "category": "SCMP"
-    },
-    {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "published_date": "2026-12-09T22:30:00+00:00",
@@ -290,28 +338,20 @@
       "category": "AI"
     },
     {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "published_date": "2026-12-09T18:00:00+00:00",
-      "summary": "OpenAI and Moonshot are revolutionizing online safety by enhancing ChatGPT with proactive measures like in-chat warnings and temporary account pauses, aiming to significantly reduce the risk of violence-related harm. This groundbreaking collaboration underscores the urgent need for responsible AI deployment in safeguarding users and fostering a safer digital environment.",
-      "source": "OpenAI",
-      "category": "AI"
+      "title": "China unveils 0.1nm X-ray machine for advanced chip production, reverse engineering",
+      "link": "https://www.scmp.com/news/china/science/article/3377388/china-unveils-01nm-x-ray-machine-advanced-chip-production-reverse-engineering",
+      "published_date": "2026-12-09T22:00:14+00:00",
+      "summary": "Chinese scientists have achieved a groundbreaking advancement with a 0.1nm X-ray inspection system that can non-destructively probe nanoscale structures, a leap that promises to enhance advanced chip manufacturing and revolutionize semiconductor reverse engineering by enabling unprecedented precision at the atomic level.",
+      "source": "China News",
+      "category": "SCMP"
     },
     {
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "published_date": "2026-12-09T17:00:00+00:00",
-      "summary": "Google's groundbreaking initiative, Policy Compass, aims to revolutionize policymaking in South Africa by providing an AI research assistant that enables policymakers to rigorously test and refine draft policies, potentially transforming governance through data-driven insights. This innovation not only enhances decision-making efficiency but also empowers leaders to create more effective and responsive policies in real-time.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "published_date": "2026-12-09T16:00:00+00:00",
-      "summary": "Mazda and OpenAI are revolutionizing automotive design through their collaboration on Astra, leveraging AI agents to conduct simulations that enhance crash safety, optimize aerodynamics, and drive innovative research, potentially transforming the future of vehicle engineering. This breakthrough not only promises to improve vehicle performance and safety but also sets a new standard for integrating artificial intelligence into the automotive industry.",
-      "source": "OpenAI",
-      "category": "AI"
+      "title": "US chip curbs are a cue for Southeast Asia to diversify, not despair",
+      "link": "https://www.scmp.com/opinion/asia-opinion/article/3377137/us-chip-curbs-are-cue-southeast-asia-diversify-not-despair",
+      "published_date": "2026-12-09T21:30:08+00:00",
+      "summary": "The recent US semiconductor export controls targeting Southeast Asia signal a pivotal moment for the region to diversify its tech supply chains, potentially transforming it into a key player in the global semiconductor landscape amidst escalating geopolitical tensions. This shift not only challenges local economies to innovate but also reshapes the competitive dynamics of the AI industry by limiting Chinese access to critical technologies.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
     }
   ]
 }
