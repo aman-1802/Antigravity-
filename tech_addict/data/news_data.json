@@ -1,14 +1,6 @@
 {
-  "last_updated": "2026-12-10T18:45:38.228600+00:00",
+  "last_updated": "2026-12-11T14:18:10.628165+00:00",
   "articles": [
-    {
-      "title": "Barclays scales Claude to upgrade operations and improve client experience",
-      "link": "https://www.anthropic.com/news/barclays-scales-claude",
-      "published_date": "2026-10-21T03:57:47.714929+00:00",
-      "summary": "Barclays has successfully integrated Anthropic's advanced AI model, Claude, to enhance operational efficiency and elevate client interactions, marking a significant leap in the banking sector's adoption of cutting-edge technology. This breakthrough not only streamlines processes but also sets a new standard for personalized customer service in financial services.",
-      "source": "Anthropic",
-      "category": "AI"
-    },
     {
       "title": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
       "link": "https://www.anthropic.com/news/claude-frontier-academy",
@@ -210,6 +202,14 @@
       "category": "AI"
     },
     {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "link": "https://www.anthropic.com/news/risk-report-updates",
+      "published_date": "2026-12-11T14:17:57.711723+00:00",
+      "summary": "Anthropic has released an updated assessment of AI alignment and research and development risks, refining their strategies to address the evolving challenges in AI safety and ethics. This breakthrough is crucial as it enhances the framework for responsible AI development, ensuring that emerging technologies align with human values and mitigate potential risks.",
+      "source": "Anthropic",
+      "category": "AI"
+    },
+    {
       "title": "Features",
       "link": "https://www.anthropic.com/news/features",
       "published_date": "2026-10-21T03:57:47.714401+00:00",
@@ -232,6 +232,38 @@
       "summary": "Anthropic has unveiled significant advancements in AI safety and alignment, showcasing their commitment to developing robust and responsible AI systems that prioritize ethical considerations, which is crucial as the technology becomes increasingly integrated into everyday life and decision-making processes. This breakthrough not only enhances the reliability of AI applications but also sets a new standard for the industry, emphasizing the importance of aligning AI behavior with human values.",
       "source": "Anthropic",
       "category": "AI"
+    },
+    {
+      "title": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
+      "link": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+      "published_date": "2026-12-11T12:30:11+00:00",
+      "summary": "The proposed US \"know your customer\" regulations for accessing Chinese open-weight AI models have ignited significant backlash from China's AI sector, highlighting concerns that such restrictions could stifle innovation and access for students and small businesses in the US. This development underscores the growing geopolitical tensions surrounding AI technology and its implications for global collaboration and competition.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "The vindication of Ernst Mach?",
+      "link": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+      "published_date": "2026-12-11T11:00:00+00:00",
+      "summary": "• The debate between whether physics should depict an objective reality or merely our observations challenges the very foundations of scientific inquiry.  \n• Ernst Mach's perspective emphasizes the significance of sensory experience in shaping our understanding of the physical world.  \n• The historical conflict with Max Planck highlights the tension between empirical observation and theoretical abstraction in the evolution of physics.  \n• Recent developments in quantum mechanics may provide new insights that reconcile Mach's ideas with contemporary scientific thought.  \n• Ultimately, the resolution of this philosophical dilemma could redefine our relationship with the universe and the nature of knowledge itself.",
+      "source": "Aeon Essays",
+      "category": "Aeon"
+    },
+    {
+      "title": "China’s use of RISC-V chips set to triple as royalty-free tech takes role in edge AI",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3377707/chinas-use-risc-v-chips-set-triple-royalty-free-tech-takes-role-edge-ai",
+      "published_date": "2026-12-11T08:00:10+00:00",
+      "summary": "China's market for RISC-V processors is projected to soar from $24 billion in 2025 to $86.4 billion by 2031, highlighting a significant shift towards royalty-free, open-source chip technology that could reshape the landscape of edge AI amid increasing US export restrictions. This breakthrough not only emphasizes China's strategic pivot in semiconductor development but also signals a potential disruption in global tech supply chains.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
+      "link": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+      "published_date": "2026-12-11T05:10:11+00:00",
+      "summary": "Nvidia's decision to lease its cutting-edge Vera Rubin AI systems instead of selling them marks a pivotal shift in the tech industry, aiming to prevent advanced chips from being diverted to China and reinforcing U.S. control over critical AI technologies. This strategy not only safeguards national security interests but also sets a precedent for how tech companies navigate geopolitical tensions in the future.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
     },
     {
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
@@ -288,70 +320,6 @@
       "summary": "OpenAI's groundbreaking investment of up to $100 million in loans to the Housing Accelerator Fund aims to revitalize stalled housing projects in San Francisco, addressing the critical housing crisis and potentially transforming the city's real estate landscape. This strategic move not only underscores OpenAI's commitment to social impact but also highlights the urgent need for innovative solutions in urban development.",
       "source": "OpenAI",
       "category": "AI"
-    },
-    {
-      "title": "Honoring human rights defenders",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "published_date": "2026-12-10T14:00:00+00:00",
-      "summary": "OpenAI is empowering human rights defenders by providing essential resources on AI security and data management, highlighting the critical intersection of technology and human rights advocacy. This initiative not only enhances the safety of activists but also underscores the vital role of AI in supporting global human rights efforts.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "Ani",
-      "link": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
-      "published_date": "2026-12-10T11:01:00+00:00",
-      "summary": "• Tibetan nuns embody a profound commitment to aiding the deceased in their transition to the next life through continuous prayer and ritual.  \n• The act of keeping a light burning symbolizes hope and guidance, reflecting the belief in the interconnectedness of life and death.  \n• Their spiritual labor challenges the notion of finality in death, suggesting that existence is a cyclical journey rather than a definitive end.  \n• This practice invites contemplation on the nature of compassion, as it extends beyond the living to encompass the souls of the departed.  \n• Ultimately, the nuns' dedication serves as a reminder of the enduring bonds that transcend mortality, urging us to reflect on our own legacies.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
-    },
-    {
-      "title": "Our vital systems",
-      "link": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
-      "published_date": "2026-12-10T11:00:00+00:00",
-      "summary": "• Ecosystems are the backbone of our planet, yet their intricate networks remain largely uncharted and misunderstood.  \n• The disconnect between human activity and ecological health poses a critical risk to our survival and well-being.  \n• Nations often lack the necessary data to assess the status of their ecosystems, leading to uninformed policy decisions.  \n• Understanding and preserving these vital systems is not just an environmental concern, but a moral imperative for future generations.  \n• The urgency of ecological awareness calls for a collective responsibility to safeguard the delicate balance of life on Earth.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
-    },
-    {
-      "title": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
-      "link": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
-      "published_date": "2026-12-10T10:42:05+00:00",
-      "summary": "Chinese AI start-up DeepSeek is poised to revolutionize the market with a targeted valuation of $250 billion in its upcoming Shanghai IPO, marking a staggering threefold increase in just months and challenging prevailing doubts about the AI sector's stability amid global economic pressures.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "SpaceX rival GalaxySpace advances towards IPO lift-off amid Beijing’s commercial push",
-      "link": "https://www.scmp.com/tech/article/3377539/spacex-rival-galaxyspace-advances-towards-ipo-lift-amid-beijings-commercial-push",
-      "published_date": "2026-12-10T06:30:09+00:00",
-      "summary": "Chinese commercial space unicorn GalaxySpace is on the verge of an IPO as it completes its pre-IPO tutoring process, a significant milestone that underscores Beijing's commitment to advancing its space industry in the face of growing competition from the U.S. This development not only highlights the rapid evolution of China's commercial space sector but also positions GalaxySpace as a formidable player in the global satellite internet market.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "published_date": "2026-12-09T22:30:00+00:00",
-      "summary": "Google AI has launched its Ultra plan, enabling eligible coding agents to directly utilize the advanced capabilities of Gemini 4, which promises to revolutionize coding efficiency and innovation across platforms like Vercel and Hermes Agent. This breakthrough not only enhances developer productivity but also positions Google at the forefront of AI-driven software development.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "China unveils 0.1nm X-ray machine for advanced chip production, reverse engineering",
-      "link": "https://www.scmp.com/news/china/science/article/3377388/china-unveils-01nm-x-ray-machine-advanced-chip-production-reverse-engineering",
-      "published_date": "2026-12-09T22:00:14+00:00",
-      "summary": "Chinese scientists have achieved a groundbreaking advancement with a 0.1nm X-ray inspection system that can non-destructively probe nanoscale structures, a leap that promises to enhance advanced chip manufacturing and revolutionize semiconductor reverse engineering by enabling unprecedented precision at the atomic level.",
-      "source": "China News",
-      "category": "SCMP"
-    },
-    {
-      "title": "US chip curbs are a cue for Southeast Asia to diversify, not despair",
-      "link": "https://www.scmp.com/opinion/asia-opinion/article/3377137/us-chip-curbs-are-cue-southeast-asia-diversify-not-despair",
-      "published_date": "2026-12-09T21:30:08+00:00",
-      "summary": "The recent US semiconductor export controls targeting Southeast Asia signal a pivotal moment for the region to diversify its tech supply chains, potentially transforming it into a key player in the global semiconductor landscape amidst escalating geopolitical tensions. This shift not only challenges local economies to innovate but also reshapes the competitive dynamics of the AI industry by limiting Chinese access to critical technologies.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
     }
   ]
 }
