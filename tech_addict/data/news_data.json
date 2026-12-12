@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T19:59:01.906705+00:00",
+  "last_updated": "2026-12-12T14:11:12.951615+00:00",
   "articles": [
     {
       "title": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
@@ -234,50 +234,18 @@
       "category": "AI"
     },
     {
+      "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls",
+      "link": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
+      "published_date": "2026-12-12T07:19:18+00:00",
+      "summary": "Huawei anticipates a tenfold increase in shipments of its Ascend AI chips over the next five years, highlighting the chips' vital role in China's technological self-sufficiency amid US export restrictions, while the company is also set to exceed 1 trillion yuan in annual revenue, defying earlier forecasts.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
       "title": "Introducing GPT‑6.3 Astra",
       "link": "https://openai.com/index/introducing-gpt-6-3-astra",
       "published_date": "2026-12-11T19:00:00+00:00",
       "summary": "OpenAI has unveiled GPT-6.3 Astra, a groundbreaking flagship model designed to tackle the most challenging tasks with unprecedented efficiency and intelligence, marking a significant leap forward in AI capabilities that could transform industries and enhance productivity.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
-      "link": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
-      "published_date": "2026-12-11T12:30:11+00:00",
-      "summary": "The proposed US \"know your customer\" regulations for accessing Chinese open-weight AI models have ignited significant backlash from China's AI sector, highlighting concerns that such restrictions could stifle innovation and access for students and small businesses in the US. This development underscores the growing geopolitical tensions surrounding AI technology and its implications for global collaboration and competition.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "The vindication of Ernst Mach?",
-      "link": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
-      "published_date": "2026-12-11T11:00:00+00:00",
-      "summary": "• The debate between whether physics should depict an objective reality or merely our observations challenges the very foundations of scientific inquiry.  \n• Ernst Mach's perspective emphasizes the significance of sensory experience in shaping our understanding of the physical world.  \n• The historical conflict with Max Planck highlights the tension between empirical observation and theoretical abstraction in the evolution of physics.  \n• Recent developments in quantum mechanics may provide new insights that reconcile Mach's ideas with contemporary scientific thought.  \n• Ultimately, the resolution of this philosophical dilemma could redefine our relationship with the universe and the nature of knowledge itself.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
-    },
-    {
-      "title": "China’s use of RISC-V chips set to triple as royalty-free tech takes role in edge AI",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3377707/chinas-use-risc-v-chips-set-triple-royalty-free-tech-takes-role-edge-ai",
-      "published_date": "2026-12-11T08:00:10+00:00",
-      "summary": "China's market for RISC-V processors is projected to soar from $24 billion in 2025 to $86.4 billion by 2031, highlighting a significant shift towards royalty-free, open-source chip technology that could reshape the landscape of edge AI amid increasing US export restrictions. This breakthrough not only emphasizes China's strategic pivot in semiconductor development but also signals a potential disruption in global tech supply chains.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
-      "link": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
-      "published_date": "2026-12-11T05:10:11+00:00",
-      "summary": "Nvidia's decision to lease its cutting-edge Vera Rubin AI systems instead of selling them marks a pivotal shift in the tech industry, aiming to prevent advanced chips from being diverted to China and reinforcing U.S. control over critical AI technologies. This strategy not only safeguards national security interests but also sets a precedent for how tech companies navigate geopolitical tensions in the future.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "published_date": "2026-12-11T00:00:00+00:00",
-      "summary": "Mozilla's innovative use of GPT-6 Cyber has led to the rapid identification of 146 bugs in Firefox within just three weeks, showcasing the transformative potential of AI in enhancing software reliability and user experience. This breakthrough not only accelerates the debugging process but also sets a new standard for how AI can be leveraged in software development.",
       "source": "OpenAI",
       "category": "AI"
     }
