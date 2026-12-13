@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T18:46:34.749808+00:00",
+  "last_updated": "2026-12-13T12:30:45.458275+00:00",
   "articles": [
     {
       "title": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
@@ -231,22 +231,6 @@
       "published_date": "2026-10-21T03:57:47.714228+00:00",
       "summary": "Anthropic has unveiled significant advancements in AI safety and alignment, showcasing their commitment to developing robust and responsible AI systems that prioritize ethical considerations, which is crucial as the technology becomes increasingly integrated into everyday life and decision-making processes. This breakthrough not only enhances the reliability of AI applications but also sets a new standard for the industry, emphasizing the importance of aligning AI behavior with human values.",
       "source": "Anthropic",
-      "category": "AI"
-    },
-    {
-      "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls",
-      "link": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
-      "published_date": "2026-12-12T07:19:18+00:00",
-      "summary": "Huawei anticipates a tenfold increase in shipments of its Ascend AI chips over the next five years, highlighting the chips' vital role in China's technological self-sufficiency amid US export restrictions, while the company is also set to exceed 1 trillion yuan in annual revenue, defying earlier forecasts.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Introducing GPT‑6.3 Astra",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "published_date": "2026-12-11T19:00:00+00:00",
-      "summary": "OpenAI has unveiled GPT-6.3 Astra, a groundbreaking flagship model designed to tackle the most challenging tasks with unprecedented efficiency and intelligence, marking a significant leap forward in AI capabilities that could transform industries and enhance productivity.",
-      "source": "OpenAI",
       "category": "AI"
     }
   ]
