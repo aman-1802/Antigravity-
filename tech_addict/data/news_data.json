@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-14T13:14:03.228955+00:00",
+  "last_updated": "2026-12-14T19:54:15.032288+00:00",
   "articles": [
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "published_date": "2026-12-14T20:00:00+00:00",
+      "summary": "OpenAI and NORAD have revolutionized the beloved \"NORAD Tracks Santa\" experience by introducing interactive holiday activities that allow users to engage creatively, such as dressing up elves and designing toys, enhancing festive joy and engagement for families worldwide. This collaboration not only modernizes a cherished tradition but also showcases the potential of AI in creating immersive, personalized experiences during the holiday season.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
     {
       "title": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
       "link": "https://www.anthropic.com/news/claude-frontier-academy",
@@ -234,18 +242,58 @@
       "category": "AI"
     },
     {
+      "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
+      "link": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "published_date": "2026-12-14T18:17:32+00:00",
+      "summary": "Apple's latest 27.3 software update significantly enhances Siri's AI capabilities, enabling it to tackle more complex tasks within Apple apps and expanding its language support, marking a pivotal step towards a more intuitive and globally accessible digital assistant. This breakthrough not only improves user experience but also positions Apple to compete more effectively in the rapidly evolving AI landscape.",
+      "source": "Apple",
+      "category": "AI"
+    },
+    {
+      "title": "10 things to try with Siri AI",
+      "link": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+      "published_date": "2026-12-14T18:16:52+00:00",
+      "summary": "The latest software update enhances Siri AI's capabilities, transforming it into a more powerful assistant that streamlines tasks across Apple devices, significantly improving user productivity and experience. This breakthrough underscores Apple's commitment to integrating advanced AI into everyday technology, setting a new standard for digital assistance.",
+      "source": "Apple",
+      "category": "AI"
+    },
+    {
+      "title": "The redesigned Apple Health app is now available",
+      "link": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+      "published_date": "2026-12-14T18:16:05+00:00",
+      "summary": "Apple's redesigned Health app, now launched with iOS 27.3 and iPadOS 27.3, introduces groundbreaking health and fitness features that promise to enhance user well-being and engagement well into 2027 and beyond, marking a significant evolution in personal health management. This update underscores Apple's commitment to integrating advanced technology into everyday health practices, potentially reshaping how users interact with their wellness data.",
+      "source": "Apple",
+      "category": "AI"
+    },
+    {
+      "title": "Meet Skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "published_date": "2026-12-14T18:00:00+00:00",
+      "summary": "OpenAI's Skydive revolutionizes user interaction by enabling ChatGPT to see and control your Mac in real time, allowing for seamless execution of tasks through typed or voice commands, thereby transforming the way we engage with technology and enhancing productivity. This breakthrough not only enhances user experience but also sets a new standard for AI-assisted workflows.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "published_date": "2026-12-14T17:00:57+00:00",
+      "summary": "NVIDIA's latest insights emphasize the critical need for companies to strategically invest in open models and advanced training techniques, as these innovations enable the development of specialized AI systems that can significantly enhance operational efficiency and drive competitive advantage in an increasingly AI-driven market. This breakthrough not only democratizes access to cutting-edge technology but also empowers businesses to leverage AI for tangible, real-world applications.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
+      "link": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+      "published_date": "2026-12-14T15:20:44+00:00",
+      "summary": "DeepSeek's groundbreaking AI model, trained on cutting-edge chips from both Huawei and Nvidia, signifies a pivotal advancement in China's AI capabilities, potentially reshaping the global tech landscape amid heightened geopolitical tensions. This development underscores the strategic collaboration between Chinese tech giants and highlights the increasing competition in AI innovation on the world stage.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
       "title": "Robot dogs, drones and data: China’s AI-driven, connected vision of future warfare",
       "link": "https://www.scmp.com/news/china/military/article/3377980/robot-dogs-drones-and-data-chinas-ai-driven-connected-vision-future-warfare",
       "published_date": "2026-12-14T13:00:08+00:00",
       "summary": "China is pioneering a revolutionary approach to warfare by integrating AI-driven unmanned platforms, including robot dogs and drones, into its military strategy, aiming for zero casualties in future conflicts and transforming traditional combat into coordinated operations among advanced electronic systems. This breakthrough not only redefines the landscape of military engagement but also raises significant implications for global security dynamics.",
-      "source": "China News",
-      "category": "SCMP"
-    },
-    {
-      "title": "Do you have what it takes to be a PLA fighter pilot? This hi-tech system can tell you",
-      "link": "https://www.scmp.com/news/china/military/article/3377971/do-you-have-what-it-takes-be-pla-fighter-pilot-hi-tech-system-can-tell-you",
-      "published_date": "2026-12-14T12:00:11+00:00",
-      "summary": "A groundbreaking AI-powered recruitment system showcased at the Zhuhai air show can assess potential PLA fighter pilots by analyzing their micro-expressions and vocal patterns during interactive interviews, revolutionizing the selection process and highlighting the increasing integration of advanced technology in military recruitment. This innovation not only streamlines pilot selection but also underscores the importance of psychological profiling in modern warfare readiness.",
       "source": "China News",
       "category": "SCMP"
     },
@@ -288,6 +336,14 @@
       "summary": "The accelerating submarine race in the Indo-Pacific, driven by Japan, South Korea, and the US, poses a significant threat to China's maritime security, as projections suggest China could expand its fleet to 40 nuclear-powered attack submarines in the next decade, intensifying regional underwater warfare dynamics. This development underscores the urgent need for the PLA Navy to enhance its operational capabilities in a rapidly evolving strategic landscape.",
       "source": "China News",
       "category": "SCMP"
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "published_date": "2026-12-14T00:00:00+00:00",
+      "summary": "Isabella Wang's innovative use of Codex at CodeRabbit transforms design concepts into fully functional software, revolutionizing the development process by seamlessly bridging the gap between design and production. This breakthrough not only enhances efficiency but also empowers designers to directly influence the software creation landscape, marking a significant shift in how products are developed.",
+      "source": "OpenAI",
+      "category": "AI"
     }
   ]
 }
