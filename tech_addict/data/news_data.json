@@ -1,14 +1,6 @@
 {
-  "last_updated": "2026-12-15T19:00:22.311522+00:00",
+  "last_updated": "2026-12-15T23:40:13.885315+00:00",
   "articles": [
-    {
-      "title": "Expanding the Cyber Verification Program",
-      "link": "https://www.anthropic.com/news/cyber-verification-program",
-      "published_date": "2026-10-21T03:57:47.714362+00:00",
-      "summary": "Anthropic's newly expanded Cyber Verification Program introduces advanced cyber capabilities and reduced blocking classifiers, empowering security professionals with cutting-edge tools to enhance their defenses against increasingly sophisticated cyber threats. This initiative not only strengthens cybersecurity measures but also signifies a pivotal shift towards more accessible and effective security solutions in the industry.",
-      "source": "Anthropic",
-      "category": "AI"
-    },
     {
       "title": "Building on our commitment to American scientific discovery",
       "link": "https://www.anthropic.com/news/genesis-mission-commitment",
@@ -62,14 +54,6 @@
       "link": "https://www.anthropic.com/news/2026-us-midterms",
       "published_date": "2026-10-21T03:57:47.714558+00:00",
       "summary": "Anthropic has unveiled a groundbreaking AI initiative aimed at enhancing the integrity and transparency of the 2026 US midterm elections, leveraging advanced machine learning to combat misinformation and ensure informed voter engagement. This development is crucial as it addresses the escalating challenges of electoral integrity in an increasingly digital landscape, potentially reshaping the future of democratic participation.",
-      "source": "Anthropic",
-      "category": "AI"
-    },
-    {
-      "title": "Policy",
-      "link": "https://www.anthropic.com/news/policy",
-      "published_date": "2026-10-21T03:57:47.714517+00:00",
-      "summary": "Anthropic has unveiled a groundbreaking policy framework aimed at ensuring the safe and ethical development of artificial intelligence, a crucial step that could set new industry standards and foster public trust in AI technologies. This initiative not only addresses pressing safety concerns but also positions Anthropic as a leader in responsible AI governance, potentially influencing global regulatory practices.",
       "source": "Anthropic",
       "category": "AI"
     },
@@ -194,6 +178,22 @@
       "category": "AI"
     },
     {
+      "title": "Policy",
+      "link": "https://www.anthropic.com/news/policy",
+      "published_date": "2026-10-21T03:57:47.714517+00:00",
+      "summary": "Anthropic has unveiled a groundbreaking policy framework aimed at ensuring the safe and ethical development of artificial intelligence, a crucial step that could set new industry standards and foster public trust in AI technologies. This initiative not only addresses pressing safety concerns but also positions Anthropic as a leader in responsible AI governance, potentially influencing global regulatory practices.",
+      "source": "Anthropic",
+      "category": "AI"
+    },
+    {
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "published_date": "2026-12-15T23:40:03.008587+00:00",
+      "summary": "Anthropic has unveiled groundbreaking policy principles aimed at integrating independent evaluators within frontier AI companies, a move that could revolutionize accountability and transparency in AI development, ensuring ethical practices and fostering public trust in advanced technologies. This initiative is crucial as it addresses the urgent need for oversight in an industry poised to shape the future of society.",
+      "source": "Anthropic",
+      "category": "AI"
+    },
+    {
       "title": "Security",
       "link": "https://www.anthropic.com/news/security",
       "published_date": "2026-10-21T03:57:47.714738+00:00",
@@ -232,6 +232,22 @@
       "summary": "Anthropic has unveiled significant advancements in AI safety and alignment, showcasing their commitment to developing robust and responsible AI systems that prioritize ethical considerations, which is crucial as the technology becomes increasingly integrated into everyday life and decision-making processes. This breakthrough not only enhances the reliability of AI applications but also sets a new standard for the industry, emphasizing the importance of aligning AI behavior with human values.",
       "source": "Anthropic",
       "category": "AI"
+    },
+    {
+      "title": "Xi Jinping offers to work with other G20 countries to improve global AI safeguards",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3378231/xi-jinping-offers-work-other-g20-countries-improve-global-ai-safeguards",
+      "published_date": "2026-12-15T23:14:19+00:00",
+      "summary": "Chinese President Xi Jinping's proposal to establish a joint research center for emerging technology governance signals China's ambition to take a leading role in global AI regulation, potentially reshaping the competitive landscape with the US and influencing international standards for AI safety. This move underscores the urgency for collaborative frameworks in AI governance as nations grapple with the technology's rapid advancement and associated risks.",
+      "source": "Diplomacy & Defence",
+      "category": "SCMP"
+    },
+    {
+      "title": "As the US-China AI race heats up, is Beijing happy playing second fiddle?",
+      "link": "https://www.scmp.com/tech/tech-war/article/3378162/us-china-ai-race-heats-beijing-happy-playing-second-fiddle",
+      "published_date": "2026-12-15T22:00:15+00:00",
+      "summary": "As the US and China compete for dominance in artificial intelligence, China's strategy of deploying affordable, open-weight AI systems may allow it to leapfrog traditional metrics of success, potentially reshaping the global landscape of technological power and influence. This shift highlights a fundamental divergence in approach, with Beijing focusing on accessibility and rapid implementation rather than solely on achieving artificial general intelligence first.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
     },
     {
       "title": "The judgement bubble",
@@ -290,11 +306,11 @@
       "category": "AI"
     },
     {
-      "title": "China streaks ahead with carrier-capable JL-15 jet trainer while US Navy lags",
-      "link": "https://www.scmp.com/news/china/military/article/3378187/china-streaks-ahead-carrier-capable-jl-15-jet-trainer-while-us-navy-lags",
-      "published_date": "2026-12-15T12:00:09+00:00",
-      "summary": "China's unveiling of the JL-15 carrier-capable jet trainer marks a significant advancement in its naval aviation capabilities, contrasting sharply with the US Navy's setbacks in developing a next-generation training program, highlighting a potential shift in maritime power dynamics. This breakthrough not only enhances China's military readiness but also raises concerns about the US's competitive edge in carrier operations.",
-      "source": "China News",
+      "title": "Chinese student claims to have ‘completely solved’ key physical AI problem",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem",
+      "published_date": "2026-12-15T13:00:10+00:00",
+      "summary": "A Chinese doctoral student has reportedly \"completely solved\" a pivotal challenge in AI by proposing a new architecture called Joint Embedding Predictive Architecture (JEPA), potentially revolutionizing the field and prompting reactions from leading experts, including Turing Award winner Yann LeCun. This breakthrough could signal a significant shift away from current large language models, igniting both excitement and skepticism in the tech community.",
+      "source": "SCMP Tech",
       "category": "SCMP"
     },
     {
@@ -352,14 +368,6 @@
       "summary": "Huawei's accelerated production of Ascend AI chips is poised to catalyze a significant shift in China's tech landscape, driving increased investment in domestic suppliers and fostering long-term growth within the local chip supply chain. This development underscores a pivotal moment for China's self-sufficiency in technology amid global supply chain challenges.",
       "source": "SCMP Tech",
       "category": "SCMP"
-    },
-    {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "published_date": "2026-12-14T20:00:00+00:00",
-      "summary": "OpenAI and NORAD have revolutionized the beloved \"NORAD Tracks Santa\" experience by introducing interactive holiday activities that allow users to engage creatively, such as dressing up elves and designing toys, enhancing festive joy and engagement for families worldwide. This collaboration not only modernizes a cherished tradition but also showcases the potential of AI in creating immersive, personalized experiences during the holiday season.",
-      "source": "OpenAI",
-      "category": "AI"
     }
   ]
 }
