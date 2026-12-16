@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T23:40:13.885315+00:00",
+  "last_updated": "2026-12-16T11:25:26.393470+00:00",
   "articles": [
     {
       "title": "Building on our commitment to American scientific discovery",
@@ -234,6 +234,38 @@
       "category": "AI"
     },
     {
+      "title": "Plato’s ship of state",
+      "link": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+      "published_date": "2026-12-16T11:01:00+00:00",
+      "summary": "• Plato likens the state to a ship, emphasizing the importance of persuasive leadership over technical skill.  \n• The metaphor suggests that governance relies more on the ability to influence and inspire than on practical knowledge.  \n• This perspective raises questions about the nature of authority and the qualities that define effective rulers.  \n• Plato's analogy invites reflection on contemporary political dynamics and the role of rhetoric in shaping society.  \n• Ultimately, the ship of state serves as a reminder of the delicate balance between guidance and manipulation in leadership.",
+      "source": "Aeon Essays",
+      "category": "Aeon"
+    },
+    {
+      "title": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
+      "published_date": "2026-12-16T10:00:31+00:00",
+      "summary": "China's investment in artificial intelligence and software has skyrocketed to $34.6 billion in just the first eight months of 2026, surpassing finance as the leading sector for capital and signaling a dramatic shift in the global tech landscape, although it still lags behind the United States. This unprecedented surge, reflecting a 333 percent year-on-year increase, underscores China's aggressive push to dominate the AI arena and highlights the growing importance of technology in its economic strategy.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Xi, Trump agree chip cooperation as AI risks hang over G20 summit",
+      "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3378323/xi-trump-agree-chip-cooperation-ai-risks-hang-over-g20-summit",
+      "published_date": "2026-12-16T09:27:16+00:00",
+      "summary": "China and the United States have reached a groundbreaking agreement to enhance cooperation in the semiconductor sector, signaling a potential thaw in relations and a strategic move to mitigate AI-related risks, which could reshape global tech dynamics and economic partnerships. This collaboration comes amidst ongoing tensions and highlights the critical importance of chip technology in the future of both nations.",
+      "source": "Diplomacy & Defence",
+      "category": "SCMP"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published_date": "2026-12-16T00:00:00+00:00",
+      "summary": "Deutsche Telekom's integration of OpenAI's models and Codex for real-time AI translation in phone calls represents a groundbreaking advancement in communication technology, effectively dismantling language barriers and fostering unprecedented innovation across global interactions. This transformative capability not only enhances connectivity but also positions Deutsche Telekom at the forefront of the digital communication revolution.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
       "title": "Xi Jinping offers to work with other G20 countries to improve global AI safeguards",
       "link": "https://www.scmp.com/news/china/diplomacy/article/3378231/xi-jinping-offers-work-other-g20-countries-improve-global-ai-safeguards",
       "published_date": "2026-12-15T23:14:19+00:00",
@@ -250,18 +282,18 @@
       "category": "SCMP"
     },
     {
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "published_date": "2026-12-15T18:00:00+00:00",
-      "summary": "In \"The Judgement Bubble,\" Hemanth Asirvatham and Elliott Mokski reveal that despite the rise of superintelligent AI, the inherent costs associated with seeking advice highlight the irreplaceable value of human judgment, underscoring the enduring need for human insight in decision-making processes. This breakthrough challenges the notion that AI can fully supplant human expertise, emphasizing the critical role of human intuition in navigating complex choices.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
       "title": "Dynamic Weird Machine Programming",
       "link": "https://openai.com/index/dynamic-weird-machine-programming",
       "published_date": "2026-12-15T18:00:00+00:00",
       "summary": "OpenAI's groundbreaking use of GPT-6 Cyber and dynamic weird machine programming has revealed that certain NGINX HTTP/2 vulnerabilities are potentially more exploitable than previously recognized, highlighting a significant advancement in cybersecurity assessment techniques. This breakthrough not only enhances our understanding of web server security but also underscores the evolving capabilities of AI in identifying critical software flaws.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "published_date": "2026-12-15T18:00:00+00:00",
+      "summary": "In \"The Judgement Bubble,\" Hemanth Asirvatham and Elliott Mokski reveal that despite the rise of superintelligent AI, the inherent costs associated with seeking advice highlight the irreplaceable value of human judgment, underscoring the enduring need for human insight in decision-making processes. This breakthrough challenges the notion that AI can fully supplant human expertise, emphasizing the critical role of human intuition in navigating complex choices.",
       "source": "OpenAI",
       "category": "AI"
     },
@@ -320,54 +352,6 @@
       "summary": "Apple's decision to initiate final assembly of the Mac mini in Houston marks a significant shift towards domestic production, enhancing supply chain resilience and potentially reducing delivery times for U.S. customers. This move not only underscores Apple's commitment to American manufacturing but also reflects broader trends in reshoring technology production.",
       "source": "Apple",
       "category": "AI"
-    },
-    {
-      "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
-      "link": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
-      "published_date": "2026-12-15T11:00:09+00:00",
-      "summary": "Nvidia's decision to suspend shipments of four key AI chip models to China signals a significant retreat from its Chinese market amid escalating U.S. export control scrutiny, potentially reshaping the landscape of AI development in the region and impacting global supply chains. This move underscores the growing tensions between the U.S. and China over technology access and innovation.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Structural limits",
-      "link": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
-      "published_date": "2026-12-15T11:00:00+00:00",
-      "summary": "• AlphaFold revolutionizes scientific inquiry by accurately predicting protein structures, yet it raises deeper questions about the nature of understanding in science.  \n• The distinction between prediction and comprehension highlights the limitations of AI in grasping the underlying mechanisms of biological processes.  \n• Understanding protein folding transcends mere structural prediction, inviting philosophical reflections on the essence of knowledge and insight.  \n• The interplay between AI advancements and human curiosity underscores the ongoing quest for meaning in the complexities of life.  \n• Ultimately, AlphaFold serves as a reminder that the journey of discovery often involves navigating the boundaries of what we can know versus what we can merely observe.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
-    },
-    {
-      "title": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
-      "link": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
-      "published_date": "2026-12-15T08:09:24+00:00",
-      "summary": "Hygon Information Technology has launched its groundbreaking DCU-4G AI processor, a significant step in China's efforts to reduce reliance on US technology by enhancing its capabilities in training and executing large language models, thereby positioning itself as a formidable competitor in the global chip market. This development not only underscores China's ambition to innovate independently but also highlights the escalating technological rivalry between the US and China.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "published_date": "2026-12-15T08:00:00+00:00",
-      "summary": "Meesho's innovative code review system, powered by GPT-6.1 Sol and the Codex SDK, revolutionizes software development by automating the clearance of low-risk pull requests while intelligently flagging higher-risk changes for human oversight, significantly enhancing efficiency and reducing the potential for errors. This breakthrough not only streamlines the coding process but also empowers developers to focus on more complex tasks, ultimately accelerating project timelines and improving software quality.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "link": "https://openai.com/index/enterprise-ai-in-2027",
-      "published_date": "2026-12-15T06:00:00+00:00",
-      "summary": "The rapid acceleration of AI adoption in enterprises, which more than doubled in 2026, highlights a widening gap between leading companies and their competitors, emphasizing the urgent need for businesses to adapt to the transformative potential of AI agents across various industries by 2027. This breakthrough not only reshapes operational efficiencies but also redefines competitive landscapes, making it imperative for organizations to strategically integrate AI to stay relevant.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura",
-      "link": "https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura",
-      "published_date": "2026-12-15T02:00:13+00:00",
-      "summary": "Huawei's accelerated production of Ascend AI chips is poised to catalyze a significant shift in China's tech landscape, driving increased investment in domestic suppliers and fostering long-term growth within the local chip supply chain. This development underscores a pivotal moment for China's self-sufficiency in technology amid global supply chain challenges.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
     }
   ]
 }
