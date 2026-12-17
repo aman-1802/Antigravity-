@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T05:12:22.690828+00:00",
+  "last_updated": "2026-12-17T10:20:55.093930+00:00",
   "articles": [
     {
       "title": "Building on our commitment to American scientific discovery",
@@ -242,12 +242,44 @@
       "category": "AI"
     },
     {
+      "title": "China AI investments surge amid US technology race",
+      "link": "https://www.scmp.com/plus/tech/tech-trends/article/3378485/china-ai-investments-surge-amid-us-technology-race",
+      "published_date": "2026-12-17T09:23:59+00:00",
+      "summary": "China's artificial intelligence investments have skyrocketed to $34.6 billion this year, yet this fourfold increase still pales in comparison to the staggering $662.2 billion amassed by U.S. firms, underscoring the significant technological gap that continues to challenge China's ambitions in the global tech race.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "US bid to deny Beijing an element of surprise in Taiwan conflict stalls in Congress",
+      "link": "https://www.scmp.com/news/china/military/article/3378458/us-bid-deny-beijing-element-surprise-taiwan-conflict-stalls-congress",
+      "published_date": "2026-12-17T08:56:10+00:00",
+      "summary": "The U.S. Congress is grappling with the urgency of enhancing intelligence capabilities to preempt potential Chinese military actions against Taiwan, yet progress stalls as lawmakers hesitate to establish a dedicated task force, highlighting the critical need for proactive measures amid escalating tensions and PLA modernization. This standoff underscores the precarious balance of power in the region and the implications for global security.",
+      "source": "Diplomacy & Defence",
+      "category": "SCMP"
+    },
+    {
+      "title": "Trump’s willingness to sell China more chips raises questions over paused Nvidia shipments",
+      "link": "https://www.scmp.com/tech/tech-war/article/3378428/trumps-willingness-sell-china-more-chips-raises-questions-over-paused-nvidia-shipments",
+      "published_date": "2026-12-17T06:02:26+00:00",
+      "summary": "Trump's openness to increasing chip sales to China, particularly for non-elite products, raises critical questions about the future of Nvidia shipments and highlights the growing tension between U.S. export controls and China's push for self-sufficiency in semiconductor manufacturing. This development could reshape the global tech landscape, as it reflects a potential thaw in U.S.-China relations while underscoring the complexities of navigating national security concerns.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
       "title": "US-China economic race in space",
       "link": "https://www.scmp.com/plus/economy/china-economy/article/3378406/us-china-economic-race-space",
       "published_date": "2026-12-17T04:43:24+00:00",
       "summary": "The escalating economic competition between the US and China in the space sector is set to redefine global technological leadership, with both nations investing heavily in advanced space exploration and satellite technologies that could reshape industries and geopolitical power dynamics. This race not only highlights the strategic importance of space as a frontier for economic growth but also underscores the potential for innovation and collaboration in addressing global challenges.",
       "source": "SCMP Tech",
       "category": "SCMP"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "published_date": "2026-12-17T00:00:00+00:00",
+      "summary": "PerfectTed is revolutionizing the matcha industry by leveraging OpenAI's ChatGPT and Codex to enhance creativity and streamline workflows, enabling the company to scale its global presence and make advanced AI accessible to everyone. This breakthrough not only transforms operational efficiency but also democratizes the power of AI for businesses of all sizes.",
+      "source": "OpenAI",
+      "category": "AI"
     },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -280,14 +312,6 @@
       "summary": "• Plato likens the state to a ship, emphasizing the importance of persuasive leadership over technical skill.  \n• The metaphor suggests that governance relies more on the ability to influence and inspire than on practical knowledge.  \n• This perspective raises questions about the nature of authority and the qualities that define effective rulers.  \n• Plato's analogy invites reflection on contemporary political dynamics and the role of rhetoric in shaping society.  \n• Ultimately, the ship of state serves as a reminder of the delicate balance between guidance and manipulation in leadership.",
       "source": "Aeon Essays",
       "category": "Aeon"
-    },
-    {
-      "title": "Xi, Trump agree chip cooperation as AI risks hang over G20 summit",
-      "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3378323/xi-trump-agree-chip-cooperation-ai-risks-hang-over-g20-summit",
-      "published_date": "2026-12-16T09:27:16+00:00",
-      "summary": "China and the United States have reached a groundbreaking agreement to enhance cooperation in the semiconductor sector, signaling a potential thaw in relations and a strategic move to mitigate AI-related risks, which could reshape global tech dynamics and economic partnerships. This collaboration comes amidst ongoing tensions and highlights the critical importance of chip technology in the future of both nations.",
-      "source": "Diplomacy & Defence",
-      "category": "SCMP"
     }
   ]
 }
