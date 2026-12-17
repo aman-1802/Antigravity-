@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T14:45:12.875548+00:00",
+  "last_updated": "2026-12-17T05:12:22.690828+00:00",
   "articles": [
     {
       "title": "Building on our commitment to American scientific discovery",
@@ -202,6 +202,14 @@
       "category": "AI"
     },
     {
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "published_date": "2026-12-17T05:12:12.896227+00:00",
+      "summary": "Anthropic has unveiled a groundbreaking collaboration with Arm to establish a new model hardware standard that promises to enhance the efficiency and performance of AI systems, potentially revolutionizing how machine learning models are developed and deployed across industries. This initiative not only sets a precedent for hardware-software integration but also positions Anthropic at the forefront of the AI hardware evolution, enabling unprecedented scalability and innovation.",
+      "source": "Anthropic",
+      "category": "AI"
+    },
+    {
       "title": "Features",
       "link": "https://www.anthropic.com/news/features",
       "published_date": "2026-10-21T03:57:47.714401+00:00",
@@ -234,6 +242,22 @@
       "category": "AI"
     },
     {
+      "title": "US-China economic race in space",
+      "link": "https://www.scmp.com/plus/economy/china-economy/article/3378406/us-china-economic-race-space",
+      "published_date": "2026-12-17T04:43:24+00:00",
+      "summary": "The escalating economic competition between the US and China in the space sector is set to redefine global technological leadership, with both nations investing heavily in advanced space exploration and satellite technologies that could reshape industries and geopolitical power dynamics. This race not only highlights the strategic importance of space as a frontier for economic growth but also underscores the potential for innovation and collaboration in addressing global challenges.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "published_date": "2026-12-16T16:00:00+00:00",
+      "summary": "Google AI's Gemini Titanium represents a groundbreaking advancement in cybersecurity, leveraging cutting-edge technology to enhance defense mechanisms against increasingly sophisticated cyber threats, thereby safeguarding critical digital infrastructures and data integrity on a global scale.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
       "title": "Micron and Apple expand partnership with American-made memory",
       "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
       "published_date": "2026-12-16T14:15:02+00:00",
@@ -258,100 +282,12 @@
       "category": "Aeon"
     },
     {
-      "title": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
-      "published_date": "2026-12-16T10:00:31+00:00",
-      "summary": "China's investment in artificial intelligence and software has skyrocketed to $34.6 billion in just the first eight months of 2026, surpassing finance as the leading sector for capital and signaling a dramatic shift in the global tech landscape, although it still lags behind the United States. This unprecedented surge, reflecting a 333 percent year-on-year increase, underscores China's aggressive push to dominate the AI arena and highlights the growing importance of technology in its economic strategy.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
       "title": "Xi, Trump agree chip cooperation as AI risks hang over G20 summit",
       "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3378323/xi-trump-agree-chip-cooperation-ai-risks-hang-over-g20-summit",
       "published_date": "2026-12-16T09:27:16+00:00",
       "summary": "China and the United States have reached a groundbreaking agreement to enhance cooperation in the semiconductor sector, signaling a potential thaw in relations and a strategic move to mitigate AI-related risks, which could reshape global tech dynamics and economic partnerships. This collaboration comes amidst ongoing tensions and highlights the critical importance of chip technology in the future of both nations.",
       "source": "Diplomacy & Defence",
       "category": "SCMP"
-    },
-    {
-      "title": "Xi, Trump talk chip exports and Taiwan at dinner: our G20 takeaways",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways",
-      "published_date": "2026-12-16T05:20:20+00:00",
-      "summary": "The recent G20 summit culminated in a pivotal dinner between President Trump and President Xi, where discussions on chip exports and AI regulations underscored the urgent need for international cooperation in technology governance, particularly amid rising tensions over Taiwan. This dialogue not only highlights the strategic importance of semiconductor supply chains but also sets the stage for future diplomatic engagements that could reshape global tech policies.",
-      "source": "Diplomacy & Defence",
-      "category": "SCMP"
-    },
-    {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "published_date": "2026-12-16T00:00:00+00:00",
-      "summary": "Deutsche Telekom's integration of OpenAI's models and Codex for real-time AI translation in phone calls represents a groundbreaking advancement in communication technology, effectively dismantling language barriers and fostering unprecedented innovation across global interactions. This transformative capability not only enhances connectivity but also positions Deutsche Telekom at the forefront of the digital communication revolution.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "Xi Jinping offers to work with other G20 countries to improve global AI safeguards",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3378231/xi-jinping-offers-work-other-g20-countries-improve-global-ai-safeguards",
-      "published_date": "2026-12-15T23:14:19+00:00",
-      "summary": "Chinese President Xi Jinping's proposal to establish a joint research center for emerging technology governance signals China's ambition to take a leading role in global AI regulation, potentially reshaping the competitive landscape with the US and influencing international standards for AI safety. This move underscores the urgency for collaborative frameworks in AI governance as nations grapple with the technology's rapid advancement and associated risks.",
-      "source": "Diplomacy & Defence",
-      "category": "SCMP"
-    },
-    {
-      "title": "As the US-China AI race heats up, is Beijing happy playing second fiddle?",
-      "link": "https://www.scmp.com/tech/tech-war/article/3378162/us-china-ai-race-heats-beijing-happy-playing-second-fiddle",
-      "published_date": "2026-12-15T22:00:15+00:00",
-      "summary": "As the US and China compete for dominance in artificial intelligence, China's strategy of deploying affordable, open-weight AI systems may allow it to leapfrog traditional metrics of success, potentially reshaping the global landscape of technological power and influence. This shift highlights a fundamental divergence in approach, with Beijing focusing on accessibility and rapid implementation rather than solely on achieving artificial general intelligence first.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published_date": "2026-12-15T18:00:00+00:00",
-      "summary": "OpenAI's groundbreaking use of GPT-6 Cyber and dynamic weird machine programming has revealed that certain NGINX HTTP/2 vulnerabilities are potentially more exploitable than previously recognized, highlighting a significant advancement in cybersecurity assessment techniques. This breakthrough not only enhances our understanding of web server security but also underscores the evolving capabilities of AI in identifying critical software flaws.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "published_date": "2026-12-15T18:00:00+00:00",
-      "summary": "In \"The Judgement Bubble,\" Hemanth Asirvatham and Elliott Mokski reveal that despite the rise of superintelligent AI, the inherent costs associated with seeking advice highlight the irreplaceable value of human judgment, underscoring the enduring need for human insight in decision-making processes. This breakthrough challenges the notion that AI can fully supplant human expertise, emphasizing the critical role of human intuition in navigating complex choices.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "A more helpful creative agent in Google Flow",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "published_date": "2026-12-15T18:00:00+00:00",
-      "summary": "Google AI has unveiled a groundbreaking creative agent in Google Flow, revolutionizing content creation by seamlessly integrating advanced AI capabilities that enhance user creativity and productivity, setting a new standard for digital collaboration. This innovation not only streamlines the creative process but also empowers users to generate high-quality content with unprecedented ease and efficiency.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "published_date": "2026-12-15T17:30:00+00:00",
-      "summary": "Google AI's Gemini 4 is revolutionizing scientific research by utilizing advanced AI algorithms to streamline data analysis and visualization, enabling researchers to achieve breakthroughs at unprecedented speeds. This innovation not only enhances the efficiency of scientific discovery but also opens new avenues for exploration across various fields.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "How scientists really use AI, according to new data",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "published_date": "2026-12-15T15:00:00+00:00",
-      "summary": "Google AI reveals groundbreaking insights into the transformative role of artificial intelligence in scientific research, highlighting its potential to revolutionize data analysis and accelerate discoveries across various fields. This pivotal understanding underscores the critical intersection of AI and science, promising to enhance innovation and efficiency in tackling complex global challenges.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "Apple Music introduces Selfie Sing",
-      "link": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
-      "published_date": "2026-12-15T14:59:07+00:00",
-      "summary": "Apple Music's new Selfie Sing feature revolutionizes music engagement by allowing users to perform and share their karaoke moments directly from the app, transforming personal music experiences into social interactions and enhancing user connectivity. This breakthrough not only elevates the platform's entertainment value but also positions Apple Music as a leader in integrating social media dynamics within music streaming.",
-      "source": "Apple",
-      "category": "AI"
     }
   ]
 }
