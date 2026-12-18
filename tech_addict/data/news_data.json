@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T04:39:42.325334+00:00",
+  "last_updated": "2026-12-18T09:57:58.889383+00:00",
   "articles": [
     {
       "title": "2026 Usage Policy update",
@@ -234,18 +234,42 @@
       "category": "AI"
     },
     {
-      "title": "China’s brain-computer interface gains put it ahead in tech race",
-      "link": "https://www.scmp.com/plus/news/china/science/article/3378543/chinas-brain-computer-interface-gains-put-it-ahead-tech-race",
-      "published_date": "2026-12-18T04:15:06+00:00",
-      "summary": "China's advancements in brain-computer interfaces, including the world's first commercially approved brain implant and innovative devices restoring communication and potentially treating depression, position the nation at the forefront of this transformative technology, significantly enhancing patient lives and solidifying its leadership in the tech race.",
+      "title": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech",
+      "published_date": "2026-12-18T07:30:08+00:00",
+      "summary": "China is leveraging artificial intelligence to combat the surge in online fraud and deep fakes, aiming to dismantle the very technology that scammers exploit, marking a significant escalation in its digital security efforts. This initiative not only highlights the urgent need for advanced defenses against sophisticated scams but also underscores the dual-edged nature of AI in modern society.",
       "source": "SCMP Tech",
       "category": "SCMP"
     },
     {
-      "title": "Chinese chipmaker Rayson soars 52% in Hong Kong debut after raising US$129 million",
-      "link": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
-      "published_date": "2026-12-18T03:17:14+00:00",
-      "summary": "Chinese chipmaker Rayson Hi-Tech experienced a remarkable 52% surge in its Hong Kong debut after raising US$129 million, highlighting the immense investor confidence in the semiconductor sector and underscoring the growing demand for embedded memory solutions in a tech-driven economy. This successful IPO, marked by a staggering 713 times oversubscription in its retail offering, signals a pivotal moment for independent chip manufacturers in the competitive landscape.",
+      "title": "Shanghai party chief urges breakthroughs in Hua Hong visit signalling tech push continuity",
+      "link": "https://www.scmp.com/economy/policy/article/3378585/shanghai-party-chief-urges-breakthroughs-hua-hong-visit-signalling-tech-push-continuity",
+      "published_date": "2026-12-18T07:00:15+00:00",
+      "summary": "Shanghai's new party chief has emphasized the city's unwavering commitment to advancing its semiconductor industry by visiting Hua Hong, underscoring a strategic push for technological innovation amid leadership changes. This focus on semiconductors is crucial as it positions Shanghai to strengthen its competitive edge in a global market increasingly reliant on advanced technology.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
+      "link": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
+      "published_date": "2026-12-18T06:00:07+00:00",
+      "summary": "The Trump administration's decision to exempt Chinese tech firms CXMT and DeepSeek from a US export blacklist highlights a significant rift in Washington, revealing the complexities of trade negotiations and the potential implications for national security and technological competition. This move underscores the delicate balance between economic interests and geopolitical strategy as the U.S. navigates its relationship with China.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
+      "link": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+      "published_date": "2026-12-18T05:27:09+00:00",
+      "summary": "Alibaba's groundbreaking HappyWan model, the world's first AI video generator capable of producing continuous 45-second clips, has propelled the company's annualized recurring revenue from AI services to over 30 billion yuan, surpassing its financial targets three months early and highlighting the immense potential of AI in driving substantial revenue growth.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "China’s brain-computer interface gains put it ahead in tech race",
+      "link": "https://www.scmp.com/plus/news/china/science/article/3378543/chinas-brain-computer-interface-gains-put-it-ahead-tech-race",
+      "published_date": "2026-12-18T04:15:06+00:00",
+      "summary": "China's advancements in brain-computer interfaces, including the world's first commercially approved brain implant and innovative devices restoring communication and potentially treating depression, position the nation at the forefront of this transformative technology, significantly enhancing patient lives and solidifying its leadership in the tech race.",
       "source": "SCMP Tech",
       "category": "SCMP"
     },
@@ -328,38 +352,6 @@
       "summary": "• The tragic event of Heaven’s Gate raises profound questions about belief, identity, and the human desire for transcendence.  \n• Certainty can be a double-edged sword, offering solace while simultaneously leading individuals to perilous extremes.  \n• The lingering faith of ex-members highlights the resilience of belief systems even in the face of devastating outcomes.  \n• This case exemplifies how collective narratives can shape reality, blurring the lines between truth and delusion.  \n• Ultimately, the afterlife of certainty invites us to ponder the nature of faith and its impact on our understanding of existence.",
       "source": "Aeon Essays",
       "category": "Aeon"
-    },
-    {
-      "title": "China AI investments surge amid US technology race",
-      "link": "https://www.scmp.com/plus/tech/tech-trends/article/3378485/china-ai-investments-surge-amid-us-technology-race",
-      "published_date": "2026-12-17T09:23:59+00:00",
-      "summary": "China's artificial intelligence investments have skyrocketed to $34.6 billion this year, yet this fourfold increase still pales in comparison to the staggering $662.2 billion amassed by U.S. firms, underscoring the significant technological gap that continues to challenge China's ambitions in the global tech race.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "China launches space centres to track junk and avoid collisions in orbit",
-      "link": "https://www.scmp.com/news/china/military/article/3378462/china-launches-space-centres-track-junk-and-avoid-collisions-orbit",
-      "published_date": "2026-12-17T08:07:47+00:00",
-      "summary": "China's establishment of two national centres to monitor space debris and manage collision risks marks a significant advancement in space safety, addressing the escalating dangers posed by increasing satellite launches and enhancing the country's capability to protect its space assets. This initiative not only reinforces China's commitment to responsible space operations but also sets a precedent for global efforts in mitigating orbital hazards.",
-      "source": "China News",
-      "category": "SCMP"
-    },
-    {
-      "title": "Trump’s willingness to sell China more chips raises questions over paused Nvidia shipments",
-      "link": "https://www.scmp.com/tech/tech-war/article/3378428/trumps-willingness-sell-china-more-chips-raises-questions-over-paused-nvidia-shipments",
-      "published_date": "2026-12-17T06:02:26+00:00",
-      "summary": "Trump's openness to increasing chip sales to China, particularly for non-elite products, raises critical questions about the future of Nvidia shipments and highlights the growing tension between U.S. export controls and China's push for self-sufficiency in semiconductor manufacturing. This development could reshape the global tech landscape, as it reflects a potential thaw in U.S.-China relations while underscoring the complexities of navigating national security concerns.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "US-China economic race in space",
-      "link": "https://www.scmp.com/plus/economy/china-economy/article/3378406/us-china-economic-race-space",
-      "published_date": "2026-12-17T04:43:24+00:00",
-      "summary": "The escalating economic competition between the US and China in the space sector is set to redefine global technological leadership, with both nations investing heavily in advanced space exploration and satellite technologies that could reshape industries and geopolitical power dynamics. This race not only highlights the strategic importance of space as a frontier for economic growth but also underscores the potential for innovation and collaboration in addressing global challenges.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
     }
   ]
 }
