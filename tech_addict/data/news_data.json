@@ -1,14 +1,6 @@
 {
-  "last_updated": "2026-12-17T10:20:55.093930+00:00",
+  "last_updated": "2026-12-18T04:39:42.325334+00:00",
   "articles": [
-    {
-      "title": "Building on our commitment to American scientific discovery",
-      "link": "https://www.anthropic.com/news/genesis-mission-commitment",
-      "published_date": "2026-10-21T03:57:47.714815+00:00",
-      "summary": "Anthropic has announced a significant initiative aimed at enhancing American scientific discovery, underscoring its dedication to advancing AI research and innovation. This commitment not only positions the company at the forefront of technological progress but also emphasizes the critical role of collaborative scientific efforts in shaping the future of artificial intelligence.",
-      "source": "Anthropic",
-      "category": "AI"
-    },
     {
       "title": "2026 Usage Policy update",
       "link": "https://www.anthropic.com/news/2026-usage-policy-update",
@@ -218,18 +210,18 @@
       "category": "AI"
     },
     {
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "link": "https://www.anthropic.com/news/risk-report-updates",
-      "published_date": "2026-12-11T14:17:57.711723+00:00",
-      "summary": "Anthropic has released an updated assessment of AI alignment and research and development risks, refining their strategies to address the evolving challenges in AI safety and ethics. This breakthrough is crucial as it enhances the framework for responsible AI development, ensuring that emerging technologies align with human values and mitigate potential risks.",
-      "source": "Anthropic",
-      "category": "AI"
-    },
-    {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "published_date": "2026-12-06T06:39:24.211320+00:00",
       "summary": "Anthropic and OpenAI have announced groundbreaking advancements in cryptography that promise to enhance data security and privacy, potentially revolutionizing how sensitive information is protected across industries. This collaboration signifies a pivotal moment in the tech landscape, as it addresses escalating concerns over data breaches and establishes a new standard for secure communications.",
+      "source": "Anthropic",
+      "category": "AI"
+    },
+    {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "link": "https://www.anthropic.com/news/risk-report-updates",
+      "published_date": "2026-12-11T14:17:57.711723+00:00",
+      "summary": "Anthropic has released an updated assessment of AI alignment and research and development risks, refining their strategies to address the evolving challenges in AI safety and ethics. This breakthrough is crucial as it enhances the framework for responsible AI development, ensuring that emerging technologies align with human values and mitigate potential risks.",
       "source": "Anthropic",
       "category": "AI"
     },
@@ -242,6 +234,102 @@
       "category": "AI"
     },
     {
+      "title": "China’s brain-computer interface gains put it ahead in tech race",
+      "link": "https://www.scmp.com/plus/news/china/science/article/3378543/chinas-brain-computer-interface-gains-put-it-ahead-tech-race",
+      "published_date": "2026-12-18T04:15:06+00:00",
+      "summary": "China's advancements in brain-computer interfaces, including the world's first commercially approved brain implant and innovative devices restoring communication and potentially treating depression, position the nation at the forefront of this transformative technology, significantly enhancing patient lives and solidifying its leadership in the tech race.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Chinese chipmaker Rayson soars 52% in Hong Kong debut after raising US$129 million",
+      "link": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
+      "published_date": "2026-12-18T03:17:14+00:00",
+      "summary": "Chinese chipmaker Rayson Hi-Tech experienced a remarkable 52% surge in its Hong Kong debut after raising US$129 million, highlighting the immense investor confidence in the semiconductor sector and underscoring the growing demand for embedded memory solutions in a tech-driven economy. This successful IPO, marked by a staggering 713 times oversubscription in its retail offering, signals a pivotal moment for independent chip manufacturers in the competitive landscape.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "published_date": "2026-12-17T17:00:35+00:00",
+      "summary": "NVIDIA's latest innovation allows developers to seamlessly integrate frontier AI models with the Omniverse platform, revolutionizing the way simulations are created and enabling unprecedented exploration of scenarios, failure analysis, and design enhancements. This breakthrough not only streamlines the development process but also empowers creators to push the boundaries of virtual environments and applications.",
+      "source": "NVIDIA",
+      "category": "AI"
+    },
+    {
+      "title": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report",
+      "published_date": "2026-12-17T17:00:00+00:00",
+      "summary": "OpenAI's Global post-election report highlights how ChatGPT played a pivotal role in empowering voters with reliable information during the 2026 elections, while also addressing critical measures taken to prevent AI misuse and safeguard electoral integrity, underscoring the transformative potential of AI in democratic processes.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "published_date": "2026-12-17T17:00:00+00:00",
+      "summary": "Google AI has unveiled EmbeddingGemma, a groundbreaking tool designed to revolutionize biomedicine by enabling more accurate and efficient data analysis, which could significantly accelerate drug discovery and personalized medicine initiatives. This innovation represents a pivotal advancement in harnessing AI to unlock complex biological insights, ultimately transforming healthcare outcomes.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "published_date": "2026-12-17T17:00:00+00:00",
+      "summary": "Google has launched a new Finance app for iOS that offers real-time market data and AI-driven insights, revolutionizing how users track their investment portfolios and make informed financial decisions instantly. This breakthrough not only enhances accessibility to critical financial information but also leverages advanced AI to empower users in a rapidly changing market landscape.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "Watch the 2026 MLS Cup live on Apple TV",
+      "link": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+      "published_date": "2026-12-17T14:59:13+00:00",
+      "summary": "Apple is set to revolutionize sports broadcasting by allowing fans in over 100 countries to stream the 2026 MLS Cup live on Apple TV, marking a significant expansion of its content offerings and enhancing global accessibility to major sporting events. This breakthrough not only elevates Apple's position in the competitive streaming landscape but also underscores the growing convergence of technology and live sports entertainment.",
+      "source": "Apple",
+      "category": "AI"
+    },
+    {
+      "title": "What artists taught us about creative tools in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "published_date": "2026-12-17T14:00:00+00:00",
+      "summary": "In 2026, Google AI reveals groundbreaking insights into how artists have shaped the development of creative tools, emphasizing the transformative potential of AI in enhancing artistic expression and collaboration. This evolution not only redefines the creative process but also democratizes art-making, making it accessible to a broader audience.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "Hygon bets on new GPU, software compatibility to power China’s 10-trillion-parameter AI push",
+      "link": "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
+      "published_date": "2026-12-17T12:30:13+00:00",
+      "summary": "Hygon Information Technology is positioning its new DCU-4G processor as a pivotal tool in China's ambitious goal to develop AI models with 10 trillion parameters, leveraging software compatibility to reduce reliance on foreign technology amid escalating US sanctions. This breakthrough not only signifies a major step in China's self-sufficiency in AI but also highlights the growing importance of domestic innovation in the global tech landscape.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "US curbs on AI cryptography research create ‘black hole’ for China: quantum scientist",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3378502/us-curbs-ai-cryptography-research-create-black-hole-china-quantum-scientist",
+      "published_date": "2026-12-17T12:00:09+00:00",
+      "summary": "US restrictions on AI cryptography research are creating a significant knowledge gap for Chinese scientists, hindering their ability to address emerging cybersecurity threats, according to a prominent quantum scientist. This development underscores the geopolitical implications of technological advancements and the potential risks associated with uneven access to critical research.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "The search for dark matter",
+      "link": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
+      "published_date": "2026-12-17T11:01:00+00:00",
+      "summary": "• The elusive nature of dark matter challenges our understanding of the universe, revealing the limits of human knowledge.  \n• Despite extensive research, dark matter remains a profound mystery, prompting philosophical inquiries into the nature of reality.  \n• The gravitational effects of dark matter suggest a hidden structure to the cosmos that transcends observable phenomena.  \n• Our quest to uncover dark matter reflects humanity's innate desire to comprehend the unknown and the unseen.  \n• The search for dark matter not only reshapes astrophysics but also invites us to reconsider our place in the vast universe.",
+      "source": "Aeon Essays",
+      "category": "Aeon"
+    },
+    {
+      "title": "The afterlife of certainty",
+      "link": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+      "published_date": "2026-12-17T11:00:00+00:00",
+      "summary": "• The tragic event of Heaven’s Gate raises profound questions about belief, identity, and the human desire for transcendence.  \n• Certainty can be a double-edged sword, offering solace while simultaneously leading individuals to perilous extremes.  \n• The lingering faith of ex-members highlights the resilience of belief systems even in the face of devastating outcomes.  \n• This case exemplifies how collective narratives can shape reality, blurring the lines between truth and delusion.  \n• Ultimately, the afterlife of certainty invites us to ponder the nature of faith and its impact on our understanding of existence.",
+      "source": "Aeon Essays",
+      "category": "Aeon"
+    },
+    {
       "title": "China AI investments surge amid US technology race",
       "link": "https://www.scmp.com/plus/tech/tech-trends/article/3378485/china-ai-investments-surge-amid-us-technology-race",
       "published_date": "2026-12-17T09:23:59+00:00",
@@ -250,11 +338,11 @@
       "category": "SCMP"
     },
     {
-      "title": "US bid to deny Beijing an element of surprise in Taiwan conflict stalls in Congress",
-      "link": "https://www.scmp.com/news/china/military/article/3378458/us-bid-deny-beijing-element-surprise-taiwan-conflict-stalls-congress",
-      "published_date": "2026-12-17T08:56:10+00:00",
-      "summary": "The U.S. Congress is grappling with the urgency of enhancing intelligence capabilities to preempt potential Chinese military actions against Taiwan, yet progress stalls as lawmakers hesitate to establish a dedicated task force, highlighting the critical need for proactive measures amid escalating tensions and PLA modernization. This standoff underscores the precarious balance of power in the region and the implications for global security.",
-      "source": "Diplomacy & Defence",
+      "title": "China launches space centres to track junk and avoid collisions in orbit",
+      "link": "https://www.scmp.com/news/china/military/article/3378462/china-launches-space-centres-track-junk-and-avoid-collisions-orbit",
+      "published_date": "2026-12-17T08:07:47+00:00",
+      "summary": "China's establishment of two national centres to monitor space debris and manage collision risks marks a significant advancement in space safety, addressing the escalating dangers posed by increasing satellite launches and enhancing the country's capability to protect its space assets. This initiative not only reinforces China's commitment to responsible space operations but also sets a precedent for global efforts in mitigating orbital hazards.",
+      "source": "China News",
       "category": "SCMP"
     },
     {
@@ -272,46 +360,6 @@
       "summary": "The escalating economic competition between the US and China in the space sector is set to redefine global technological leadership, with both nations investing heavily in advanced space exploration and satellite technologies that could reshape industries and geopolitical power dynamics. This race not only highlights the strategic importance of space as a frontier for economic growth but also underscores the potential for innovation and collaboration in addressing global challenges.",
       "source": "SCMP Tech",
       "category": "SCMP"
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "published_date": "2026-12-17T00:00:00+00:00",
-      "summary": "PerfectTed is revolutionizing the matcha industry by leveraging OpenAI's ChatGPT and Codex to enhance creativity and streamline workflows, enabling the company to scale its global presence and make advanced AI accessible to everyone. This breakthrough not only transforms operational efficiency but also democratizes the power of AI for businesses of all sizes.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "published_date": "2026-12-16T16:00:00+00:00",
-      "summary": "Google AI's Gemini Titanium represents a groundbreaking advancement in cybersecurity, leveraging cutting-edge technology to enhance defense mechanisms against increasingly sophisticated cyber threats, thereby safeguarding critical digital infrastructures and data integrity on a global scale.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "published_date": "2026-12-16T14:15:02+00:00",
-      "summary": "Micron and Apple have significantly deepened their collaboration by committing to produce American-made memory solutions, a move that not only bolsters domestic manufacturing but also enhances supply chain resilience for Apple's innovative products. This partnership underscores a pivotal shift towards local sourcing in the tech industry, potentially setting a new standard for sustainability and economic growth in the sector.",
-      "source": "Apple",
-      "category": "AI"
-    },
-    {
-      "title": "Apple Home Collection available starting today",
-      "link": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
-      "published_date": "2026-12-16T13:59:05+00:00",
-      "summary": "Apple has launched its Home Collection, featuring innovative accessories developed in partnership with LG Electronics and Schneider Electric, marking a significant step in smart home integration and enhancing user experience in home automation. This collaboration underscores Apple's commitment to creating a seamless ecosystem that elevates everyday living through cutting-edge technology.",
-      "source": "Apple",
-      "category": "AI"
-    },
-    {
-      "title": "Plato’s ship of state",
-      "link": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
-      "published_date": "2026-12-16T11:01:00+00:00",
-      "summary": "• Plato likens the state to a ship, emphasizing the importance of persuasive leadership over technical skill.  \n• The metaphor suggests that governance relies more on the ability to influence and inspire than on practical knowledge.  \n• This perspective raises questions about the nature of authority and the qualities that define effective rulers.  \n• Plato's analogy invites reflection on contemporary political dynamics and the role of rhetoric in shaping society.  \n• Ultimately, the ship of state serves as a reminder of the delicate balance between guidance and manipulation in leadership.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
     }
   ]
 }
