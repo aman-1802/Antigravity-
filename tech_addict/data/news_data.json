@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T04:31:26.377789+00:00",
+  "last_updated": "2026-12-19T09:33:07.744867+00:00",
   "articles": [
     {
       "title": "Introducing the Anthropic Cyber Mission",
@@ -242,6 +242,14 @@
       "category": "SCMP"
     },
     {
+      "title": "US Congress passes bills to fast-track Taiwan arms sales, tighten Chinese land buys",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys",
+      "published_date": "2026-12-18T23:40:22+00:00",
+      "summary": "The US Congress has enacted groundbreaking legislation to expedite arms sales to Taiwan while imposing stricter controls on Chinese acquisitions of American farmland, a move that significantly enhances regional security and counters China's influence in critical sectors. This bipartisan effort underscores a pivotal shift in US foreign policy aimed at fortifying alliances in the face of escalating geopolitical tensions.",
+      "source": "Diplomacy & Defence",
+      "category": "SCMP"
+    },
+    {
       "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
       "link": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
       "published_date": "2026-12-18T18:52:37+00:00",
@@ -272,46 +280,6 @@
       "summary": "• The dichotomy of safety versus sovereignty in childbirth reflects deeper societal tensions about autonomy and care.  \n• Doulas serve as vital intermediaries, bridging the gap between medical authority and personal choice in the birthing process.  \n• Each perspective on childbirth—medical and holistic—offers valuable insights yet often overlooks the complexities of the other.  \n• The experience of childbirth is not merely a physical event but a profound emotional journey that demands recognition of individual narratives.  \n• Ultimately, the dialogue surrounding childbirth can redefine our understanding of risk, empowerment, and the essence of human connection.",
       "source": "Aeon Essays",
       "category": "Aeon"
-    },
-    {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "link": "https://openai.com/index/how-we-built-intelligent-ui",
-      "published_date": "2026-12-18T08:00:00+00:00",
-      "summary": "OpenAI has revolutionized user interaction in ChatGPT by developing an Intelligent UI that leverages a novel response format and advanced server-side compilation, enhancing real-time performance and responsiveness across platforms. This breakthrough not only elevates the user experience but also sets a new standard for conversational AI interfaces.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "published_date": "2026-12-18T08:00:00+00:00",
-      "summary": "OpenAI's GPT-Live-1.2 revolutionizes interactive AI by integrating full-duplex video capabilities, allowing ChatGPT to simultaneously see and respond to user inputs in real time, significantly enhancing the depth and fluidity of human-AI communication. This breakthrough not only transforms user engagement but also sets a new standard for AI interactivity across various applications.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech",
-      "published_date": "2026-12-18T07:30:08+00:00",
-      "summary": "China is leveraging artificial intelligence to combat the surge in online fraud and deep fakes, aiming to dismantle the very technology that scammers exploit, marking a significant escalation in its digital security efforts. This initiative not only highlights the urgent need for advanced defenses against sophisticated scams but also underscores the dual-edged nature of AI in modern society.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Shanghai party chief urges breakthroughs in Hua Hong visit signalling tech push continuity",
-      "link": "https://www.scmp.com/economy/policy/article/3378585/shanghai-party-chief-urges-breakthroughs-hua-hong-visit-signalling-tech-push-continuity",
-      "published_date": "2026-12-18T07:00:15+00:00",
-      "summary": "Shanghai's new party chief has emphasized the city's unwavering commitment to advancing its semiconductor industry by visiting Hua Hong, underscoring a strategic push for technological innovation amid leadership changes. This focus on semiconductors is crucial as it positions Shanghai to strengthen its competitive edge in a global market increasingly reliant on advanced technology.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
-      "link": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
-      "published_date": "2026-12-18T06:00:07+00:00",
-      "summary": "The Trump administration's decision to exempt Chinese tech firms CXMT and DeepSeek from a US export blacklist highlights a significant rift in Washington, revealing the complexities of trade negotiations and the potential implications for national security and technological competition. This move underscores the delicate balance between economic interests and geopolitical strategy as the U.S. navigates its relationship with China.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
     }
   ]
 }
