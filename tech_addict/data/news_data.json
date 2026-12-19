@@ -1,14 +1,6 @@
 {
-  "last_updated": "2026-12-18T09:57:58.889383+00:00",
+  "last_updated": "2026-12-19T04:31:26.377789+00:00",
   "articles": [
-    {
-      "title": "2026 Usage Policy update",
-      "link": "https://www.anthropic.com/news/2026-usage-policy-update",
-      "published_date": "2026-10-21T03:57:47.714775+00:00",
-      "summary": "Anthropic's 2026 Usage Policy update introduces groundbreaking guidelines aimed at ensuring the responsible deployment of AI technologies, significantly enhancing safety measures and ethical standards in the rapidly evolving landscape of artificial intelligence. This pivotal shift not only sets a precedent for industry accountability but also addresses growing concerns over AI's societal impact, positioning Anthropic as a leader in fostering trust and innovation in AI development.",
-      "source": "Anthropic",
-      "category": "AI"
-    },
     {
       "title": "Introducing the Anthropic Cyber Mission",
       "link": "https://www.anthropic.com/news/anthropic-cyber-mission",
@@ -30,14 +22,6 @@
       "link": "https://www.anthropic.com/news/singapore-office-opening",
       "published_date": "2026-10-21T03:57:47.714627+00:00",
       "summary": "Anthropic's strategic expansion into Singapore, marked by a new office and a memorandum of understanding with the government, signifies a pivotal move in advancing AI research and collaboration in Southeast Asia, positioning the company at the forefront of global AI development and regulatory dialogue. This initiative not only enhances Anthropic's operational footprint but also underscores Singapore's commitment to becoming a leading hub for responsible AI innovation.",
-      "source": "Anthropic",
-      "category": "AI"
-    },
-    {
-      "title": "Safeguards",
-      "link": "https://www.anthropic.com/news/safeguards",
-      "published_date": "2026-10-21T03:57:47.714589+00:00",
-      "summary": "Anthropic has unveiled groundbreaking safeguards designed to enhance the safety and reliability of AI systems, marking a significant step towards mitigating risks associated with advanced artificial intelligence and ensuring responsible deployment in real-world applications. This development is crucial as it addresses growing concerns about AI's potential impacts on society, paving the way for more trustworthy and ethical technology integration.",
       "source": "Anthropic",
       "category": "AI"
     },
@@ -202,6 +186,22 @@
       "category": "AI"
     },
     {
+      "title": "Safeguards",
+      "link": "https://www.anthropic.com/news/safeguards",
+      "published_date": "2026-10-21T03:57:47.714589+00:00",
+      "summary": "Anthropic has unveiled groundbreaking safeguards designed to enhance the safety and reliability of AI systems, marking a significant step towards mitigating risks associated with advanced artificial intelligence and ensuring responsible deployment in real-world applications. This development is crucial as it addresses growing concerns about AI's potential impacts on society, paving the way for more trustworthy and ethical technology integration.",
+      "source": "Anthropic",
+      "category": "AI"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published_date": "2026-12-19T04:31:14.302687+00:00",
+      "summary": "Anthropic has announced a significant enhancement to its AI research safeguards, aiming to address ethical concerns and ensure responsible development in the rapidly evolving field of artificial intelligence. This breakthrough is crucial as it sets a new standard for accountability and safety in AI, potentially influencing industry practices and regulatory frameworks globally.",
+      "source": "Anthropic",
+      "category": "AI"
+    },
+    {
       "title": "Features",
       "link": "https://www.anthropic.com/news/features",
       "published_date": "2026-10-21T03:57:47.714401+00:00",
@@ -234,6 +234,62 @@
       "category": "AI"
     },
     {
+      "title": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
+      "published_date": "2026-12-19T02:00:13+00:00",
+      "summary": "A Chinese researcher has reportedly leveraged OpenAI's advanced AI model to devise a groundbreaking method for solving complex encryption mathematics crucial for web security and cryptocurrency transactions in a mere 10 hours, raising significant concerns about the implications of AI on cryptography and the potential impact of US tech restrictions on such research.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
+      "published_date": "2026-12-18T18:52:37+00:00",
+      "summary": "The Trump administration's recent decision to blacklist Megaspeed's Indonesian unit, alongside 46 other entities, underscores a significant escalation in efforts to combat chip smuggling to China, particularly in light of the ongoing Nvidia scandal, highlighting the growing tensions in global tech supply chains and national security. This move not only targets specific companies but also signals a broader strategy to safeguard U.S. technological supremacy and prevent sensitive technology from reaching adversarial nations.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "published_date": "2026-12-18T16:00:00+00:00",
+      "summary": "Google's 2026 year in review highlights groundbreaking advancements in AI, showcasing innovations like intelligent robots capable of performing complex tasks in everyday environments, which could revolutionize how we interact with technology and enhance productivity in our daily lives. This pivotal shift towards more autonomous and agentic AI systems marks a significant leap in the quest for seamless human-machine collaboration.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "published_date": "2026-12-18T11:30:00+00:00",
+      "summary": "OpenAI's groundbreaking research quantifies human oversight in AI by analyzing how effectively researchers can track and understand the decisions made by Codex during experimental design, highlighting the critical balance between automation and human intervention in advancing AI technologies. This breakthrough is essential for ensuring accountability and transparency in increasingly autonomous AI systems.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
+      "title": "Doulas at the threshold",
+      "link": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+      "published_date": "2026-12-18T11:00:00+00:00",
+      "summary": "• The dichotomy of safety versus sovereignty in childbirth reflects deeper societal tensions about autonomy and care.  \n• Doulas serve as vital intermediaries, bridging the gap between medical authority and personal choice in the birthing process.  \n• Each perspective on childbirth—medical and holistic—offers valuable insights yet often overlooks the complexities of the other.  \n• The experience of childbirth is not merely a physical event but a profound emotional journey that demands recognition of individual narratives.  \n• Ultimately, the dialogue surrounding childbirth can redefine our understanding of risk, empowerment, and the essence of human connection.",
+      "source": "Aeon Essays",
+      "category": "Aeon"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published_date": "2026-12-18T08:00:00+00:00",
+      "summary": "OpenAI has revolutionized user interaction in ChatGPT by developing an Intelligent UI that leverages a novel response format and advanced server-side compilation, enhancing real-time performance and responsiveness across platforms. This breakthrough not only elevates the user experience but also sets a new standard for conversational AI interfaces.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published_date": "2026-12-18T08:00:00+00:00",
+      "summary": "OpenAI's GPT-Live-1.2 revolutionizes interactive AI by integrating full-duplex video capabilities, allowing ChatGPT to simultaneously see and respond to user inputs in real time, significantly enhancing the depth and fluidity of human-AI communication. This breakthrough not only transforms user engagement but also sets a new standard for AI interactivity across various applications.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
       "title": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
       "link": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech",
       "published_date": "2026-12-18T07:30:08+00:00",
@@ -256,102 +312,6 @@
       "summary": "The Trump administration's decision to exempt Chinese tech firms CXMT and DeepSeek from a US export blacklist highlights a significant rift in Washington, revealing the complexities of trade negotiations and the potential implications for national security and technological competition. This move underscores the delicate balance between economic interests and geopolitical strategy as the U.S. navigates its relationship with China.",
       "source": "SCMP Tech",
       "category": "SCMP"
-    },
-    {
-      "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
-      "link": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
-      "published_date": "2026-12-18T05:27:09+00:00",
-      "summary": "Alibaba's groundbreaking HappyWan model, the world's first AI video generator capable of producing continuous 45-second clips, has propelled the company's annualized recurring revenue from AI services to over 30 billion yuan, surpassing its financial targets three months early and highlighting the immense potential of AI in driving substantial revenue growth.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "China’s brain-computer interface gains put it ahead in tech race",
-      "link": "https://www.scmp.com/plus/news/china/science/article/3378543/chinas-brain-computer-interface-gains-put-it-ahead-tech-race",
-      "published_date": "2026-12-18T04:15:06+00:00",
-      "summary": "China's advancements in brain-computer interfaces, including the world's first commercially approved brain implant and innovative devices restoring communication and potentially treating depression, position the nation at the forefront of this transformative technology, significantly enhancing patient lives and solidifying its leadership in the tech race.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "published_date": "2026-12-17T17:00:35+00:00",
-      "summary": "NVIDIA's latest innovation allows developers to seamlessly integrate frontier AI models with the Omniverse platform, revolutionizing the way simulations are created and enabling unprecedented exploration of scenarios, failure analysis, and design enhancements. This breakthrough not only streamlines the development process but also empowers creators to push the boundaries of virtual environments and applications.",
-      "source": "NVIDIA",
-      "category": "AI"
-    },
-    {
-      "title": "Global post-election report",
-      "link": "https://openai.com/index/global-post-election-report",
-      "published_date": "2026-12-17T17:00:00+00:00",
-      "summary": "OpenAI's Global post-election report highlights how ChatGPT played a pivotal role in empowering voters with reliable information during the 2026 elections, while also addressing critical measures taken to prevent AI misuse and safeguard electoral integrity, underscoring the transformative potential of AI in democratic processes.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "published_date": "2026-12-17T17:00:00+00:00",
-      "summary": "Google AI has unveiled EmbeddingGemma, a groundbreaking tool designed to revolutionize biomedicine by enabling more accurate and efficient data analysis, which could significantly accelerate drug discovery and personalized medicine initiatives. This innovation represents a pivotal advancement in harnessing AI to unlock complex biological insights, ultimately transforming healthcare outcomes.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "published_date": "2026-12-17T17:00:00+00:00",
-      "summary": "Google has launched a new Finance app for iOS that offers real-time market data and AI-driven insights, revolutionizing how users track their investment portfolios and make informed financial decisions instantly. This breakthrough not only enhances accessibility to critical financial information but also leverages advanced AI to empower users in a rapidly changing market landscape.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "Watch the 2026 MLS Cup live on Apple TV",
-      "link": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
-      "published_date": "2026-12-17T14:59:13+00:00",
-      "summary": "Apple is set to revolutionize sports broadcasting by allowing fans in over 100 countries to stream the 2026 MLS Cup live on Apple TV, marking a significant expansion of its content offerings and enhancing global accessibility to major sporting events. This breakthrough not only elevates Apple's position in the competitive streaming landscape but also underscores the growing convergence of technology and live sports entertainment.",
-      "source": "Apple",
-      "category": "AI"
-    },
-    {
-      "title": "What artists taught us about creative tools in 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "published_date": "2026-12-17T14:00:00+00:00",
-      "summary": "In 2026, Google AI reveals groundbreaking insights into how artists have shaped the development of creative tools, emphasizing the transformative potential of AI in enhancing artistic expression and collaboration. This evolution not only redefines the creative process but also democratizes art-making, making it accessible to a broader audience.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "Hygon bets on new GPU, software compatibility to power China’s 10-trillion-parameter AI push",
-      "link": "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
-      "published_date": "2026-12-17T12:30:13+00:00",
-      "summary": "Hygon Information Technology is positioning its new DCU-4G processor as a pivotal tool in China's ambitious goal to develop AI models with 10 trillion parameters, leveraging software compatibility to reduce reliance on foreign technology amid escalating US sanctions. This breakthrough not only signifies a major step in China's self-sufficiency in AI but also highlights the growing importance of domestic innovation in the global tech landscape.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "US curbs on AI cryptography research create ‘black hole’ for China: quantum scientist",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3378502/us-curbs-ai-cryptography-research-create-black-hole-china-quantum-scientist",
-      "published_date": "2026-12-17T12:00:09+00:00",
-      "summary": "US restrictions on AI cryptography research are creating a significant knowledge gap for Chinese scientists, hindering their ability to address emerging cybersecurity threats, according to a prominent quantum scientist. This development underscores the geopolitical implications of technological advancements and the potential risks associated with uneven access to critical research.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "The search for dark matter",
-      "link": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
-      "published_date": "2026-12-17T11:01:00+00:00",
-      "summary": "• The elusive nature of dark matter challenges our understanding of the universe, revealing the limits of human knowledge.  \n• Despite extensive research, dark matter remains a profound mystery, prompting philosophical inquiries into the nature of reality.  \n• The gravitational effects of dark matter suggest a hidden structure to the cosmos that transcends observable phenomena.  \n• Our quest to uncover dark matter reflects humanity's innate desire to comprehend the unknown and the unseen.  \n• The search for dark matter not only reshapes astrophysics but also invites us to reconsider our place in the vast universe.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
-    },
-    {
-      "title": "The afterlife of certainty",
-      "link": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
-      "published_date": "2026-12-17T11:00:00+00:00",
-      "summary": "• The tragic event of Heaven’s Gate raises profound questions about belief, identity, and the human desire for transcendence.  \n• Certainty can be a double-edged sword, offering solace while simultaneously leading individuals to perilous extremes.  \n• The lingering faith of ex-members highlights the resilience of belief systems even in the face of devastating outcomes.  \n• This case exemplifies how collective narratives can shape reality, blurring the lines between truth and delusion.  \n• Ultimately, the afterlife of certainty invites us to ponder the nature of faith and its impact on our understanding of existence.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
     }
   ]
 }
