@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T04:17:50.880907+00:00",
+  "last_updated": "2026-12-20T09:40:28.971952+00:00",
   "articles": [
     {
       "title": "Introducing the Anthropic Cyber Mission",
@@ -232,14 +232,6 @@
       "summary": "Anthropic has unveiled significant advancements in AI safety and alignment, showcasing their commitment to developing robust and responsible AI systems that prioritize ethical considerations, which is crucial as the technology becomes increasingly integrated into everyday life and decision-making processes. This breakthrough not only enhances the reliability of AI applications but also sets a new standard for the industry, emphasizing the importance of aligning AI behavior with human values.",
       "source": "Anthropic",
       "category": "AI"
-    },
-    {
-      "title": "China could lose the lead in humanoid robot race against US, industry experts warn",
-      "link": "https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn",
-      "published_date": "2026-12-19T12:00:05+00:00",
-      "summary": "The rapid advancements in OpenAI's GPT-6.3, which achieved a remarkable 96 out of 100 in a key robotics evaluation, signal a potential shift in the competitive landscape of humanoid robotics, threatening China's dominance in global shipments as the U.S. solidifies its lead in frontier AI technology. This breakthrough not only blurs the lines between AI and robotics but also raises critical implications for the future of technological supremacy between the two nations.",
-      "source": "China News",
-      "category": "SCMP"
     }
   ]
 }
