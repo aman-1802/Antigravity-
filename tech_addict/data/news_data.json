@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T09:33:07.744867+00:00",
+  "last_updated": "2026-12-20T04:17:50.880907+00:00",
   "articles": [
     {
       "title": "Introducing the Anthropic Cyber Mission",
@@ -234,52 +234,12 @@
       "category": "AI"
     },
     {
-      "title": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
-      "published_date": "2026-12-19T02:00:13+00:00",
-      "summary": "A Chinese researcher has reportedly leveraged OpenAI's advanced AI model to devise a groundbreaking method for solving complex encryption mathematics crucial for web security and cryptocurrency transactions in a mere 10 hours, raising significant concerns about the implications of AI on cryptography and the potential impact of US tech restrictions on such research.",
-      "source": "SCMP Tech",
+      "title": "China could lose the lead in humanoid robot race against US, industry experts warn",
+      "link": "https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn",
+      "published_date": "2026-12-19T12:00:05+00:00",
+      "summary": "The rapid advancements in OpenAI's GPT-6.3, which achieved a remarkable 96 out of 100 in a key robotics evaluation, signal a potential shift in the competitive landscape of humanoid robotics, threatening China's dominance in global shipments as the U.S. solidifies its lead in frontier AI technology. This breakthrough not only blurs the lines between AI and robotics but also raises critical implications for the future of technological supremacy between the two nations.",
+      "source": "China News",
       "category": "SCMP"
-    },
-    {
-      "title": "US Congress passes bills to fast-track Taiwan arms sales, tighten Chinese land buys",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys",
-      "published_date": "2026-12-18T23:40:22+00:00",
-      "summary": "The US Congress has enacted groundbreaking legislation to expedite arms sales to Taiwan while imposing stricter controls on Chinese acquisitions of American farmland, a move that significantly enhances regional security and counters China's influence in critical sectors. This bipartisan effort underscores a pivotal shift in US foreign policy aimed at fortifying alliances in the face of escalating geopolitical tensions.",
-      "source": "Diplomacy & Defence",
-      "category": "SCMP"
-    },
-    {
-      "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
-      "published_date": "2026-12-18T18:52:37+00:00",
-      "summary": "The Trump administration's recent decision to blacklist Megaspeed's Indonesian unit, alongside 46 other entities, underscores a significant escalation in efforts to combat chip smuggling to China, particularly in light of the ongoing Nvidia scandal, highlighting the growing tensions in global tech supply chains and national security. This move not only targets specific companies but also signals a broader strategy to safeguard U.S. technological supremacy and prevent sensitive technology from reaching adversarial nations.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "published_date": "2026-12-18T16:00:00+00:00",
-      "summary": "Google's 2026 year in review highlights groundbreaking advancements in AI, showcasing innovations like intelligent robots capable of performing complex tasks in everyday environments, which could revolutionize how we interact with technology and enhance productivity in our daily lives. This pivotal shift towards more autonomous and agentic AI systems marks a significant leap in the quest for seamless human-machine collaboration.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "link": "https://openai.com/index/human-oversight-of-ai-research",
-      "published_date": "2026-12-18T11:30:00+00:00",
-      "summary": "OpenAI's groundbreaking research quantifies human oversight in AI by analyzing how effectively researchers can track and understand the decisions made by Codex during experimental design, highlighting the critical balance between automation and human intervention in advancing AI technologies. This breakthrough is essential for ensuring accountability and transparency in increasingly autonomous AI systems.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "Doulas at the threshold",
-      "link": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
-      "published_date": "2026-12-18T11:00:00+00:00",
-      "summary": "• The dichotomy of safety versus sovereignty in childbirth reflects deeper societal tensions about autonomy and care.  \n• Doulas serve as vital intermediaries, bridging the gap between medical authority and personal choice in the birthing process.  \n• Each perspective on childbirth—medical and holistic—offers valuable insights yet often overlooks the complexities of the other.  \n• The experience of childbirth is not merely a physical event but a profound emotional journey that demands recognition of individual narratives.  \n• Ultimately, the dialogue surrounding childbirth can redefine our understanding of risk, empowerment, and the essence of human connection.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
     }
   ]
 }
