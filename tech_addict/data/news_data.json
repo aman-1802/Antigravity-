@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T09:40:28.971952+00:00",
+  "last_updated": "2026-12-21T04:46:21.769336+00:00",
   "articles": [
     {
       "title": "Introducing the Anthropic Cyber Mission",
@@ -232,6 +232,14 @@
       "summary": "Anthropic has unveiled significant advancements in AI safety and alignment, showcasing their commitment to developing robust and responsible AI systems that prioritize ethical considerations, which is crucial as the technology becomes increasingly integrated into everyday life and decision-making processes. This breakthrough not only enhances the reliability of AI applications but also sets a new standard for the industry, emphasizing the importance of aligning AI behavior with human values.",
       "source": "Anthropic",
       "category": "AI"
+    },
+    {
+      "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+      "published_date": "2026-12-20T17:31:13+00:00",
+      "summary": "The US Senate's passage of three bills to restrict AI chip exports to China marks a significant escalation in tech tensions, driven by concerns over national security and the implications of the Nvidia scandal, potentially reshaping global trade dynamics and straining international relations. This move underscores the urgency for the US to safeguard its technological edge while risking retaliatory measures from Beijing and complications with allied nations.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
     }
   ]
 }
