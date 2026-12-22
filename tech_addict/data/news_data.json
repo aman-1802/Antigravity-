@@ -1,30 +1,6 @@
 {
-  "last_updated": "2026-12-21T11:02:58.015322+00:00",
+  "last_updated": "2026-12-22T06:00:46.241919+00:00",
   "articles": [
-    {
-      "title": "Introducing the Anthropic Cyber Mission",
-      "link": "https://www.anthropic.com/news/anthropic-cyber-mission",
-      "published_date": "2026-10-21T03:57:47.714707+00:00",
-      "summary": "Anthropic has unveiled its groundbreaking Cyber Mission initiative, which aims to revolutionize cybersecurity by leveraging advanced AI technologies to proactively identify and neutralize threats, thereby significantly enhancing digital safety and resilience in an increasingly complex cyber landscape. This development is crucial as it addresses the urgent need for innovative solutions to combat the rising tide of cyberattacks, ensuring robust protection for individuals and organizations alike.",
-      "source": "Anthropic",
-      "category": "AI"
-    },
-    {
-      "title": "Strengthening our defenses against distillation attacks",
-      "link": "https://www.anthropic.com/news/distillation-defenses",
-      "published_date": "2026-10-21T03:57:47.714667+00:00",
-      "summary": "Anthropic has unveiled a groundbreaking approach to fortify AI systems against distillation attacks, a significant threat that compromises the integrity and security of machine learning models. This advancement not only enhances the resilience of AI technologies but also sets a new standard for safeguarding sensitive data in an increasingly vulnerable digital landscape.",
-      "source": "Anthropic",
-      "category": "AI"
-    },
-    {
-      "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
-      "link": "https://www.anthropic.com/news/singapore-office-opening",
-      "published_date": "2026-10-21T03:57:47.714627+00:00",
-      "summary": "Anthropic's strategic expansion into Singapore, marked by a new office and a memorandum of understanding with the government, signifies a pivotal move in advancing AI research and collaboration in Southeast Asia, positioning the company at the forefront of global AI development and regulatory dialogue. This initiative not only enhances Anthropic's operational footprint but also underscores Singapore's commitment to becoming a leading hub for responsible AI innovation.",
-      "source": "Anthropic",
-      "category": "AI"
-    },
     {
       "title": "Preparing for the 2026 US midterms",
       "link": "https://www.anthropic.com/news/2026-us-midterms",
@@ -146,10 +122,10 @@
       "category": "AI"
     },
     {
-      "title": "Policy",
-      "link": "https://www.anthropic.com/news/policy",
-      "published_date": "2026-10-21T03:57:47.714517+00:00",
-      "summary": "Anthropic has unveiled a groundbreaking policy framework aimed at ensuring the safe and ethical development of artificial intelligence, a crucial step that could set new industry standards and foster public trust in AI technologies. This initiative not only addresses pressing safety concerns but also positions Anthropic as a leader in responsible AI governance, potentially influencing global regulatory practices.",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "link": "https://www.anthropic.com/news/risk-report-updates",
+      "published_date": "2026-12-11T14:17:57.711723+00:00",
+      "summary": "Anthropic has released an updated assessment of AI alignment and research and development risks, refining their strategies to address the evolving challenges in AI safety and ethics. This breakthrough is crucial as it enhances the framework for responsible AI development, ensuring that emerging technologies align with human values and mitigate potential risks.",
       "source": "Anthropic",
       "category": "AI"
     },
@@ -202,10 +178,34 @@
       "category": "AI"
     },
     {
+      "title": "Piloting a speed limit on AI self-improvement",
+      "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "published_date": "2026-12-22T06:00:30.366026+00:00",
+      "summary": "Anthropic has introduced a groundbreaking framework to regulate the pace of AI self-improvement, aiming to mitigate risks associated with rapid advancements in artificial intelligence. This initiative is crucial as it seeks to balance innovation with safety, ensuring that AI development remains aligned with human values and societal needs.",
+      "source": "Anthropic",
+      "category": "AI"
+    },
+    {
       "title": "Features",
       "link": "https://www.anthropic.com/news/features",
       "published_date": "2026-10-21T03:57:47.714401+00:00",
       "summary": "Anthropic has unveiled groundbreaking features in its AI models that significantly enhance their interpretability and safety, marking a pivotal advancement in the quest for responsible artificial intelligence. This development not only promises to mitigate risks associated with AI deployment but also sets a new standard for transparency in machine learning systems, potentially reshaping industry practices.",
+      "source": "Anthropic",
+      "category": "AI"
+    },
+    {
+      "title": "Updating Claude’s constitution",
+      "link": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "published_date": "2026-12-22T06:00:30.365927+00:00",
+      "summary": "Anthropic has made a significant advancement by updating Claude's constitution, refining the AI's character and behavior to enhance its training, which could lead to more ethical and aligned AI interactions. This breakthrough is crucial as it sets a new standard for responsible AI development, ensuring that AI systems better reflect human values and societal norms.",
+      "source": "Anthropic",
+      "category": "AI"
+    },
+    {
+      "title": "Policy",
+      "link": "https://www.anthropic.com/news/policy",
+      "published_date": "2026-10-21T03:57:47.714517+00:00",
+      "summary": "Anthropic has unveiled a groundbreaking policy framework aimed at ensuring the safe and ethical development of artificial intelligence, a crucial step that could set new industry standards and foster public trust in AI technologies. This initiative not only addresses pressing safety concerns but also positions Anthropic as a leader in responsible AI governance, potentially influencing global regulatory practices.",
       "source": "Anthropic",
       "category": "AI"
     },
@@ -218,20 +218,44 @@
       "category": "AI"
     },
     {
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "link": "https://www.anthropic.com/news/risk-report-updates",
-      "published_date": "2026-12-11T14:17:57.711723+00:00",
-      "summary": "Anthropic has released an updated assessment of AI alignment and research and development risks, refining their strategies to address the evolving challenges in AI safety and ethics. This breakthrough is crucial as it enhances the framework for responsible AI development, ensuring that emerging technologies align with human values and mitigate potential risks.",
-      "source": "Anthropic",
-      "category": "AI"
-    },
-    {
       "title": "Announcements",
       "link": "https://www.anthropic.com/news/announcements",
       "published_date": "2026-10-21T03:57:47.714228+00:00",
       "summary": "Anthropic has unveiled significant advancements in AI safety and alignment, showcasing their commitment to developing robust and responsible AI systems that prioritize ethical considerations, which is crucial as the technology becomes increasingly integrated into everyday life and decision-making processes. This breakthrough not only enhances the reliability of AI applications but also sets a new standard for the industry, emphasizing the importance of aligning AI behavior with human values.",
       "source": "Anthropic",
       "category": "AI"
+    },
+    {
+      "title": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+      "published_date": "2026-12-21T22:41:37+00:00",
+      "summary": "The US Congress has unanimously passed a groundbreaking export-control bill aimed at restricting China's access to advanced semiconductors, a move that underscores escalating tensions over technology security and aims to prevent potential chip diversion to Beijing. This legislation, pending President Trump's signature, represents a significant shift in US policy that could reshape global semiconductor supply chains and geopolitical dynamics.",
+      "source": "Diplomacy & Defence",
+      "category": "SCMP"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "published_date": "2026-12-21T16:00:00+00:00",
+      "summary": "Google AI's 2026 roundup showcases 70 innovative tips and prompts, enhanced by dynamic animations and 3D visuals, revolutionizing user interaction and accessibility across diverse topics. This breakthrough not only elevates the user experience but also sets a new standard for how AI can seamlessly integrate into everyday life.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "link": "https://openai.com/index/voyager",
+      "published_date": "2026-12-21T14:00:00+00:00",
+      "summary": "OpenAI Voyager represents a groundbreaking initiative that empowers companies and researchers with unprecedented AI capabilities, enabling them to tackle enduring challenges and accomplish feats previously deemed unattainable. This advancement not only accelerates innovation across various sectors but also sets a new standard for the potential of artificial intelligence in driving transformative solutions.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
+      "title": "US defence bill stalls but bundled AI chip curbs survive: what comes next?",
+      "link": "https://www.scmp.com/tech/tech-war/article/3378891/us-defence-bill-stalls-bundled-ai-chip-curbs-survive-what-comes-next",
+      "published_date": "2026-12-21T13:54:44+00:00",
+      "summary": "Despite the historic stalling of the National Defence Authorisation Act, the survival of bundled AI chip provisions signals a pivotal shift in US defense strategy, emphasizing the critical role of advanced technology in national security and its implications for global chip export dynamics. This development highlights the ongoing tensions between the US and China, particularly in the realm of technological supremacy.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
     },
     {
       "title": "Lost and found",
@@ -248,22 +272,6 @@
       "summary": "• The Neanderthal serves as a mirror reflecting humanity's own complexities and contradictions.  \n• This ancient hominin challenges the boundaries between nature and culture, prompting deep philosophical inquiries about identity.  \n• By examining Neanderthals, we confront our evolutionary past and the narratives we construct about what it means to be human.  \n• The fascination with Neanderthals reveals our intrinsic desire to understand the 'other' within ourselves.  \n• Ultimately, the Neanderthal embodies the liminality of existence, urging us to reconsider our place in the continuum of life.",
       "source": "Aeon Essays",
       "category": "Aeon"
-    },
-    {
-      "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
-      "link": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
-      "published_date": "2026-12-21T06:00:10+00:00",
-      "summary": "Chinese AI developers are innovatively optimizing their models for domestic chips in response to tightening US export restrictions, a strategic move that not only enhances performance but also signifies a pivotal shift towards self-reliance in technology amidst escalating geopolitical tensions. This adaptation underscores the urgency for China to bolster its semiconductor capabilities and maintain competitiveness in the global AI landscape.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
-      "published_date": "2026-12-20T17:31:13+00:00",
-      "summary": "The US Senate's passage of three bills to restrict AI chip exports to China marks a significant escalation in tech tensions, driven by concerns over national security and the implications of the Nvidia scandal, potentially reshaping global trade dynamics and straining international relations. This move underscores the urgency for the US to safeguard its technological edge while risking retaliatory measures from Beijing and complications with allied nations.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
     }
   ]
 }
