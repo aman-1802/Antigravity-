@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T06:00:46.241919+00:00",
+  "last_updated": "2026-12-22T10:39:27.413380+00:00",
   "articles": [
     {
       "title": "Preparing for the 2026 US midterms",
@@ -224,6 +224,14 @@
       "summary": "Anthropic has unveiled significant advancements in AI safety and alignment, showcasing their commitment to developing robust and responsible AI systems that prioritize ethical considerations, which is crucial as the technology becomes increasingly integrated into everyday life and decision-making processes. This breakthrough not only enhances the reliability of AI applications but also sets a new standard for the industry, emphasizing the importance of aligning AI behavior with human values.",
       "source": "Anthropic",
       "category": "AI"
+    },
+    {
+      "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
+      "link": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+      "published_date": "2026-12-22T08:45:15+00:00",
+      "summary": "Intel's recent commitment from ByteDance, Alibaba, and Tencent to purchase 2 million AI chips signifies a pivotal breakthrough for the beleaguered chipmaker, capitalizing on Nvidia's setbacks and reshaping the competitive landscape in China's booming AI market. This development not only underscores Intel's resurgence but also highlights the shifting dynamics in the global semiconductor industry amidst geopolitical tensions.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
     },
     {
       "title": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
