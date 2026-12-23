@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T10:39:27.413380+00:00",
+  "last_updated": "2026-12-23T05:24:51.168830+00:00",
   "articles": [
     {
       "title": "Preparing for the 2026 US midterms",
@@ -226,60 +226,68 @@
       "category": "AI"
     },
     {
+      "title": "China’s semiconductor industry calls for ‘forceful’ countermeasures against US chip bill",
+      "link": "https://www.scmp.com/tech/policy/article/3379050/chinas-semiconductor-industry-calls-forceful-countermeasures-against-us-chip-bill",
+      "published_date": "2026-12-23T01:22:12+00:00",
+      "summary": "China's semiconductor industry is calling for aggressive countermeasures against a US export control package that threatens its competitiveness, highlighting a growing geopolitical clash over technology that could reshape global supply chains and innovation dynamics. This push for action underscores the urgency for China to protect its market interests amid escalating tensions with Western nations.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "China shows off helmeted humanoid robot soldier, but real combat is years away",
+      "link": "https://www.scmp.com/news/china/military/article/3379009/china-shows-helmeted-humanoid-robot-soldier-real-combat-years-away",
+      "published_date": "2026-12-23T01:00:06+00:00",
+      "summary": "China has unveiled a helmeted humanoid robot soldier designed for frontline military support, showcasing a significant leap towards advanced warfare capabilities, although experts indicate that it will take years before such technology is operational on the battlefield. This development highlights China's commitment to integrating robotics into its military strategy, potentially reshaping future combat dynamics.",
+      "source": "China News",
+      "category": "SCMP"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_date": "2026-12-22T19:00:00+00:00",
+      "summary": "OpenAI's latest ChatGPT for Financial Services, powered by the advanced GPT-6.3 Astra, revolutionizes the industry with enhanced financial reasoning and sophisticated tools for company screening and data analysis, setting a new standard for intelligent financial decision-making. This breakthrough not only streamlines financial searches but also empowers professionals with deeper insights, significantly elevating the efficiency and accuracy of financial services.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
+      "title": "Chinese scientists combine more than 10,000 laser beams in world first",
+      "link": "https://www.scmp.com/news/china/science/article/3378994/chinese-scientists-combine-more-10000-laser-beams-world-first",
+      "published_date": "2026-12-22T14:00:12+00:00",
+      "summary": "Chinese scientists have achieved a groundbreaking feat by successfully combining over 10,600 laser beams into a single point in mid-air, a technological advancement that could revolutionize military applications and energy systems. This unprecedented achievement not only surpasses previous limits but also opens new frontiers in precision targeting and energy delivery.",
+      "source": "China News",
+      "category": "SCMP"
+    },
+    {
+      "title": "How the easing of US space export rules could complicate China’s commercial space ambitions",
+      "link": "https://www.scmp.com/tech/policy/article/3379012/how-easing-us-space-export-rules-could-complicate-chinas-commercial-space-ambitions",
+      "published_date": "2026-12-22T13:30:09+00:00",
+      "summary": "The recent easing of US export controls on space components presents a significant challenge for China's commercial space ambitions, as it retains strict licensing requirements for transactions involving Beijing, potentially hindering China's ability to compete for international satellite missions. This regulatory shift not only reshapes the competitive landscape of the global space industry but also underscores the geopolitical tensions surrounding technological advancements in space.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "published_date": "2026-12-22T12:00:00+00:00",
+      "summary": "OpenAI has unveiled a groundbreaking approach to safety cases that will revolutionize the way AI training runs are initiated or halted, emphasizing rigorous assessments of alignment, containment, and monitoring to ensure responsible AI development. This innovation is crucial as it sets a new standard for safety protocols in the rapidly evolving field of artificial intelligence.",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
+      "title": "Mapping our dynamic minds",
+      "link": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+      "published_date": "2026-12-22T11:00:00+00:00",
+      "summary": "• Whole-brain modeling seeks to create a detailed map of the intricate interplay between emotions and thoughts.  \n• This cartography reveals the dynamic nature of our minds, emphasizing the fluidity of mental processes.  \n• Understanding these patterns could revolutionize how we approach mental health and cognitive disorders.  \n• The study of brain dynamics invites us to reconsider the very essence of consciousness and self-awareness.  \n• Ultimately, this exploration highlights the profound complexity and beauty of human cognition.",
+      "source": "Aeon Essays",
+      "category": "Aeon"
+    },
+    {
       "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
       "link": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
       "published_date": "2026-12-22T08:45:15+00:00",
       "summary": "Intel's recent commitment from ByteDance, Alibaba, and Tencent to purchase 2 million AI chips signifies a pivotal breakthrough for the beleaguered chipmaker, capitalizing on Nvidia's setbacks and reshaping the competitive landscape in China's booming AI market. This development not only underscores Intel's resurgence but also highlights the shifting dynamics in the global semiconductor industry amidst geopolitical tensions.",
       "source": "SCMP Tech",
       "category": "SCMP"
-    },
-    {
-      "title": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
-      "published_date": "2026-12-21T22:41:37+00:00",
-      "summary": "The US Congress has unanimously passed a groundbreaking export-control bill aimed at restricting China's access to advanced semiconductors, a move that underscores escalating tensions over technology security and aims to prevent potential chip diversion to Beijing. This legislation, pending President Trump's signature, represents a significant shift in US policy that could reshape global semiconductor supply chains and geopolitical dynamics.",
-      "source": "Diplomacy & Defence",
-      "category": "SCMP"
-    },
-    {
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "published_date": "2026-12-21T16:00:00+00:00",
-      "summary": "Google AI's 2026 roundup showcases 70 innovative tips and prompts, enhanced by dynamic animations and 3D visuals, revolutionizing user interaction and accessibility across diverse topics. This breakthrough not only elevates the user experience but also sets a new standard for how AI can seamlessly integrate into everyday life.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "link": "https://openai.com/index/voyager",
-      "published_date": "2026-12-21T14:00:00+00:00",
-      "summary": "OpenAI Voyager represents a groundbreaking initiative that empowers companies and researchers with unprecedented AI capabilities, enabling them to tackle enduring challenges and accomplish feats previously deemed unattainable. This advancement not only accelerates innovation across various sectors but also sets a new standard for the potential of artificial intelligence in driving transformative solutions.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "US defence bill stalls but bundled AI chip curbs survive: what comes next?",
-      "link": "https://www.scmp.com/tech/tech-war/article/3378891/us-defence-bill-stalls-bundled-ai-chip-curbs-survive-what-comes-next",
-      "published_date": "2026-12-21T13:54:44+00:00",
-      "summary": "Despite the historic stalling of the National Defence Authorisation Act, the survival of bundled AI chip provisions signals a pivotal shift in US defense strategy, emphasizing the critical role of advanced technology in national security and its implications for global chip export dynamics. This development highlights the ongoing tensions between the US and China, particularly in the realm of technological supremacy.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Lost and found",
-      "link": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp",
-      "published_date": "2026-12-21T11:01:00+00:00",
-      "summary": "• The Rohingya refugee embodies resilience, navigating the turmoil of displacement to reunite families shattered by violence.  \n• Amid chaos, the profound bond between parents and children emerges as a testament to the enduring human spirit.  \n• The act of reconnecting loved ones transcends mere logistics, becoming a powerful symbol of hope and healing.  \n• In the face of adversity, the refugee's journey highlights the universal quest for belonging and the fundamental need for connection.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
-    },
-    {
-      "title": "The hominin in the mirror",
-      "link": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
-      "published_date": "2026-12-21T11:00:00+00:00",
-      "summary": "• The Neanderthal serves as a mirror reflecting humanity's own complexities and contradictions.  \n• This ancient hominin challenges the boundaries between nature and culture, prompting deep philosophical inquiries about identity.  \n• By examining Neanderthals, we confront our evolutionary past and the narratives we construct about what it means to be human.  \n• The fascination with Neanderthals reveals our intrinsic desire to understand the 'other' within ourselves.  \n• Ultimately, the Neanderthal embodies the liminality of existence, urging us to reconsider our place in the continuum of life.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
     }
   ]
 }
