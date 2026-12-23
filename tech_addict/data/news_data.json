@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T05:24:51.168830+00:00",
+  "last_updated": "2026-12-23T10:41:51.161582+00:00",
   "articles": [
     {
       "title": "Preparing for the 2026 US midterms",
@@ -226,19 +226,19 @@
       "category": "AI"
     },
     {
+      "title": "MiniMax teams up with 4 Chinese chip software firms to boost AI-powered EDA tools",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools",
+      "published_date": "2026-12-23T09:31:02+00:00",
+      "summary": "MiniMax's collaboration with four prominent Chinese chip software firms marks a significant advancement in AI-driven electronic design automation tools, aimed at enhancing domestic semiconductor capabilities in response to escalating US export restrictions. This breakthrough not only strengthens China's position in the global tech landscape but also paves the way for innovative solutions in chip design and manufacturing.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
       "title": "China’s semiconductor industry calls for ‘forceful’ countermeasures against US chip bill",
       "link": "https://www.scmp.com/tech/policy/article/3379050/chinas-semiconductor-industry-calls-forceful-countermeasures-against-us-chip-bill",
       "published_date": "2026-12-23T01:22:12+00:00",
       "summary": "China's semiconductor industry is calling for aggressive countermeasures against a US export control package that threatens its competitiveness, highlighting a growing geopolitical clash over technology that could reshape global supply chains and innovation dynamics. This push for action underscores the urgency for China to protect its market interests amid escalating tensions with Western nations.",
       "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "China shows off helmeted humanoid robot soldier, but real combat is years away",
-      "link": "https://www.scmp.com/news/china/military/article/3379009/china-shows-helmeted-humanoid-robot-soldier-real-combat-years-away",
-      "published_date": "2026-12-23T01:00:06+00:00",
-      "summary": "China has unveiled a helmeted humanoid robot soldier designed for frontline military support, showcasing a significant leap towards advanced warfare capabilities, although experts indicate that it will take years before such technology is operational on the battlefield. This development highlights China's commitment to integrating robotics into its military strategy, potentially reshaping future combat dynamics.",
-      "source": "China News",
       "category": "SCMP"
     },
     {
@@ -248,14 +248,6 @@
       "summary": "OpenAI's latest ChatGPT for Financial Services, powered by the advanced GPT-6.3 Astra, revolutionizes the industry with enhanced financial reasoning and sophisticated tools for company screening and data analysis, setting a new standard for intelligent financial decision-making. This breakthrough not only streamlines financial searches but also empowers professionals with deeper insights, significantly elevating the efficiency and accuracy of financial services.",
       "source": "OpenAI",
       "category": "AI"
-    },
-    {
-      "title": "Chinese scientists combine more than 10,000 laser beams in world first",
-      "link": "https://www.scmp.com/news/china/science/article/3378994/chinese-scientists-combine-more-10000-laser-beams-world-first",
-      "published_date": "2026-12-22T14:00:12+00:00",
-      "summary": "Chinese scientists have achieved a groundbreaking feat by successfully combining over 10,600 laser beams into a single point in mid-air, a technological advancement that could revolutionize military applications and energy systems. This unprecedented achievement not only surpasses previous limits but also opens new frontiers in precision targeting and energy delivery.",
-      "source": "China News",
-      "category": "SCMP"
     },
     {
       "title": "How the easing of US space export rules could complicate China’s commercial space ambitions",
@@ -280,14 +272,6 @@
       "summary": "• Whole-brain modeling seeks to create a detailed map of the intricate interplay between emotions and thoughts.  \n• This cartography reveals the dynamic nature of our minds, emphasizing the fluidity of mental processes.  \n• Understanding these patterns could revolutionize how we approach mental health and cognitive disorders.  \n• The study of brain dynamics invites us to reconsider the very essence of consciousness and self-awareness.  \n• Ultimately, this exploration highlights the profound complexity and beauty of human cognition.",
       "source": "Aeon Essays",
       "category": "Aeon"
-    },
-    {
-      "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
-      "link": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
-      "published_date": "2026-12-22T08:45:15+00:00",
-      "summary": "Intel's recent commitment from ByteDance, Alibaba, and Tencent to purchase 2 million AI chips signifies a pivotal breakthrough for the beleaguered chipmaker, capitalizing on Nvidia's setbacks and reshaping the competitive landscape in China's booming AI market. This development not only underscores Intel's resurgence but also highlights the shifting dynamics in the global semiconductor industry amidst geopolitical tensions.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
     }
   ]
 }
