@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T10:41:51.161582+00:00",
+  "last_updated": "2026-12-24T05:29:11.130362+00:00",
   "articles": [
     {
       "title": "Preparing for the 2026 US midterms",
@@ -226,52 +226,36 @@
       "category": "AI"
     },
     {
+      "title": "‘New Cold War’ in AI? How US chip bill could threaten trade truce, prompt Chinese response",
+      "link": "https://www.scmp.com/economy/china-economy/article/3379143/new-cold-war-ai-how-us-chip-bill-could-threaten-trade-truce-prompt-chinese-response",
+      "published_date": "2026-12-23T14:00:06+00:00",
+      "summary": "The recent passage of the US Export Controls Modernisation Act of 2026 threatens to disrupt China's AI sector and escalate tensions in an already fragile trade relationship, potentially prompting Beijing to retaliate against US tech firms and supply chains. This pivotal moment could redefine global tech dynamics and intensify the \"New Cold War\" in artificial intelligence.",
+      "source": "SCMP China Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "5 trends defining China’s AI industry in 2026, and what to expect next year",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
+      "published_date": "2026-12-23T13:00:07+00:00",
+      "summary": "In 2026, China's AI industry surged forward, significantly closing the technological gap with the U.S. and attracting massive investments, driven by the emergence of AI agents and a global demand for Chinese models, despite facing challenges from U.S. chip restrictions and safety issues. This pivotal moment not only reshapes the competitive landscape but also sets the stage for transformative developments in AI technology in the coming years.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Penny, here",
+      "link": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+      "published_date": "2026-12-23T11:01:00+00:00",
+      "summary": "• A nonagenarian in California embodies the essence of freedom, embracing aging with creativity and joy.  \n• Persian poetry serves as a bridge between her past and present, enriching her experience of life.  \n• Improvised piano becomes a medium for self-expression, reflecting the spontaneity of her spirit.  \n• The coastal landscape mirrors her adventurous soul, highlighting the beauty of living authentically.  \n• In her twilight years, she challenges societal norms, redefining what it means to age gracefully.",
+      "source": "Aeon Essays",
+      "category": "Aeon"
+    },
+    {
       "title": "MiniMax teams up with 4 Chinese chip software firms to boost AI-powered EDA tools",
       "link": "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools",
       "published_date": "2026-12-23T09:31:02+00:00",
       "summary": "MiniMax's collaboration with four prominent Chinese chip software firms marks a significant advancement in AI-driven electronic design automation tools, aimed at enhancing domestic semiconductor capabilities in response to escalating US export restrictions. This breakthrough not only strengthens China's position in the global tech landscape but also paves the way for innovative solutions in chip design and manufacturing.",
       "source": "SCMP Tech",
       "category": "SCMP"
-    },
-    {
-      "title": "China’s semiconductor industry calls for ‘forceful’ countermeasures against US chip bill",
-      "link": "https://www.scmp.com/tech/policy/article/3379050/chinas-semiconductor-industry-calls-forceful-countermeasures-against-us-chip-bill",
-      "published_date": "2026-12-23T01:22:12+00:00",
-      "summary": "China's semiconductor industry is calling for aggressive countermeasures against a US export control package that threatens its competitiveness, highlighting a growing geopolitical clash over technology that could reshape global supply chains and innovation dynamics. This push for action underscores the urgency for China to protect its market interests amid escalating tensions with Western nations.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
-      "published_date": "2026-12-22T19:00:00+00:00",
-      "summary": "OpenAI's latest ChatGPT for Financial Services, powered by the advanced GPT-6.3 Astra, revolutionizes the industry with enhanced financial reasoning and sophisticated tools for company screening and data analysis, setting a new standard for intelligent financial decision-making. This breakthrough not only streamlines financial searches but also empowers professionals with deeper insights, significantly elevating the efficiency and accuracy of financial services.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "How the easing of US space export rules could complicate China’s commercial space ambitions",
-      "link": "https://www.scmp.com/tech/policy/article/3379012/how-easing-us-space-export-rules-could-complicate-chinas-commercial-space-ambitions",
-      "published_date": "2026-12-22T13:30:09+00:00",
-      "summary": "The recent easing of US export controls on space components presents a significant challenge for China's commercial space ambitions, as it retains strict licensing requirements for transactions involving Beijing, potentially hindering China's ability to compete for international satellite missions. This regulatory shift not only reshapes the competitive landscape of the global space industry but also underscores the geopolitical tensions surrounding technological advancements in space.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "published_date": "2026-12-22T12:00:00+00:00",
-      "summary": "OpenAI has unveiled a groundbreaking approach to safety cases that will revolutionize the way AI training runs are initiated or halted, emphasizing rigorous assessments of alignment, containment, and monitoring to ensure responsible AI development. This innovation is crucial as it sets a new standard for safety protocols in the rapidly evolving field of artificial intelligence.",
-      "source": "OpenAI",
-      "category": "AI"
-    },
-    {
-      "title": "Mapping our dynamic minds",
-      "link": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
-      "published_date": "2026-12-22T11:00:00+00:00",
-      "summary": "• Whole-brain modeling seeks to create a detailed map of the intricate interplay between emotions and thoughts.  \n• This cartography reveals the dynamic nature of our minds, emphasizing the fluidity of mental processes.  \n• Understanding these patterns could revolutionize how we approach mental health and cognitive disorders.  \n• The study of brain dynamics invites us to reconsider the very essence of consciousness and self-awareness.  \n• Ultimately, this exploration highlights the profound complexity and beauty of human cognition.",
-      "source": "Aeon Essays",
-      "category": "Aeon"
     }
   ]
 }
