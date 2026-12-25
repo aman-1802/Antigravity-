@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T10:49:28.000943+00:00",
+  "last_updated": "2026-12-25T05:13:31.206343+00:00",
   "articles": [
     {
       "title": "Preparing for the 2026 US midterms",
@@ -226,28 +226,52 @@
       "category": "AI"
     },
     {
-      "title": "‘New Cold War’ in AI? How US chip bill could threaten trade truce, prompt Chinese response",
-      "link": "https://www.scmp.com/economy/china-economy/article/3379143/new-cold-war-ai-how-us-chip-bill-could-threaten-trade-truce-prompt-chinese-response",
-      "published_date": "2026-12-23T14:00:06+00:00",
-      "summary": "The recent passage of the US Export Controls Modernisation Act of 2026 threatens to disrupt China's AI sector and escalate tensions in an already fragile trade relationship, potentially prompting Beijing to retaliate against US tech firms and supply chains. This pivotal moment could redefine global tech dynamics and intensify the \"New Cold War\" in artificial intelligence.",
-      "source": "SCMP China Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "5 trends defining China’s AI industry in 2026, and what to expect next year",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
-      "published_date": "2026-12-23T13:00:07+00:00",
-      "summary": "In 2026, China's AI industry surged forward, significantly closing the technological gap with the U.S. and attracting massive investments, driven by the emergence of AI agents and a global demand for Chinese models, despite facing challenges from U.S. chip restrictions and safety issues. This pivotal moment not only reshapes the competitive landscape but also sets the stage for transformative developments in AI technology in the coming years.",
+      "title": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026",
+      "link": "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
+      "published_date": "2026-12-25T03:20:07+00:00",
+      "summary": "China's rapid advancements in AI and technology, exemplified by Hygon's challenge to Nvidia with a new GPU, signal a seismic shift in the global tech landscape, challenging the long-held notion of US dominance and reshaping the future of innovation. This breakthrough not only highlights China's commitment to closing the tech gap but also poses significant implications for international competition and collaboration in the tech sector.",
       "source": "SCMP Tech",
       "category": "SCMP"
     },
     {
-      "title": "Penny, here",
-      "link": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
-      "published_date": "2026-12-23T11:01:00+00:00",
-      "summary": "• A nonagenarian in California embodies the essence of freedom, embracing aging with creativity and joy.  \n• Persian poetry serves as a bridge between her past and present, enriching her experience of life.  \n• Improvised piano becomes a medium for self-expression, reflecting the spontaneity of her spirit.  \n• The coastal landscape mirrors her adventurous soul, highlighting the beauty of living authentically.  \n• In her twilight years, she challenges societal norms, redefining what it means to age gracefully.",
+      "title": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
+      "link": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+      "published_date": "2026-12-25T03:00:13+00:00",
+      "summary": "Tencent's strategic restructuring of its Hunyuan AI team underscores the company's urgent bid to enhance its competitive edge in the rapidly evolving global AI landscape, highlighting the critical stakes involved in the ongoing technological race. This move, aimed at optimizing resources without mass layoffs, reflects the intense pressure on tech giants to innovate and adapt swiftly in a market where survival hinges on AI advancements.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+      "published_date": "2026-12-24T13:00:08+00:00",
+      "summary": "Unitree Robotics has made a significant leap by integrating humanoid robots into an automotive parts factory, marking a pivotal shift towards industrial applications that could revolutionize car manufacturing efficiency and productivity. This breakthrough not only showcases the versatility of robotics in complex production environments but also reflects the growing investor confidence in the company's innovative potential, as evidenced by an 80 percent surge in its stock value since October.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Gatorville",
+      "link": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up",
+      "published_date": "2026-12-24T11:01:00+00:00",
+      "summary": "• Lily and Bodhi's relationship evolves as they navigate the complexities of adolescence in a stark, beautiful landscape.  \n• The high desert of Colorado serves as both a backdrop and a metaphor for their internal struggles and growth.  \n• Their reflections on life and family highlight the tension between childhood innocence and the impending responsibilities of adulthood.  \n• The essay invites readers to consider how environments shape our identities and relationships as we transition through life stages.  \n• Ultimately, it underscores the bittersweet nature of growing up, where every change brings both loss and opportunity for deeper connection.",
       "source": "Aeon Essays",
       "category": "Aeon"
+    },
+    {
+      "title": "What is a non-foolish risk?",
+      "link": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+      "published_date": "2026-12-24T11:00:00+00:00",
+      "summary": "• Risk assessment transcends mere calculation, inviting a deeper exploration of our values and priorities.  \n• Non-foolish risks are those that align with our authentic selves, fostering growth and meaningful experiences.  \n• The essence of risk lies not in avoiding danger, but in embracing uncertainty as a pathway to potential.  \n• Understanding risk requires a balance between rational analysis and the courage to confront the unknown.  \n• Ultimately, the pursuit of non-foolish risks enriches our lives, challenging us to redefine what it means to live fully.",
+      "source": "Aeon Essays",
+      "category": "Aeon"
+    },
+    {
+      "title": "Component shortages stall China’s top DUV toolmaker as it lags far behind ASML: report",
+      "link": "https://www.scmp.com/tech/tech-war/article/3379256/component-shortages-stall-chinas-top-duv-toolmaker-it-lags-far-behind-asml-report",
+      "published_date": "2026-12-24T09:00:31+00:00",
+      "summary": "China's leading DUV lithography machine manufacturer, Yuliangsheng, is severely hindered by component shortages, producing only five immersion scanners this year, which underscores the significant impact of U.S. restrictions on China's semiconductor manufacturing ambitions and highlights the widening technological gap with industry leader ASML.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
     }
   ]
 }
