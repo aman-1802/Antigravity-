@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T10:30:03.994078+00:00",
+  "last_updated": "2026-12-27T04:58:07.255177+00:00",
   "articles": [
     {
       "title": "Preparing for the 2026 US midterms",
@@ -224,14 +224,6 @@
       "summary": "Anthropic has unveiled significant advancements in AI safety and alignment, showcasing their commitment to developing robust and responsible AI systems that prioritize ethical considerations, which is crucial as the technology becomes increasingly integrated into everyday life and decision-making processes. This breakthrough not only enhances the reliability of AI applications but also sets a new standard for the industry, emphasizing the importance of aligning AI behavior with human values.",
       "source": "Anthropic",
       "category": "AI"
-    },
-    {
-      "title": "US-China AI rivalry spreads to training data as American suppliers exit market",
-      "link": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
-      "published_date": "2026-12-25T12:30:08+00:00",
-      "summary": "The escalating US-China AI rivalry is now impacting the critical training data sector, as American suppliers like SourceX withdraw from the Chinese market due to increasing political pressures, highlighting a significant shift in the landscape of AI development and data accessibility. This withdrawal not only hampers China's AI advancements but also underscores the broader implications of geopolitical tensions on global technology supply chains.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
     }
   ]
 }
