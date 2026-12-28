@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T10:38:43.726284+00:00",
+  "last_updated": "2026-12-28T05:29:01.288416+00:00",
   "articles": [
     {
       "title": "Preparing for the 2026 US midterms",
@@ -224,6 +224,30 @@
       "summary": "Anthropic has unveiled significant advancements in AI safety and alignment, showcasing their commitment to developing robust and responsible AI systems that prioritize ethical considerations, which is crucial as the technology becomes increasingly integrated into everyday life and decision-making processes. This breakthrough not only enhances the reliability of AI applications but also sets a new standard for the industry, emphasizing the importance of aligning AI behavior with human values.",
       "source": "Anthropic",
       "category": "AI"
+    },
+    {
+      "title": "In the humanoid robot arms race, China and the US hustle for a battlefield edge",
+      "link": "https://www.scmp.com/news/china/military/article/3379495/humanoid-robot-arms-race-china-and-us-hustle-battlefield-edge",
+      "published_date": "2026-12-28T04:00:07+00:00",
+      "summary": "The escalating competition between China and the US in humanoid robot development could revolutionize military operations, potentially reducing troop reliance and altering battlefield dynamics, as each nation leverages its unique strengths in manufacturing and technology. This race not only signifies a pivotal shift in defense strategies but also underscores the growing importance of robotics in modern warfare.",
+      "source": "China News",
+      "category": "SCMP"
+    },
+    {
+      "title": "China rolls out unified PLA data-sharing system for joint drills to sharpen combat edge",
+      "link": "https://www.scmp.com/news/china/military/article/3379456/china-rolls-out-unified-pla-data-sharing-system-joint-drills-sharpen-combat-edge",
+      "published_date": "2026-12-27T13:00:11+00:00",
+      "summary": "China's military has launched a groundbreaking unified data-sharing system designed to enhance the effectiveness of joint combat training, marking a significant step in the People's Liberation Army's modernization efforts and its ability to conduct coordinated operations. This development underscores China's commitment to leveraging advanced technology for military readiness and strategic advantage.",
+      "source": "China News",
+      "category": "SCMP"
+    },
+    {
+      "title": "Pulse device turns China’s artillery shells into smart guided warheads at low cost",
+      "link": "https://www.scmp.com/news/china/science/article/3379339/pulse-device-turns-chinas-artillery-shells-smart-guided-warheads-low-cost",
+      "published_date": "2026-12-27T12:00:06+00:00",
+      "summary": "Chinese scientists have developed a low-cost pulse device that transforms conventional artillery shells into precision-guided munitions, drastically reducing targeting errors and enhancing the effectiveness of existing military stockpiles. This breakthrough not only modernizes outdated weaponry but also represents a significant leap in military technology, potentially reshaping battlefield dynamics.",
+      "source": "China News",
+      "category": "SCMP"
     }
   ]
 }
