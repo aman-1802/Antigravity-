@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T12:10:48.224326+00:00",
+  "last_updated": "2026-12-29T06:31:28.646594+00:00",
   "articles": [
     {
       "title": "Preparing for the 2026 US midterms",
@@ -226,6 +226,62 @@
       "category": "AI"
     },
     {
+      "title": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+      "published_date": "2026-12-29T05:01:11+00:00",
+      "summary": "Robbyant, the newly launched embodied AI spin-off from Ant Group, has secured an impressive US$896.2 million in its inaugural funding round, highlighting a robust investor interest in the burgeoning robotics sector in China and positioning the company to enhance its innovative AI technologies. This significant financial backing underscores the transformative potential of embodied AI in revolutionizing automation and robotics across various industries.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy reverses gains",
+      "link": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
+      "published_date": "2026-12-29T02:29:20+00:00",
+      "summary": "Alkaidsemi's stunning 100% surge on its Hong Kong debut underscores a robust investor enthusiasm for semiconductor stocks, highlighting the growing significance of the tech sector in the region's economic landscape. This breakthrough not only reflects confidence in innovative chip design but also signals a pivotal moment for Hong Kong as a burgeoning hub for technology investment.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "Year-in-review: milestones that defined China’s chip self-sufficiency drive in 2026",
+      "link": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026",
+      "published_date": "2026-12-29T02:00:08+00:00",
+      "summary": "In 2026, China's semiconductor industry achieved a transformative shift from survival to aggressive scaling, marked by significant advancements in AI accelerators and memory manufacturing, all while navigating stringent U.S. export controls and leveraging domestic demand to enhance self-sufficiency in critical supply chains. This breakthrough not only underscores China's resilience but also positions it as a formidable player in the global tech landscape, potentially reshaping the future of semiconductor production.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "published_date": "2026-12-28T16:00:00+00:00",
+      "summary": "Google AI has unveiled an innovative approach to help users achieve their 2027 resolutions by integrating personalized product suggestions directly into search results, revolutionizing how individuals can access tailored resources and support for their goals. This breakthrough not only enhances user engagement but also positions Google as a pivotal player in the intersection of technology and personal development.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "Inside the new US chip bill: what it targets, how China might retaliate, and what’s next",
+      "link": "https://www.scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next",
+      "published_date": "2026-12-28T15:00:08+00:00",
+      "summary": "The new US chip bill represents a pivotal shift in semiconductor policy, aiming to restrict China's access to advanced chips while navigating the complex landscape of protecting American industry interests; this legislative move could significantly reshape global tech competition and economic dynamics.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "US chip bill poised to test China ties, with or without Trump’s signature: analysts",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3379581/us-chip-bill-poised-test-china-ties-or-without-trumps-signature-analysts",
+      "published_date": "2026-12-28T14:00:07+00:00",
+      "summary": "The new U.S. chip export control law represents a pivotal moment in Sino-American relations, potentially destabilizing the strategic balance established through recent high-level summits, regardless of President Trump's reluctance to endorse it. This legislation could provoke significant backlash from Beijing, underscoring the fragile nature of bilateral ties amid escalating technological competition.",
+      "source": "China News",
+      "category": "SCMP"
+    },
+    {
+      "title": "The US chip bill’s real danger for China? A little-known maintenance ban",
+      "link": "https://www.scmp.com/tech/policy/article/3379577/us-chip-bills-real-danger-china-little-known-maintenance-ban",
+      "published_date": "2026-12-28T13:30:06+00:00",
+      "summary": "The US chip bill introduces a critical maintenance ban that could severely disrupt China's semiconductor industry by restricting the servicing of existing manufacturing equipment, posing an immediate threat to Chinese foundries and global suppliers. This lesser-known provision may have far-reaching implications for China's technological capabilities and the global semiconductor supply chain.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
       "title": "Tencent buys US$322m of Enflame chips and services, eyes more through 2028 amid US curbs",
       "link": "https://www.scmp.com/tech/tech-trends/article/3379566/tencent-buys-us322m-enflame-chips-and-services-eyes-more-through-2028-amid-us-curbs",
       "published_date": "2026-12-28T09:56:43+00:00",
@@ -234,11 +290,19 @@
       "category": "SCMP"
     },
     {
-      "title": "In the humanoid robot arms race, China and the US hustle for a battlefield edge",
-      "link": "https://www.scmp.com/news/china/military/article/3379495/humanoid-robot-arms-race-china-and-us-hustle-battlefield-edge",
-      "published_date": "2026-12-28T04:00:07+00:00",
-      "summary": "The escalating competition between China and the US in humanoid robot development could revolutionize military operations, potentially reducing troop reliance and altering battlefield dynamics, as each nation leverages its unique strengths in manufacturing and technology. This race not only signifies a pivotal shift in defense strategies but also underscores the growing importance of robotics in modern warfare.",
+      "title": "China’s top legislature begins reviewing first comprehensive AI law",
+      "link": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+      "published_date": "2026-12-28T09:55:47+00:00",
+      "summary": "China's top legislature is reviewing its first comprehensive AI law, a groundbreaking move aimed at regulating the rapid advancement of artificial intelligence while ensuring safety, ethical standards, and fostering international collaboration, which could set a global precedent for AI governance. This legislation represents a pivotal step in balancing innovation with responsibility in one of the world's leading tech nations.",
       "source": "China News",
+      "category": "SCMP"
+    },
+    {
+      "title": "SCMP Plus’ year in review 2026: US-China relations",
+      "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3379535/scmp-plus-year-review-2026-us-china-relations",
+      "published_date": "2026-12-28T08:15:08+00:00",
+      "summary": "In 2026, four historic face-to-face meetings between US President Donald Trump and Chinese President Xi Jinping solidified a fragile trade truce, highlighting the delicate balance of power as unresolved disputes over tariffs and AI technology continue to strain relations amid external pressures like the Iran war. This breakthrough underscores the critical importance of diplomatic engagement in navigating complex global challenges that could reshape economic and technological landscapes.",
+      "source": "SCMP Tech",
       "category": "SCMP"
     }
   ]
