@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T06:31:28.646594+00:00",
+  "last_updated": "2026-12-29T11:29:41.461580+00:00",
   "articles": [
     {
       "title": "Preparing for the 2026 US midterms",
@@ -266,42 +266,10 @@
       "category": "SCMP"
     },
     {
-      "title": "US chip bill poised to test China ties, with or without Trump’s signature: analysts",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3379581/us-chip-bill-poised-test-china-ties-or-without-trumps-signature-analysts",
-      "published_date": "2026-12-28T14:00:07+00:00",
-      "summary": "The new U.S. chip export control law represents a pivotal moment in Sino-American relations, potentially destabilizing the strategic balance established through recent high-level summits, regardless of President Trump's reluctance to endorse it. This legislation could provoke significant backlash from Beijing, underscoring the fragile nature of bilateral ties amid escalating technological competition.",
-      "source": "China News",
-      "category": "SCMP"
-    },
-    {
       "title": "The US chip bill’s real danger for China? A little-known maintenance ban",
       "link": "https://www.scmp.com/tech/policy/article/3379577/us-chip-bills-real-danger-china-little-known-maintenance-ban",
       "published_date": "2026-12-28T13:30:06+00:00",
       "summary": "The US chip bill introduces a critical maintenance ban that could severely disrupt China's semiconductor industry by restricting the servicing of existing manufacturing equipment, posing an immediate threat to Chinese foundries and global suppliers. This lesser-known provision may have far-reaching implications for China's technological capabilities and the global semiconductor supply chain.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Tencent buys US$322m of Enflame chips and services, eyes more through 2028 amid US curbs",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3379566/tencent-buys-us322m-enflame-chips-and-services-eyes-more-through-2028-amid-us-curbs",
-      "published_date": "2026-12-28T09:56:43+00:00",
-      "summary": "Tencent's substantial investment of US$322 million in Enflame Technology's chips and services underscores a strategic shift towards domestic suppliers as Chinese firms respond to escalating US restrictions, highlighting the growing importance of self-sufficiency in AI technology amid geopolitical tensions. This move not only strengthens Tencent's technological capabilities but also signals a broader trend in the industry towards reliance on local innovations.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "China’s top legislature begins reviewing first comprehensive AI law",
-      "link": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
-      "published_date": "2026-12-28T09:55:47+00:00",
-      "summary": "China's top legislature is reviewing its first comprehensive AI law, a groundbreaking move aimed at regulating the rapid advancement of artificial intelligence while ensuring safety, ethical standards, and fostering international collaboration, which could set a global precedent for AI governance. This legislation represents a pivotal step in balancing innovation with responsibility in one of the world's leading tech nations.",
-      "source": "China News",
-      "category": "SCMP"
-    },
-    {
-      "title": "SCMP Plus’ year in review 2026: US-China relations",
-      "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3379535/scmp-plus-year-review-2026-us-china-relations",
-      "published_date": "2026-12-28T08:15:08+00:00",
-      "summary": "In 2026, four historic face-to-face meetings between US President Donald Trump and Chinese President Xi Jinping solidified a fragile trade truce, highlighting the delicate balance of power as unresolved disputes over tariffs and AI technology continue to strain relations amid external pressures like the Iran war. This breakthrough underscores the critical importance of diplomatic engagement in navigating complex global challenges that could reshape economic and technological landscapes.",
       "source": "SCMP Tech",
       "category": "SCMP"
     }
