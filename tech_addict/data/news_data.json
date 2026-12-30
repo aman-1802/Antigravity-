@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T05:38:00.876001+00:00",
+  "last_updated": "2026-12-30T11:07:14.603948+00:00",
   "articles": [
     {
       "title": "Preparing for the 2026 US midterms",
@@ -226,18 +226,10 @@
       "category": "AI"
     },
     {
-      "title": "In annual letter, Huawei vows to bet big on AI computing infrastructure next year",
-      "link": "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year",
-      "published_date": "2026-12-30T03:30:22+00:00",
-      "summary": "Huawei's commitment to invest heavily in AI computing infrastructure next year, following a record revenue of 1 trillion yuan, signals a strategic pivot that could reshape the tech landscape amid escalating global supply chain challenges. This bold move not only aims to enhance its operational capabilities but also positions Huawei to capitalize on the burgeoning demand for AI technologies.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Mainland Chinese chip firms CVA and XTX surge on debut as Hong Kong wraps up IPO calendar",
-      "link": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
-      "published_date": "2026-12-30T02:27:23+00:00",
-      "summary": "CVA Innovation and XTX's remarkable debut on the Hong Kong Stock Exchange underscores a significant resurgence in the semiconductor sector, with CVA's IPO being the most oversubscribed in the latter half of 2026, highlighting investor confidence in China's tech capabilities amidst global supply chain challenges. This breakthrough not only marks a pivotal moment for Chinese chip firms but also signals a potential shift in the competitive landscape of the global semiconductor industry.",
+      "title": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
+      "link": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
+      "published_date": "2026-12-30T09:00:09+00:00",
+      "summary": "Chinese researchers are leveraging artificial intelligence to innovate in chip design as a strategic response to US tech restrictions, yet they remain reliant on superior American models for complex tasks, highlighting a critical gap in their technological independence. This breakthrough could reshape the global semiconductor landscape, but underscores the ongoing dominance of US technology in high-stakes AI applications.",
       "source": "SCMP Tech",
       "category": "SCMP"
     },
