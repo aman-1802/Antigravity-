@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T11:29:41.461580+00:00",
+  "last_updated": "2026-12-30T05:38:00.876001+00:00",
   "articles": [
     {
       "title": "Preparing for the 2026 US midterms",
@@ -226,50 +226,66 @@
       "category": "AI"
     },
     {
-      "title": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
-      "published_date": "2026-12-29T05:01:11+00:00",
-      "summary": "Robbyant, the newly launched embodied AI spin-off from Ant Group, has secured an impressive US$896.2 million in its inaugural funding round, highlighting a robust investor interest in the burgeoning robotics sector in China and positioning the company to enhance its innovative AI technologies. This significant financial backing underscores the transformative potential of embodied AI in revolutionizing automation and robotics across various industries.",
+      "title": "In annual letter, Huawei vows to bet big on AI computing infrastructure next year",
+      "link": "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year",
+      "published_date": "2026-12-30T03:30:22+00:00",
+      "summary": "Huawei's commitment to invest heavily in AI computing infrastructure next year, following a record revenue of 1 trillion yuan, signals a strategic pivot that could reshape the tech landscape amid escalating global supply chain challenges. This bold move not only aims to enhance its operational capabilities but also positions Huawei to capitalize on the burgeoning demand for AI technologies.",
       "source": "SCMP Tech",
       "category": "SCMP"
     },
     {
-      "title": "Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy reverses gains",
-      "link": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
-      "published_date": "2026-12-29T02:29:20+00:00",
-      "summary": "Alkaidsemi's stunning 100% surge on its Hong Kong debut underscores a robust investor enthusiasm for semiconductor stocks, highlighting the growing significance of the tech sector in the region's economic landscape. This breakthrough not only reflects confidence in innovative chip design but also signals a pivotal moment for Hong Kong as a burgeoning hub for technology investment.",
+      "title": "Mainland Chinese chip firms CVA and XTX surge on debut as Hong Kong wraps up IPO calendar",
+      "link": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
+      "published_date": "2026-12-30T02:27:23+00:00",
+      "summary": "CVA Innovation and XTX's remarkable debut on the Hong Kong Stock Exchange underscores a significant resurgence in the semiconductor sector, with CVA's IPO being the most oversubscribed in the latter half of 2026, highlighting investor confidence in China's tech capabilities amidst global supply chain challenges. This breakthrough not only marks a pivotal moment for Chinese chip firms but also signals a potential shift in the competitive landscape of the global semiconductor industry.",
       "source": "SCMP Tech",
       "category": "SCMP"
     },
     {
-      "title": "Year-in-review: milestones that defined China’s chip self-sufficiency drive in 2026",
-      "link": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026",
-      "published_date": "2026-12-29T02:00:08+00:00",
-      "summary": "In 2026, China's semiconductor industry achieved a transformative shift from survival to aggressive scaling, marked by significant advancements in AI accelerators and memory manufacturing, all while navigating stringent U.S. export controls and leveraging domestic demand to enhance self-sufficiency in critical supply chains. This breakthrough not only underscores China's resilience but also positions it as a formidable player in the global tech landscape, potentially reshaping the future of semiconductor production.",
+      "title": "America weaponised interdependence. China may return the favour",
+      "link": "https://www.scmp.com/opinion/china-opinion/article/3379449/america-weaponised-interdependence-china-may-return-favour",
+      "published_date": "2026-12-30T01:30:09+00:00",
+      "summary": "The passage of the Export Controls Modernisation Act of 2026, which received overwhelming bipartisan support in Congress, signifies a pivotal shift in U.S. trade policy aimed at countering China's technological advancements, potentially prompting Beijing to leverage its own economic interdependence as a strategic response. This legislative move underscores the escalating tensions in global trade dynamics and the risks it poses to American agricultural interests and international relations.",
       "source": "SCMP Tech",
       "category": "SCMP"
     },
     {
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "published_date": "2026-12-28T16:00:00+00:00",
-      "summary": "Google AI has unveiled an innovative approach to help users achieve their 2027 resolutions by integrating personalized product suggestions directly into search results, revolutionizing how individuals can access tailored resources and support for their goals. This breakthrough not only enhances user engagement but also positions Google as a pivotal player in the intersection of technology and personal development.",
+      "title": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
+      "link": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
+      "published_date": "2026-12-29T22:00:22+00:00",
+      "summary": "The article highlights the complex dilemma facing the US regarding AI chip sales to China, as President Trump's gestures of goodwill contrast sharply with the strategic concerns of restricting China's technological ascent, underscoring a critical juncture in global tech competition that could reshape the future of AI development. This tension reflects the broader implications for international relations and economic power dynamics, making it a pivotal moment for both nations.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "published_date": "2026-12-29T15:00:00+00:00",
+      "summary": "In a stunning showcase of innovation, Google AI unveiled 60 groundbreaking announcements for 2026, highlighting a transformative array of products and technologies that promise to redefine user experiences and set new industry standards. This ambitious rollout underscores Google's commitment to leading the charge in AI and hardware advancements, positioning the company at the forefront of the tech landscape.",
       "source": "Google AI",
       "category": "AI"
     },
     {
-      "title": "Inside the new US chip bill: what it targets, how China might retaliate, and what’s next",
-      "link": "https://www.scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next",
-      "published_date": "2026-12-28T15:00:08+00:00",
-      "summary": "The new US chip bill represents a pivotal shift in semiconductor policy, aiming to restrict China's access to advanced chips while navigating the complex landscape of protecting American industry interests; this legislative move could significantly reshape global tech competition and economic dynamics.",
+      "title": "The latest AI news we announced in December 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "published_date": "2026-12-29T15:00:00+00:00",
+      "summary": "In December 2026, Google AI unveiled groundbreaking advancements in its Gemini Titanium, Nano Banana 3, and Lyria 4 models, showcasing a revolutionary approach to AI that enhances creativity and functionality, setting a new standard for future technologies. This leap not only signifies a major milestone in AI development but also promises to reshape how users interact with intelligent systems across various applications.",
+      "source": "Google AI",
+      "category": "AI"
+    },
+    {
+      "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
+      "link": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
+      "published_date": "2026-12-29T12:30:11+00:00",
+      "summary": "The new US chip bill aims to stifle the rapid advancement of China's open-weight AI models, potentially widening the technological divide between the two nations by nine months; however, experts remain skeptical about the effectiveness of Washington's regulatory reach in this fast-evolving landscape.",
       "source": "SCMP Tech",
       "category": "SCMP"
     },
     {
-      "title": "The US chip bill’s real danger for China? A little-known maintenance ban",
-      "link": "https://www.scmp.com/tech/policy/article/3379577/us-chip-bills-real-danger-china-little-known-maintenance-ban",
-      "published_date": "2026-12-28T13:30:06+00:00",
-      "summary": "The US chip bill introduces a critical maintenance ban that could severely disrupt China's semiconductor industry by restricting the servicing of existing manufacturing equipment, posing an immediate threat to Chinese foundries and global suppliers. This lesser-known provision may have far-reaching implications for China's technological capabilities and the global semiconductor supply chain.",
+      "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+      "link": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+      "published_date": "2026-12-29T11:30:25+00:00",
+      "summary": "Moore Threads Technology has launched a groundbreaking 256-chip AI system capable of training massive 10-trillion-parameter models, significantly enhancing China's AI capabilities and challenging Nvidia's dominance in the GPU market, which could reshape the global computing landscape. This development underscores Beijing's commitment to achieving technological self-sufficiency amid escalating US-China tensions.",
       "source": "SCMP Tech",
       "category": "SCMP"
     }
