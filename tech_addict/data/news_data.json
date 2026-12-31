@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T05:39:27.180563+00:00",
+  "last_updated": "2026-12-31T11:26:52.105689+00:00",
   "articles": [
     {
       "title": "Preparing for the 2026 US midterms",
@@ -226,26 +226,26 @@
       "category": "AI"
     },
     {
+      "title": "Tencent vows company-wide AI overhaul in 2027 to keep pace with rivals",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals",
+      "published_date": "2026-12-31T07:47:37+00:00",
+      "summary": "Tencent Holdings is set to undergo a comprehensive AI transformation by 2027, aiming to integrate artificial intelligence across all core businesses and dismantle internal barriers, a strategic move essential for maintaining competitiveness in an increasingly dynamic tech environment. This bold initiative underscores the urgency for established companies to innovate and adapt in the face of rising competition.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
+      "title": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
+      "link": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
+      "published_date": "2026-12-31T07:00:11+00:00",
+      "summary": "China is making significant strides in artificial intelligence by advancing the use of domestically produced chips, as highlighted by Z.ai's progress in model development, challenging the effectiveness of tightening U.S. export controls in the tech race. This breakthrough not only underscores China's resilience in AI innovation but also signals a potential shift in the global tech landscape.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
       "title": "Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?",
       "link": "https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027",
       "published_date": "2026-12-31T02:00:18+00:00",
       "summary": "China's semiconductor self-sufficiency initiative is poised for a critical transformation by 2027, driven by escalating US export restrictions that compel local firms to depend on domestic chips; however, persistent bottlenecks in advanced manufacturing capabilities threaten to hinder the rapid growth of China's AI chip sector.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
-      "link": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
-      "published_date": "2026-12-30T09:00:09+00:00",
-      "summary": "Chinese researchers are leveraging artificial intelligence to innovate in chip design as a strategic response to US tech restrictions, yet they remain reliant on superior American models for complex tasks, highlighting a critical gap in their technological independence. This breakthrough could reshape the global semiconductor landscape, but underscores the ongoing dominance of US technology in high-stakes AI applications.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "China races to contain widening AI cyberattacks as businesses struggle to keep pace",
-      "link": "https://www.scmp.com/tech/policy/article/3379785/china-races-contain-widening-ai-cyberattacks-businesses-struggle-keep-pace",
-      "published_date": "2026-12-30T07:00:07+00:00",
-      "summary": "China is urgently addressing a surge in AI-driven cyberattacks that threaten to disrupt various business sectors, as local firms struggle to match the cybersecurity investments of their Western counterparts, risking significant financial repercussions. This escalating crisis underscores the critical need for enhanced cybersecurity measures in an increasingly digital landscape.",
       "source": "SCMP Tech",
       "category": "SCMP"
     }
