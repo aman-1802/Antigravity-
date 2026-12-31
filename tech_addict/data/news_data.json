@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T11:07:14.603948+00:00",
+  "last_updated": "2026-12-31T05:39:27.180563+00:00",
   "articles": [
     {
       "title": "Preparing for the 2026 US midterms",
@@ -226,6 +226,14 @@
       "category": "AI"
     },
     {
+      "title": "Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?",
+      "link": "https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027",
+      "published_date": "2026-12-31T02:00:18+00:00",
+      "summary": "China's semiconductor self-sufficiency initiative is poised for a critical transformation by 2027, driven by escalating US export restrictions that compel local firms to depend on domestic chips; however, persistent bottlenecks in advanced manufacturing capabilities threaten to hinder the rapid growth of China's AI chip sector.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
+    },
+    {
       "title": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
       "link": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
       "published_date": "2026-12-30T09:00:09+00:00",
@@ -234,50 +242,10 @@
       "category": "SCMP"
     },
     {
-      "title": "America weaponised interdependence. China may return the favour",
-      "link": "https://www.scmp.com/opinion/china-opinion/article/3379449/america-weaponised-interdependence-china-may-return-favour",
-      "published_date": "2026-12-30T01:30:09+00:00",
-      "summary": "The passage of the Export Controls Modernisation Act of 2026, which received overwhelming bipartisan support in Congress, signifies a pivotal shift in U.S. trade policy aimed at countering China's technological advancements, potentially prompting Beijing to leverage its own economic interdependence as a strategic response. This legislative move underscores the escalating tensions in global trade dynamics and the risks it poses to American agricultural interests and international relations.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
-      "link": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
-      "published_date": "2026-12-29T22:00:22+00:00",
-      "summary": "The article highlights the complex dilemma facing the US regarding AI chip sales to China, as President Trump's gestures of goodwill contrast sharply with the strategic concerns of restricting China's technological ascent, underscoring a critical juncture in global tech competition that could reshape the future of AI development. This tension reflects the broader implications for international relations and economic power dynamics, making it a pivotal moment for both nations.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "60 of our biggest announcements in 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "published_date": "2026-12-29T15:00:00+00:00",
-      "summary": "In a stunning showcase of innovation, Google AI unveiled 60 groundbreaking announcements for 2026, highlighting a transformative array of products and technologies that promise to redefine user experiences and set new industry standards. This ambitious rollout underscores Google's commitment to leading the charge in AI and hardware advancements, positioning the company at the forefront of the tech landscape.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "The latest AI news we announced in December 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "published_date": "2026-12-29T15:00:00+00:00",
-      "summary": "In December 2026, Google AI unveiled groundbreaking advancements in its Gemini Titanium, Nano Banana 3, and Lyria 4 models, showcasing a revolutionary approach to AI that enhances creativity and functionality, setting a new standard for future technologies. This leap not only signifies a major milestone in AI development but also promises to reshape how users interact with intelligent systems across various applications.",
-      "source": "Google AI",
-      "category": "AI"
-    },
-    {
-      "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
-      "link": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
-      "published_date": "2026-12-29T12:30:11+00:00",
-      "summary": "The new US chip bill aims to stifle the rapid advancement of China's open-weight AI models, potentially widening the technological divide between the two nations by nine months; however, experts remain skeptical about the effectiveness of Washington's regulatory reach in this fast-evolving landscape.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
-      "link": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
-      "published_date": "2026-12-29T11:30:25+00:00",
-      "summary": "Moore Threads Technology has launched a groundbreaking 256-chip AI system capable of training massive 10-trillion-parameter models, significantly enhancing China's AI capabilities and challenging Nvidia's dominance in the GPU market, which could reshape the global computing landscape. This development underscores Beijing's commitment to achieving technological self-sufficiency amid escalating US-China tensions.",
+      "title": "China races to contain widening AI cyberattacks as businesses struggle to keep pace",
+      "link": "https://www.scmp.com/tech/policy/article/3379785/china-races-contain-widening-ai-cyberattacks-businesses-struggle-keep-pace",
+      "published_date": "2026-12-30T07:00:07+00:00",
+      "summary": "China is urgently addressing a surge in AI-driven cyberattacks that threaten to disrupt various business sectors, as local firms struggle to match the cybersecurity investments of their Western counterparts, risking significant financial repercussions. This escalating crisis underscores the critical need for enhanced cybersecurity measures in an increasingly digital landscape.",
       "source": "SCMP Tech",
       "category": "SCMP"
     }
