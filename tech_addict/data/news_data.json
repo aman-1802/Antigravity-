@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T11:26:52.105689+00:00",
+  "last_updated": "2027-01-01T05:58:13.667333+00:00",
   "articles": [
     {
       "title": "Preparing for the 2026 US midterms",
@@ -226,11 +226,19 @@
       "category": "AI"
     },
     {
-      "title": "Tencent vows company-wide AI overhaul in 2027 to keep pace with rivals",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals",
-      "published_date": "2026-12-31T07:47:37+00:00",
-      "summary": "Tencent Holdings is set to undergo a comprehensive AI transformation by 2027, aiming to integrate artificial intelligence across all core businesses and dismantle internal barriers, a strategic move essential for maintaining competitiveness in an increasingly dynamic tech environment. This bold initiative underscores the urgency for established companies to innovate and adapt in the face of rising competition.",
-      "source": "SCMP Tech",
+      "title": "Taiwan question and tech rivalry to test US-China ties in 2027, Wang Jisi warns",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3379975/taiwan-question-and-tech-rivalry-test-us-china-ties-2027-wang-jisi-warns",
+      "published_date": "2027-01-01T02:00:35+00:00",
+      "summary": "In a stark forecast for 2027, Peking University’s Wang Jisi warns that the Taiwan question and escalating tech rivalry will challenge US-China relations, emphasizing that sustained stability will depend on the leaders' willingness to engage in dialogue amid inevitable tensions. This insight underscores the critical intersection of geopolitical dynamics and technological competition, highlighting the potential for significant global ramifications.",
+      "source": "Diplomacy & Defence",
+      "category": "SCMP"
+    },
+    {
+      "title": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
+      "link": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
+      "published_date": "2026-12-31T20:39:45+00:00",
+      "summary": "In a significant shift in U.S. automotive policy, President Trump has enacted a groundbreaking ban on Chinese carmakers, effective until 2042, alongside a NASA space bill aimed at countering China's influence, underscoring a decisive move to safeguard American industries and technological leadership. This dual action not only reshapes the automotive landscape but also highlights escalating geopolitical tensions and the U.S. commitment to maintaining its competitive edge.",
+      "source": "Diplomacy & Defence",
       "category": "SCMP"
     },
     {
@@ -238,14 +246,6 @@
       "link": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
       "published_date": "2026-12-31T07:00:11+00:00",
       "summary": "China is making significant strides in artificial intelligence by advancing the use of domestically produced chips, as highlighted by Z.ai's progress in model development, challenging the effectiveness of tightening U.S. export controls in the tech race. This breakthrough not only underscores China's resilience in AI innovation but also signals a potential shift in the global tech landscape.",
-      "source": "SCMP Tech",
-      "category": "SCMP"
-    },
-    {
-      "title": "Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?",
-      "link": "https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027",
-      "published_date": "2026-12-31T02:00:18+00:00",
-      "summary": "China's semiconductor self-sufficiency initiative is poised for a critical transformation by 2027, driven by escalating US export restrictions that compel local firms to depend on domestic chips; however, persistent bottlenecks in advanced manufacturing capabilities threaten to hinder the rapid growth of China's AI chip sector.",
       "source": "SCMP Tech",
       "category": "SCMP"
     }
