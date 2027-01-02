@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T05:28:56.023743+00:00",
+  "last_updated": "2027-01-02T10:43:11.404974+00:00",
   "articles": [
     {
       "title": "Preparing for the 2026 US midterms",
@@ -224,6 +224,14 @@
       "summary": "Anthropic has unveiled significant advancements in AI safety and alignment, showcasing their commitment to developing robust and responsible AI systems that prioritize ethical considerations, which is crucial as the technology becomes increasingly integrated into everyday life and decision-making processes. This breakthrough not only enhances the reliability of AI applications but also sets a new standard for the industry, emphasizing the importance of aligning AI behavior with human values.",
       "source": "Anthropic",
       "category": "AI"
+    },
+    {
+      "title": "China’s robotics industry eyes its ‘ChatGPT moment’ in 2027 as AI breakthroughs accelerate",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate",
+      "published_date": "2027-01-02T06:00:16+00:00",
+      "summary": "China's robotics industry is poised for a transformative breakthrough in 2027, as advancements in AI technology are expected to catalyze widespread adoption and economic impact, mirroring the societal shift sparked by OpenAI's ChatGPT in 2022. This pivotal moment could redefine the landscape of robotics, positioning China at the forefront of global innovation.",
+      "source": "SCMP Tech",
+      "category": "SCMP"
     },
     {
       "title": "US AI models are pulling ahead, but Beijing still has an edge",
